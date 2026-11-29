@@ -8,6 +8,7 @@ const { isAdmin } = require('./perm');
 const image = require('./visitImage');
 
 const TIMEOUT = 5 * 60 * 1000;
+const submitting = new Set();
 const drafts = guildId => (st.get(guildId).visitDrafts ||= {});
 const row = (...components) => new ActionRowBuilder().addComponents(...components);
 const button = (id, label, style = ButtonStyle.Secondary) => new ButtonBuilder().setCustomId(id).setLabel(label).setStyle(style);
@@ -118,24 +119,24 @@ function dateScreen(session) {
   const maxDay = new Date(Date.UTC(year, month, 0)).getUTCDate();
   const availableDays = Array.from({ length: maxDay }, (_, i) => i + 1)
     .filter(value => `${year}-${pad(month)}-${pad(value)}` >= today);
-  const earlierDays = availableDays.filter(value => value <= 24);
-  const laterDays = availableDays.filter(value => value >= 25);
+  const earlierDays = availableDays.filter(value => value <= 15);
+  const laterDays = availableDays.filter(value => value >= 16);
   if (!earlierDays.length) session.dayPage = 1;
   if (!laterDays.length) session.dayPage = 0;
   const values = session.dayPage ? laterDays : earlierDays;
   const days = options(values, '日', day);
-  if (earlierDays.length && laterDays.length) {
-    const otherDays = session.dayPage ? earlierDays : laterDays;
-    days.push({ label: `${otherDays[0]}〜${otherDays.at(-1)}日を表示`, value: 'switch' });
-  }
+  const ranges = [
+    ...(earlierDays.length ? [{ label: '1〜15日', value: 'early' }] : []),
+    ...(laterDays.length ? [{ label: `16〜${maxDay}日`, value: 'late' }] : []),
+  ];
   const months = Array.from({ length: 12 }, (_, i) => i + 1).filter(value => year > currentYear || value >= currentMonth);
-  const completed = session.lastCompleted ? `\n\n**入力完了**　${escapeMarkdown(session.lastCompleted)}\n続けて入力するか、「終了」で閉じてください。` : '';
-  return payload('来場日を選択', `**${venue?.name || '見学会場を選択してください'}**\n現在の選択　**${year}年${month}月${day}日**${completed}`, [
+  return payload('来場日を選択', `**${venue?.name || '見学会場を選択してください'}**\n現在の選択　**${year}年${month}月${day}日**`, [
     select(actionId(session, 'booking_venue'), '見学会場を選択', venueOptions(data, session)),
     select(actionId(session, 'year'), '年', options([currentYear, currentYear + 1, currentYear + 2, currentYear + 3], '年', year)),
     select(actionId(session, 'month'), '月', options(months, '月', month)),
-    select(actionId(session, 'day'), '日', days),
-    row(button(actionId(session, 'time'), session.lastCompleted ? '続けて入力' : '時間を選ぶ', ButtonStyle.Primary), button(actionId(session, 'close'), '終了')),
+    session.dayRangeChosen ? select(actionId(session, 'day'), '日', days) : select(actionId(session, 'range'), '日付の範囲を選択', ranges),
+    row(button(actionId(session, 'time'), '時間を選ぶ', ButtonStyle.Primary).setDisabled(!session.dayRangeChosen),
+      ...(session.dayRangeChosen ? [button(actionId(session, 'range_back'), '日付の範囲を選び直す')] : []), button(actionId(session, 'close'), '終了')),
   ]);
 }
 
@@ -310,6 +311,7 @@ async function handleAction(interaction) {
     return interaction.reply(expired);
   }
   if (session.userId !== interaction.user.id) return interaction.reply(payload('来場予約', '自分で開いた予約画面から操作してください。'));
+  if (submitting.has(session.id)) return interaction.deferUpdate();
   session.expires = Date.now() + TIMEOUT;
   if (session.kind === 'manage' && !isAdmin(interaction)) return interaction.reply(payload('来場予約', 'この操作には管理者権限が必要です。'));
   if (action === 'close') {
@@ -328,6 +330,19 @@ async function handleAction(interaction) {
     return interaction.update(dateScreen(session));
   }
   if (action === 'date') return interaction.update(dateScreen(session));
+  if (action === 'range_back') {
+    session.dayRangeChosen = false;
+    return interaction.update(dateScreen(session));
+  }
+  if (action === 'range') {
+    if (!['early', 'late'].includes(interaction.values[0])) return;
+    session.dayPage = interaction.values[0] === 'late' ? 1 : 0;
+    session.dayRangeChosen = true;
+    const [year, month] = session.date.split('-').map(Number);
+    const first = session.dayPage ? 16 : 1;
+    session.date = `${year}-${pad(month)}-${pad(first)}`;
+    return interaction.update(dateScreen(session));
+  }
   if (action === 'time') return interaction.update(timeScreen(session));
   if (['year', 'month', 'day'].includes(action)) {
     const value = interaction.values[0];
@@ -336,6 +351,7 @@ async function handleAction(interaction) {
       let [year, month, day] = session.date.split('-').map(Number);
       if (action === 'year') year = Number(value);
       if (action === 'month') month = Number(value);
+      if (action !== 'day') session.dayRangeChosen = false;
       if (action === 'day') day = Number(value);
       day = Math.min(day, new Date(Date.UTC(year, month, 0)).getUTCDate());
       session.date = `${year}-${pad(month)}-${pad(day)}`;
@@ -355,30 +371,35 @@ async function handleAction(interaction) {
     return interaction.update(timeScreen(session));
   }
   if (action === 'finish') {
-    await interaction.deferUpdate();
-    return model.serialized(interaction.guildId, async () => {
-      if (!session.name || session.confirmationId !== confirmationId) return interaction.editReply(session.name || !session.lastCompleted ? timeScreen(session) : dateScreen(session));
-      const previous = { name: session.name, time: session.time, lastCompleted: session.lastCompleted, screen: session.screen, confirmationId: session.confirmationId };
-      try {
-        await model.saveChange(interaction.guild, data => {
-          const booking = model.addBooking(data, { venueId: session.venueId, date: session.date, time: session.time, name: session.name, userId: interaction.user.id });
-          session.lastCompleted = `${booking.date} ${booking.time}　${booking.name} 様`;
-          session.name = '';
-          session.confirmationId = null;
-          session.time = '10:00';
-          session.screen = 'date';
-        });
-      } catch (error) {
-        Object.assign(session, previous);
-        const result = timeScreen(session);
-        result.embeds[0].addFields({ name: '登録できませんでした', value: error.message });
-        return interaction.editReply(result);
-      }
-      const warning = await publish(interaction.guild, session.venueId);
-      const result = dateScreen(session);
-      if (warning) result.embeds[0].addFields({ name: '表示更新', value: warning });
-      return interaction.editReply(result);
-    });
+    submitting.add(session.id);
+    try {
+      await interaction.deferUpdate();
+      return await model.serialized(interaction.guildId, async () => {
+        if (!session.name || session.confirmationId !== confirmationId) return interaction.editReply(session.name || !session.lastCompleted ? timeScreen(session) : dateScreen(session));
+        const previous = { name: session.name, time: session.time, lastCompleted: session.lastCompleted, screen: session.screen, confirmationId: session.confirmationId };
+        try {
+          await interaction.editReply(payload('来場予約', '予約を保存して、予約表の画像を生成しています…'));
+          await model.saveChange(interaction.guild, data => {
+            const booking = model.addBooking(data, { venueId: session.venueId, date: session.date, time: session.time, name: session.name, userId: interaction.user.id });
+            session.lastCompleted = `${booking.date} ${booking.time}　${booking.name} 様`;
+            session.name = '';
+            session.confirmationId = null;
+            session.time = '10:00';
+            session.screen = 'date';
+          });
+        } catch (error) {
+          Object.assign(session, previous);
+          const result = timeScreen(session);
+          result.embeds[0].addFields({ name: '登録できませんでした', value: error.message });
+          return interaction.editReply(result);
+        }
+        const warning = await publish(interaction.guild, session.venueId);
+        delete drafts(interaction.guildId)[session.id];
+        await saveDrafts(interaction.guild);
+        if (warning) return interaction.editReply(payload('来場予約を登録しました', warning));
+        return interaction.deleteReply();
+      });
+    } finally { submitting.delete(session.id); }
   }
 }
 

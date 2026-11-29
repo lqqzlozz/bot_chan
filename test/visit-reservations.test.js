@@ -171,7 +171,7 @@ test('a failed image update keeps saved bookings and is retried by the regular t
   await panel.handle(finish);
   assert.equal(model.config(f.guild.id).bookings.length, 1);
   assert.equal(venue.dirty, true);
-  assert.match(JSON.stringify(finish.responses[0].embeds[0].toJSON()), /保存されています/);
+  assert.match(JSON.stringify(finish.responses.at(-1).embeds[0].toJSON()), /保存されています/);
   message.edit = edit;
   await panel.tick(f.client);
   assert.equal(venue.dirty, false);
@@ -301,8 +301,7 @@ test('name submission and close survive a process restart with the selected date
   assert.equal(model.config(f.guild.id).bookings.length, 0);
   await restarted.handle(f.interaction(idFrom(submit.responses[0], 'finish')));
   assert.equal(model.config(f.guild.id).bookings[0].time, '09:30');
-  assert.equal(st.get(f.guild.id).visitDrafts[id].name, '');
-  assert.equal(st.get(f.guild.id).visitDrafts[id].screen, 'date');
+  assert.equal(st.get(f.guild.id).visitDrafts[id], undefined);
   const next = f.interaction('visit_book:' + venue.id);
   await restarted.handle(next);
   const close = f.interaction(idFrom(next.responses[0], 'close'));
@@ -375,49 +374,28 @@ test('existing time screens recover safely after deployment and stale actions up
   assert.equal(updates, 1);
 }));
 
-test('confirm updates the image and returns the same form to dates for another guest, then close removes it', async () => isolated(async () => {
+test('confirm shows progress, ignores duplicate clicks and closes before another reservation', async () => isolated(async () => {
   const f = fixture(), data = model.config(f.guild.id), venue = model.addVenue(data, '会場');
   venue.channelId = f.channel.id;
   await panel.tick(f.client, true);
-  const start = f.interaction('visit_book:' + venue.id);
-  await panel.handle(start);
-  const id = idFrom(start.responses[0], 'time').split(':')[1];
   for (const [index, guest] of ['山田', '佐藤'].entries()) {
-    const submit = f.interaction(`visit_session:${id}:submit`);
+    const start = f.interaction('visit_book:' + venue.id);
+    await panel.handle(start);
+    const id = idFrom(start.responses[0], 'time').split(':')[1];
+    const submit = f.interaction('visit_session:' + id + ':submit');
     submit.fields.getTextInputValue = () => guest;
     await panel.handle(submit);
-    assert.equal(data.bookings.length, index);
-    assert.equal(f.edits.length, index);
-    assert.match(submit.responses[0].embeds[0].toJSON().description, new RegExp(guest + ' 様'));
-    const controls = submit.responses[0].components.map(component => component.toJSON());
-    assert.ok(controls.at(-1).components.some(button => button.label === '入力完了' && !button.disabled));
-    assert.deepEqual(controls.at(-1).components.map(button => button.label), ['←戻る', 'お客様名を登録', '入力完了', '終了']);
     const finishId = idFrom(submit.responses[0], 'finish');
     const finish = f.interaction(finishId);
+    let deleted = false;
+    finish.deleteReply = async () => { deleted = true; };
     await Promise.all([panel.handle(finish), panel.handle(f.interaction(finishId))]);
     assert.equal(data.bookings.length, index + 1);
-    assert.equal(f.edits.length, index + 1);
-    assert.equal(finish.responses[0].embeds[0].toJSON().title, '来場日を選択');
-    const nextButtons = finish.responses[0].components.at(-1).toJSON().components;
-    assert.ok(nextButtons.some(button => button.label === '続けて入力'));
-    assert.ok(nextButtons.some(button => button.label === '終了'));
-    assert.equal(st.get(f.guild.id).visitDrafts[id].name, '');
+    assert.match(finish.responses[0].embeds[0].toJSON().description, /生成しています/);
+    assert.deepEqual(finish.responses[0].components, []);
+    assert.equal(deleted, true);
+    assert.equal(st.get(f.guild.id).visitDrafts[id], undefined);
   }
-  const close = f.interaction(`visit_session:${id}:close`);
-  let deleted = false;
-  close.message = { flags: { has: () => true } };
-  close.deleteReply = async () => { deleted = true; };
-  await panel.handle(close);
-  assert.equal(deleted, true);
-  assert.equal(st.get(f.guild.id).visitDrafts[id], undefined);
-  const another = f.interaction('visit_book:' + venue.id);
-  another.user.id = 'another-staff';
-  await panel.handle(another);
-  const newId = idFrom(another.responses[0], 'time').split(':')[1];
-  assert.notEqual(newId, id);
-  assert.equal(st.get(f.guild.id).visitDrafts[newId].userId, 'another-staff');
-  assert.equal(st.get(f.guild.id).visitDrafts[newId].name, undefined);
-  assert.equal(f.sends.length, 1);
 }));
 
 test('a failed confirm preserves the preview and an old confirm cannot register a later guest', async () => isolated(async () => {
@@ -435,17 +413,12 @@ test('a failed confirm preserves the preview and an old confirm cannot register 
   await panel.handle(failed);
   assert.equal(model.config(f.guild.id).bookings.length, 0);
   assert.equal(st.get(f.guild.id).visitDrafts[id].name, '山田');
-  assert.match(JSON.stringify(failed.responses[0].embeds[0].toJSON()), /登録できませんでした/);
+  assert.match(JSON.stringify(failed.responses.at(-1).embeds[0].toJSON()), /登録できませんでした/);
   st.save = async () => true;
   await panel.handle(f.interaction(finishId));
-  const second = f.interaction(`visit_session:${id}:submit`);
-  second.fields.getTextInputValue = () => '佐藤';
-  await panel.handle(second);
   await panel.handle(f.interaction(finishId));
   assert.equal(model.config(f.guild.id).bookings.length, 1);
-  assert.equal(st.get(f.guild.id).visitDrafts[id].name, '佐藤');
-  await panel.handle(f.interaction(idFrom(second.responses[0], 'finish')));
-  assert.equal(model.config(f.guild.id).bookings.length, 2);
+  assert.equal(st.get(f.guild.id).visitDrafts[id], undefined);
 }));
 
 test('time preview has one date-time-name line and its permanent close deletes an unconfirmed form', async () => isolated(async () => {
@@ -493,18 +466,18 @@ test('date menus omit past days and months, handle month-end pages, and refresh 
     const values = (screen, action) => screen.components.flatMap(row => row.toJSON().components)
       .find(component => component.custom_id?.endsWith(':' + action)).options.map(option => option.value);
     assert.deepEqual(values(start.responses[0], 'month'), ['11', '12']);
-    assert.deepEqual(values(start.responses[0], 'day'), ['26', '27', '28', '29', '30']);
+    assert.deepEqual(values(start.responses[0], 'range'), ['late']);
     for (const component of start.responses[0].components) component.toJSON();
     const december = f.interaction(`visit_session:${id}:month`, ['12']);
     await panel.handle(december);
-    assert.ok(values(december.responses[0], 'day').includes('switch'));
-    const early = f.interaction(`visit_session:${id}:day`, ['switch']);
+    assert.deepEqual(values(december.responses[0], 'range'), ['early', 'late']);
+    const early = f.interaction(`visit_session:${id}:range`, ['early']);
     await panel.handle(early);
-    assert.ok(values(early.responses[0], 'day').includes('01'));
+    assert.deepEqual(values(early.responses[0], 'day'), Array.from({length:15}, (_, i) => String(i + 1).padStart(2, '0')));
     const nextYear = f.interaction(`visit_session:${id}:year`, ['2027']);
     await panel.handle(nextYear);
     assert.equal(values(nextYear.responses[0], 'month').length, 12);
-    Object.assign(st.get(f.guild.id).visitDrafts[id], { date: '2026-11-26', dayPage: 0 });
+    Object.assign(st.get(f.guild.id).visitDrafts[id], { date: '2026-11-26', dayPage: 0, dayRangeChosen: true });
     model.today = () => '2026-11-27';
     const refreshed = f.interaction(`visit_session:${id}:date`);
     await panel.handle(refreshed);

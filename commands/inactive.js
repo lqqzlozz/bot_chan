@@ -28,6 +28,7 @@ module.exports = {
       return i.editReply({ content: `指定ロールを <@&${role.id}> に設定しました。期間はリセットしていません。今後の警告に適用し、すでにロールを外して警告中の人は、その警告時のロールを戻します。`, allowedMentions: { parse: [] } });
     }
     if (sub === 'enable') {
+      if (d.inactive?.enabled) return i.editReply('監視はすでに有効です。');
       const me = i.guild.members.me || await i.guild.members.fetchMe();
       if (!me.permissions.has(P.KickMembers)) return i.editReply('⚠️ Botに「メンバーをキック」権限が必要です。Botのロールより上位・同順位のメンバーは対象にできません。');
       const ch = i.options.getChannel('log');
@@ -40,7 +41,7 @@ module.exports = {
       if (previous) previous.enabled = false;
       d.inactive = { enabled: true, since: now, seenAt: now, checkedAt: 0, log: ch.id, role: role.id, exclude: i.options.getRole('exclude')?.id || null, users: {} };
       if (!await st.save(i.guild)) { d.inactive = previous; if (previous) previous.enabled = wasEnabled; return i.editReply('⚠️ 設定を保存できなかったため、新しい設定は有効化していません。#bot-config を確認してください。'); }
-      return i.editReply({ embeds: [new EmbedBuilder().setColor('#BA7517').setTitle('非アクティブ管理を有効化しました').setDescription(`今日から記録を開始します。\n指定ロール：<@&${role.id}>（警告時に解除／参加継続時は元の所持に関係なく付与）\n**3か月発言・VC参加なし → 参加意思確認の警告DM**\n「参加を続ける」でキック予定を解除し、押した日から3か月を数え直します。\n「退出する」は再確認してからキックします。\n操作も活動もなければ、警告DMから7日後にキックします。\n発言・VC参加があれば警告は解除されます。\nDMを送れない人はキックしません。\nBot・サーバー所有者・管理者・Bot管理者${d.inactive.exclude ? `・<@&${d.inactive.exclude}>` : ''}は対象外です。\nBotが閲覧できる場所の活動だけが記録対象です。\nBotが15分以上停止した場合、判定期間をリセットします。\nログ：<#${ch.id}>\n再度 enable を実行すると、全員の判定期間を今日から数え直します。`)], allowedMentions: { parse: [] } });
+      return i.editReply({ embeds: [new EmbedBuilder().setColor('#BA7517').setTitle('非アクティブ管理を有効化しました').setDescription(`今日から記録を開始します。\n指定ロール：<@&${role.id}>（警告時に解除／参加継続時は元の所持に関係なく付与）\n**3か月発言・VC参加なし → 参加意思確認の警告DM**\n「参加を続ける」でキック予定を解除し、押した日から3か月を数え直します。\n「退出する」は再確認してからキックします。\n操作も活動もなければ、警告DMから7日後にキックします。\n発言・VC参加があれば警告は解除されます。\nDMを送れない人はキックしません。\nBot・サーバー所有者・管理者・Bot管理者${d.inactive.exclude ? `・<@&${d.inactive.exclude}>` : ''}は対象外です。\nBotが閲覧できる場所の活動だけが記録対象です。\nBotの再起動や停止後も、保存済みの判定期間を引き継ぎます。\nログ：<#${ch.id}>`)], allowedMentions: { parse: [] } });
     }
     const s = d.inactive;
     const roleLabel = s?.role ? `<@&${s.role}>` : "未設定";

@@ -40,7 +40,7 @@ test('warning removes specified role only after successful DM; keep grants it re
       st.db.clear(); const f = withRole(fixture(), held);
       await inactive.sweep(f.guild, NOW);
       assert.equal(f.removes.length, held ? 1 : 0);
-      assert.match(f.warnings[0].embeds[0].toJSON().fields[0].value, /元々持っていなくても/);
+      assert.match(f.warnings[0].embeds[0].toJSON().description, /参加を続ける/);
       const keep = click(f, 'keep', f.s.users.member.warningToken); await keep.run();
       assert.deepEqual(f.adds, ['participant']); assert.equal(f.member.roles.cache.has('participant'), true);
       assert.equal(f.s.users.member.warningAt, undefined); assert.equal(f.s.users.member.suspendedRole, undefined);
@@ -168,9 +168,10 @@ test('calendar months clamp month-end correctly', () => {
   assert.equal(new Date(inactive.threeMonths(Date.parse('2026-01-31T10:00:00+09:00'))).toISOString(), '2026-04-30T01:00:00.000Z');
 });
 
-test('no kick before warning or grace; after seven days fresh eligibility is checked', async () => {
+test('after seven days an eligible member requires admin approval before a kick', async () => {
   const save = st.save, clock = Date.now; st.save = async () => true; Date.now = () => NOW;
-  const { guild, s, warnings, kicks } = fixture();
+  const { guild, s, warnings, kicks, logs } = fixture();
+  s.approvalChannelId = s.log;
   try {
     await inactive.sweep(guild, NOW);
     assert.equal(warnings.length, 1); assert.equal(kicks.length, 0);
@@ -178,7 +179,8 @@ test('no kick before warning or grace; after seven days fresh eligibility is che
     s.seenAt = NOW + 6 * DAY; Date.now = () => s.seenAt;
     await inactive.sweep(guild, s.seenAt); assert.equal(kicks.length, 0);
     s.seenAt = NOW + 7 * DAY; Date.now = () => s.seenAt;
-    await inactive.sweep(guild, s.seenAt); assert.equal(kicks.length, 1);
+    await inactive.sweep(guild, s.seenAt); assert.equal(kicks.length, 0);
+    assert.match(logs.at(-1).content, /キック確認/);
   } finally { st.save = save; Date.now = clock; st.db.clear(); }
 });
 
@@ -212,13 +214,17 @@ test('message or VC activity cancels warning; bots, admins, owners, exempt roles
   st.db.clear();
 });
 
-test('offline period resets observation instead of assuming inactivity; persistence failure stops automation', async () => {
+test('an outage preserves observation, activity and warning state; persistence failure stops automation', async () => {
   const save = st.save; st.save = async () => true;
   const { guild, s, warnings, kicks } = fixture();
   s.seenAt = NOW - 3600000;
+  const since = s.since;
+  const pending = { at: since, warningAt: NOW - DAY, warningToken: 'original', suspendedRole: 'participant' };
+  s.users.member = { ...pending };
   try {
     await inactive.sweep(guild, NOW);
-    assert.equal(s.since, NOW); assert.equal(warnings.length, 0); assert.equal(kicks.length, 0);
+    assert.equal(s.since, since); assert.deepEqual(s.users.member, pending);
+    assert.equal(warnings.length, 0); assert.equal(kicks.length, 0);
     st.save = async () => false;
     s.checkedAt = 0;
     await inactive.sweep(guild, NOW + 60000);

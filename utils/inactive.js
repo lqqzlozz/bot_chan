@@ -153,12 +153,6 @@ async function sweep(guild, now = Date.now()) {
   if (!s?.enabled || running.has(guild.id)) return;
   running.add(guild.id);
   try {
-    // 記録していない時間を「活動なし」とみなさない。
-    if (now - s.seenAt > 15 * 60000) {
-      s.since = now;
-      for (const u of Object.values(s.users)) { if (u.suspendedRole) u.restoreRole = u.suspendedRole; clearWarning(u); }
-      await log(guild, s, `BOTが15分以上活動を確認できなかったため、判定期間を今日から${s.months || 3}か月にリセットしました。`);
-    }
     s.seenAt = now;
     if (!await persist(guild, s)) return;
     // 活動再開・停止後の復元は、1時間ごとの候補判定を待たずに処理する。

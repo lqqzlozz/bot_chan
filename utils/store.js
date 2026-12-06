@@ -6,6 +6,8 @@ const FILE = 'config.json';
 
 const db = new Map();    // guildId -> data
 const last = new Map();  // guildId -> 保存メッセージID
+const loadedChannels = new Map();
+const loading = new Map();
 const tmr = new Map();   // 遅延保存用
 const q = new Map();     // 保存の順番待ち
 const failures = new Map(); // guildId -> 最後の保存失敗理由
@@ -21,25 +23,45 @@ function get(gid) {
   return db.get(gid);
 }
 
-async function load(g) {
-  const ch = findCh(g);
-  if (!ch) return;
-  const msgs = await ch.messages.fetch({ limit: 20 }).catch(() => null);
-  if (!msgs) return;
-  const m = msgs.find(x => x.author.id === g.client.user.id && x.attachments.some(a => a.name === FILE));
-  if (!m) return;
-  try {
-    const url = m.attachments.find(a => a.name === FILE).url;
-    const d = await (await fetch(url)).json();
-    db.set(g.id, { ...blank(), ...d });
-    last.set(g.id, m.id);
-  } catch (e) {
-    console.error(`読み込み失敗 ${g.name}:`, e.message);
+async function readConfig(g, ch) {
+  const { PermissionFlagsBits: P } = require('discord.js');
+  const me = g.members.me || await g.members.fetchMe();
+  if (!ch.permissionsFor(me)?.has([P.ViewChannel, P.ReadMessageHistory])) {
+    throw new Error('#bot-config の閲覧・履歴を読む権限が必要です。');
   }
+  let before;
+  for (;;) {
+    const page = await ch.messages.fetch({ limit: 100, before, cache: false });
+    const message = page.find(m => m.author.id === g.client.user.id && m.attachments.some(a => a.name === FILE));
+    if (message) {
+      const url = message.attachments.find(a => a.name === FILE).url;
+      const response = await fetch(url, { signal: AbortSignal.timeout(15000) });
+      if (!response.ok) throw new Error(`config.json の取得失敗（HTTP ${response.status}）`);
+      const data = await response.json();
+      if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('config.json の形式が不正です。');
+      db.set(g.id, { ...blank(), ...data });
+      last.set(g.id, message.id);
+      break;
+    }
+    if (page.size < 100) { last.delete(g.id); break; }
+    before = page.last().id;
+  }
+  loadedChannels.set(g.id, ch.id);
+}
+
+async function ensureLoaded(g, ch) {
+  if (loadedChannels.get(g.id) === ch.id) return;
+  if (!loading.has(ch.id)) loading.set(ch.id, readConfig(g, ch).finally(() => loading.delete(ch.id)));
+  await loading.get(ch.id);
 }
 
 async function loadAll(client) {
-  for (const g of client.guilds.cache.values()) await load(g);
+  for (const g of client.guilds.cache.values()) {
+    const ch = findCh(g);
+    if (!ch) continue;
+    try { await ensureLoaded(g, ch); }
+    catch (e) { failures.set(g.id, e.message); console.error(`読み込み失敗 ${g.name}:`, e.message); }
+  }
 }
 
 async function write(g) {
@@ -53,18 +75,28 @@ async function write(g) {
     const missing = needed.filter(([flag]) => !perms?.has(flag)).map(([, label]) => label);
     if (missing.length) throw new Error(`#bot-config でBotの権限が不足しています：${missing.join('・')}`);
   }
+  if (loadedChannels.get(g.id) !== ch.id) {
+    await ensureLoaded(g, ch);
+    if (last.has(g.id)) throw new Error('既存の設定を復元しました。変更をもう一度実行してください。');
+  }
   const buf = Buffer.from(JSON.stringify(get(g.id), null, 2));
   const f = new AttachmentBuilder(buf, { name: FILE });
   const content = `Botの設定保存用ファイルです。この投稿は設定変更時に更新されます。\n最終保存：<t:${Math.floor(Date.now() / 1000)}:F>\nこのチャンネルとファイルは削除しないでください。`;
 
   // 前のがあればファイルを差し替えて編集（新規投稿しない）
-  const old = last.get(g.id) && await ch.messages.fetch(last.get(g.id)).catch(() => null);
-  if (old) {
-    const ok = await old.edit({ content, files: [f], attachments: [] }).catch(() => null);
-    if (ok) return true;
+  if (last.has(g.id)) {
+    try {
+      await ch.messages.edit(last.get(g.id), { content, files: [f], attachments: [] });
+      return true;
+    } catch (error) {
+      if (error.code !== 10008) throw error;
+    }
   }
 
-  const m = await ch.send({ content, files: [f], flags: MessageFlags.SuppressNotifications });
+  const m = await ch.send({ content, files: [f], flags: MessageFlags.SuppressNotifications }).catch(error => {
+    loadedChannels.delete(g.id);
+    throw error;
+  });
   last.set(g.id, m.id);
   return true;
 }

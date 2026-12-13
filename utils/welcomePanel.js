@@ -1,11 +1,11 @@
 const { ActionRowBuilder, ButtonBuilder, ButtonStyle, ContainerBuilder, TextDisplayBuilder, MessageFlags, ModalBuilder, TextInputBuilder, TextInputStyle, StringSelectMenuBuilder } = require('discord.js');
 const st = require('./store');
 const { jstToday } = require('./imageGenerator');
+const { locked, saveBookings, ordered, bookingLine } = require('./welcome');
 
 const GUILD = '1496054346385723472';
 const CHANNEL = '1496130366145298473';
 const sessions = new Map();
-const locks = new Map();
 const stickyJobs = new Map();
 const stickyTimers = new Map();
 const privateViews = new Map();
@@ -14,8 +14,10 @@ const v2 = (...components) => ({components, flags: MessageFlags.IsComponentsV2, 
 const txt = s => new TextDisplayBuilder().setContent(s);
 const button = (id,label,style) => new ButtonBuilder().setCustomId(id).setLabel(label).setStyle(style);
 const panel = () => new ContainerBuilder().addTextDisplayComponents(txt('## Welcome｜来場予約管理\n来場予約の登録・削除はこちらから。')).addActionRowComponents(new ActionRowBuilder().addComponents(button('wel_create','来場予約を作成する',ButtonStyle.Primary),button('wel_delete','来場予約を削除する',ButtonStyle.Danger)));
-const itemPanel = (r) => new ContainerBuilder().addTextDisplayComponents(txt(`### 来場予約\n**${r.date}　${r.time}**\n**${r.name}**\n登録者：<@${r.user}>`)).addActionRowComponents(new ActionRowBuilder().addComponents(button(`wel_remove:${r.id}`,'🗑️ 予約を削除',ButtonStyle.Danger)));
-const removedPanel = r => new ContainerBuilder().addTextDisplayComponents(txt(`### 来場予約｜キャンセル済み\n~~${r.date}　${r.time}　${r.name}~~`));
+const itemPanel = r => new ContainerBuilder().addTextDisplayComponents(txt(`### 来場予約\n**${bookingLine(r)}**\n登録者：<@${r.user}>`)).addActionRowComponents(new ActionRowBuilder().addComponents(button(`wel_remove:${r.id}`,'🗑️ 予約を削除',ButtonStyle.Danger)));
+const removedPanel = r => new ContainerBuilder().addTextDisplayComponents(txt(`### 来場予約｜キャンセル済み\n~~${bookingLine(r)}~~`));
+const statusPanel = text => v2(new ContainerBuilder().addTextDisplayComponents(txt(text)));
+const retryText = '予約の変更は保存しました。Welcomeの更新に失敗したため、次の定時チェックで再試行します。';
 const validDate = v => {if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return false; const d=new Date(v+'T00:00:00Z');return !Number.isNaN(d.valueOf())&&d.toISOString().slice(0,10)===v;};
 const validTime = v => /^([01]\d|2[0-3]):[0-5]\d$/.test(v);
 const normalizeName = s => s.trim().replace(/(?:[\s　]*(?:様|さん))+\s*$/u,'').trim().replace(/\s+/g,'　')+'　様';
@@ -107,12 +109,11 @@ function bookingStep(user,notice='') {
  return v2(selectContainer,actionContainer);
 }
 function nameModal(){return new ModalBuilder().setCustomId('wel_submit').setTitle('お客様名を入力').addComponents(new ActionRowBuilder().addComponents(new TextInputBuilder().setCustomId('name').setLabel('お客様名（敬称略）').setStyle(TextInputStyle.Short).setRequired(true)));}
-async function locked(guild, fn) {const prior=locks.get(guild.id)||Promise.resolve();const next=prior.catch(()=>{}).then(fn);locks.set(guild.id,next);try{return await next;}finally{if(locks.get(guild.id)===next)locks.delete(guild.id);}}
 async function refresh(guild,date) {
  const d=st.get(guild.id);const day=d.welcome?.[date];if(!day)return;
- const channel=await guild.channels.fetch(CHANNEL);
  let changed=false;
  if(day.msg){
+  const channel=await guild.channels.fetch(CHANNEL);
   let old;
   try{old=await channel.messages.fetch(day.msg);}catch(e){if(e.code!==10008)throw e;}
   // Remove only the redundant bot text list, preserving reservation cards and legacy registrations.
@@ -120,7 +121,7 @@ async function refresh(guild,date) {
    await old.delete();delete day.msg;changed=true;
   }
  }
- if(!day.guests?.length){delete d.welcome[date];changed=true;}
+ if(!day.guests?.length&&!day.daily&&!day.rem){delete d.welcome[date];changed=true;}
  return changed;
 }
 async function handle(interaction){
@@ -149,27 +150,35 @@ async function handle(interaction){
    return interaction.isFromMessage()?interaction.update(payload):openPrivate(interaction,payload);
   }
   s.items.push({date:s.date,time:s.time,name:normalizeName(raw)});
-  const rows=s.items.map(x=>`${x.date} ${x.time}　${x.name}`).join('\n');
+  const rows=ordered(s.items).map(bookingLine).join('\n');
   const payload=v2(new ContainerBuilder().addTextDisplayComponents(txt(`**入力中：${s.items.length}組**\n${rows}`)).addActionRowComponents(new ActionRowBuilder().addComponents(button('wel_next','＋ 続けて登録',ButtonStyle.Secondary),button('wel_finish','完了',ButtonStyle.Success),button('wel_cancel','キャンセル',ButtonStyle.Danger))));
   return interaction.isFromMessage()?interaction.update(payload):openPrivate(interaction,payload);
  }
  if(id==='wel_cancel'){await interaction.deferUpdate();sessions.delete(interaction.user.id);return closePrivate(interaction);}
  if(id==='wel_finish'){
   const s=sessions.get(interaction.user.id);if(!s?.items.length)return interaction.reply({content:'登録する予約がありません。',flags:MessageFlags.Ephemeral});
-  await interaction.deferUpdate();
-  await locked(interaction.guild,async()=>{
-   const d=st.get(interaction.guildId);d.welcome ||= {};
-   for(const x of s.items){
-    const day=d.welcome[x.date]||={ch:CHANNEL,guests:[],rem:false};
-    if(day.guests.some(r=>r.time===x.time&&r.name===x.name))continue;
-    const rid=`${Date.now().toString(36)}${Math.random().toString(36).slice(2,8)}`;
-    const r={...x,id:rid,user:interaction.user.id,ch:CHANNEL};
-    const msg=await interaction.channel.send(v2(itemPanel(r)));r.msg=msg.id;day.guests.push(r);
-   }
-   for(const date of new Set(s.items.map(x=>x.date)))await refresh(interaction.guild,date);
-   if(!await st.save(interaction.guild))throw new Error('来場予約を保存できませんでした。');
-  });
-  sessions.delete(interaction.user.id);return closePrivate(interaction);
+  if(s.saving)return interaction.deferUpdate();
+  s.saving=true;
+  try {
+   await interaction.update(statusPanel('来場予約を登録中です…'));
+   const ready=await locked(interaction.guild,async()=>{
+    const d=st.get(interaction.guildId);d.welcome ||= {};
+    const changed=new Set();
+    for(const x of ordered(s.items)){
+     const day=d.welcome[x.date]||={ch:CHANNEL,guests:[],rem:false};
+     if(day.guests.some(r=>r.time===x.time&&r.name===x.name))continue;
+     const rid=`${Date.now().toString(36)}${Math.random().toString(36).slice(2,8)}`;
+     const r={...x,id:rid,user:interaction.user.id,ch:CHANNEL};
+     const msg=await interaction.channel.send(v2(itemPanel(r)));r.msg=msg.id;day.guests.push(r);
+     changed.add(x.date);
+    }
+    for(const date of changed)await refresh(interaction.guild,date);
+    return saveBookings(interaction.guild,changed,text=>interaction.editReply(statusPanel(text)));
+   });
+   if(sessions.get(interaction.user.id)===s)sessions.delete(interaction.user.id);
+   if(!ready)return interaction.editReply(statusPanel(retryText));
+   return closePrivate(interaction);
+  } finally { s.saving=false; }
  }
  if(id==='wel_delete'){
   const list=allReservations(interaction.guild).filter(x=>x.date>=dateToday());
@@ -188,24 +197,27 @@ async function handle(interaction){
   const r=allReservations(interaction.guild).find(x=>x.id===rid);
   if(!r)return interaction.reply({content:'予約が見つかりません。',flags:MessageFlags.Ephemeral});
   const row=new ActionRowBuilder().addComponents(button(`wel_confirm:${rid}`,'削除する',ButtonStyle.Danger),button('wel_abort','戻る',ButtonStyle.Secondary));
-  const p={content:`**この予約を削除しますか？**\n${r.date} ${r.time}　${r.name}`,components:[row]};
+  const p={content:`**この予約を削除しますか？**\n${bookingLine(r)}`,components:[row]};
   if(id==='wel_pick')return interaction.update(p);
   return openPrivate(interaction,p);
  }
  if(id==='wel_abort'){await interaction.deferUpdate();return closePrivate(interaction);}
  if(id.startsWith('wel_confirm:')){
-  await interaction.deferUpdate();
+  await interaction.update({content:'来場予約を取り消し中です…',components:[]});
   const rid=id.slice('wel_confirm:'.length);
-  await locked(interaction.guild,async()=>{
+  const ready=await locked(interaction.guild,async()=>{
    const d=st.get(interaction.guildId);
    for(const [date,day] of Object.entries(d.welcome||{})){
     const i=day.guests.findIndex((r,index)=>(r.id||`legacy:${date}:${index}`)===rid);
     if(i<0)continue;
     const [r]=day.guests.splice(i,1);
     if(r.msg){const msg=await interaction.channel.messages.fetch(r.msg).catch(()=>null);if(msg)await msg.edit(v2(removedPanel(r))).catch(()=>null);}
-    await refresh(interaction.guild,date);if(!await st.save(interaction.guild))throw new Error('予約の削除を保存できませんでした。');break;
+    await refresh(interaction.guild,date);
+    return saveBookings(interaction.guild,new Set([date]),content=>interaction.editReply({content,components:[]}));
    }
+   return true;
   });
+  if(!ready)return interaction.editReply({content:retryText,components:[]});
   return closePrivate(interaction);
  }
 }

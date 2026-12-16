@@ -58,6 +58,7 @@ async function readConfig(g, ch) {
     if (page.size < 100) { last.delete(g.id); break; }
     before = page.last().id;
   }
+  saved.delete(g.id);
   loadedChannels.set(g.id, ch.id);
 }
 
@@ -76,7 +77,7 @@ async function loadAll(client) {
   }
 }
 
-async function write(g) {
+async function write(g, force = false) {
   const ch = findCh(g);
   if (!ch) throw new Error('#bot-config が見つかりません。/setup で準備してください。');
   const me = g.members?.me;
@@ -93,7 +94,7 @@ async function write(g) {
   }
   const buf = Buffer.from(JSON.stringify(get(g.id)));
   const prior = saved.get(g.id);
-  if (prior?.channel === ch.id && last.has(g.id) && prior.buf.equals(buf)) return true;
+  if (!force && prior?.channel === ch.id && last.has(g.id) && prior.buf.equals(buf)) return true;
   const f = new AttachmentBuilder(buf, { name: FILE });
   const content = `Botの設定保存用ファイルです。この投稿は設定変更時に更新されます。\n最終保存：<t:${Math.floor(Date.now() / 1000)}:F>\nこのチャンネルとファイルは削除しないでください。`;
 
@@ -120,9 +121,9 @@ async function write(g) {
 }
 
 // 書き込みが被らないよう順番に
-function save(g) {
+function save(g, {force = false} = {}) {
   const p = (q.get(g.id) || Promise.resolve())
-    .then(async () => { await write(g); failures.delete(g.id); retry.delete(g.id); return true; })
+    .then(async () => { await write(g, force); failures.delete(g.id); retry.delete(g.id); return true; })
     .catch(e => { failures.set(g.id, e.message); console.error(`設定保存失敗 ${g.name} (${g.id}):`, e.message); return false; });
   q.set(g.id, p);
   return p;

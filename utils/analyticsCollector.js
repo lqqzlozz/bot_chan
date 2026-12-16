@@ -23,14 +23,14 @@ function sampleMembers(g,at=Date.now()){
   const key=dayKey(at), exists=Boolean(history(g)[key]);
   const d=record(g,at), count=g.memberCount??d.members;
   if(!exists || count!==d.members || at-(d.observedAt||0)>=CHECKPOINT){
-    d.members=count;d.observedAt=at;prune(g);st.saveLater(g,CHECKPOINT);
+    d.members=count;d.observedAt=at;prune(g);st.saveLater(g,CHECKPOINT,'analytics');
   }
 }
 function memberEvent(g,kind){
   const d=record(g);
   d[kind]++; // イベントを受信した件数だけ計上（過去分は補完しない）
   d.members=g.memberCount||d.members;
-  d.observedAt=Date.now();prune(g);st.saveLater(g,10000);
+  d.observedAt=Date.now();prune(g);st.saveLater(g,CHECKPOINT,'analytics');
 }
 function voiceChannels(g){
   return new Set(g.channels.cache.filter(c=>(c.type===2)&&c.id!==g.afkChannelId&&c.members.filter(m=>!m.user.bot).size>=2).map(c=>c.id));
@@ -63,7 +63,7 @@ function voiceChanged(g){
   const prev=live.get(g.id),next=voiceChannels(g);
   for(const id of next)if(!prev.channels.has(id)){record(g,now).vcCalls++;changed=true;}
   prev.channels=next;
-  if(changed){prune(g);st.saveLater(g,CHECKPOINT);}
+  if(changed){prune(g);st.saveLater(g,CHECKPOINT,'analytics');}
 }
 function initialize(client){
   for(const g of client.guilds.cache.values()){

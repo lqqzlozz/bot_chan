@@ -133,4 +133,4 @@ async function publishInternal(guild){
  if(!msg)msg=await ch.send({...body,flags:MessageFlags.IsComponentsV2 | MessageFlags.SuppressNotifications});
  if(d.managementLogMessageId!==msg.id || metadataPending.has(guild.id)){d.managementLogMessageId=msg.id;metadataPending.add(guild.id);if(!await st.save(guild))throw Error('管理ログ投稿IDの保存失敗');metadataPending.delete(guild.id);}
 }
-module.exports={compact,record,summary,view,publish,needsRetry:guildId=>pending.has(guildId)};
+module.exports={compact,record,summary,view,publish,needsRetry:guildId=>pending.has(guildId),schedule:guildId=>pending.add(guildId)};

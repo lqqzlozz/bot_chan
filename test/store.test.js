@@ -46,6 +46,7 @@ test('unreadable or buried configuration cannot be replaced by a fresh post', as
   assert.equal(st.get(guild.id).vc, 'voice');
   assert.equal(await st.save(guild), true);
   assert.deepEqual(edits[0].history, ['prior']);
+  st.get(guild.id).vc = 'changed';
   ch.messages.edit = async () => { throw Object.assign(new Error('temporarily unavailable'), { code: 503 }); };
   assert.equal(await st.save(guild), false);
   assert.equal(sends.length, 0);

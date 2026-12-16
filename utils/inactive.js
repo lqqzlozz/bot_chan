@@ -107,7 +107,7 @@ async function log(guild, s, text) {
 }
 
 async function persist(guild, s) {
-  if (await st.save(guild)) return true;
+  if (await st.save(guild,{source:'inactive'})) return true;
   s.enabled = false;
   await log(guild, s, '⚠️ 設定を保存できないため、自動キックを停止しました。#bot-config を確認してから再度有効化してください。').catch(() => null);
   return false;
@@ -164,7 +164,7 @@ async function sweep(guild, now = Date.now()) {
     const checkDue = now - (s.checkedAt || 0) >= 3600000;
     // No warnings, approvals or role changes are made in an idle sweep.
     if(!recoveryPending && !checkDue){
-      st.saveLater(guild, CHECKPOINT);
+      st.saveLater(guild, CHECKPOINT,'inactive');
       return;
     }
     // Always verify durable state before any recovery or warning workflow.

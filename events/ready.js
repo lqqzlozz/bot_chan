@@ -73,6 +73,7 @@ module.exports = {
     setTimeout(() => intro.retryPending(client).catch(e => console.error('自己紹介再取得エラー:', e)), 30000);
     every(10 * 60000, () => intro.retryPending(client));
 
+    every(60000,()=>require('../utils/bandwidthMetrics').flush());
     analytics.initialize(client);
     setInterval(()=>analytics.tick(client),60000);
     await vr.init(client).catch(e => console.error('VC集計の初期化エラー:', e.message));

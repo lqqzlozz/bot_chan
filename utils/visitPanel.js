@@ -1,7 +1,7 @@
 const { EmbedBuilder, AttachmentBuilder, ActionRowBuilder, ButtonBuilder, ButtonStyle,
   StringSelectMenuBuilder, ChannelSelectMenuBuilder, ChannelType, ModalBuilder,
   TextInputBuilder, TextInputStyle, PermissionFlagsBits, MessageFlags, escapeMarkdown } = require('discord.js');
-const { randomUUID } = require('node:crypto');
+const { randomUUID, createHash } = require('node:crypto');
 const model = require('./visitReservations');
 const st = require('./store');
 const { isAdmin } = require('./perm');
@@ -9,6 +9,16 @@ const image = require('./visitImage');
 
 const TIMEOUT = 5 * 60 * 1000;
 const submitting = new Set();
+const published = new Map(); // confirmed message + display fingerprint, in-memory only
+const venueRetry = new Map();
+const uploadStats = new Map();
+function measureBoard(guild, content) {
+  const hour=Math.floor(Date.now()/3600000), k=guild.id;
+  const previous=uploadStats.get(k);
+  if(previous && previous.hour!==hour)console.log('bandwidth_visit_hour',JSON.stringify({guildId:k,...previous}));
+  const stat=previous?.hour===hour?previous:{hour,attempts:0,bytes:0};
+  stat.attempts++;stat.bytes+=(content.files||[]).reduce((n,f)=>n+(f.attachment?.length||0),0);uploadStats.set(k,stat);
+}
 const drafts = guildId => (st.get(guildId).visitDrafts ||= {});
 const row = (...components) => new ActionRowBuilder().addComponents(...components);
 const button = (id, label, style = ButtonStyle.Secondary) => new ButtonBuilder().setCustomId(id).setLabel(label).setStyle(style);
@@ -206,8 +216,15 @@ async function syncVenue(guild, venueId) {
     message = recent.find(item => item.author.id === guild.client.user.id && item.components?.some(component =>
       component.components?.some(button => button.customId === `visit_book:${venue.id}`)));
   }
-  const content = await boardPayload(data, venue);
-  message = message ? await message.edit(content) : await channel.send(content);
+  const key = `${guild.id}:${venue.id}`;
+  const fingerprint = createHash('sha256').update(JSON.stringify({name:venue.name,view:model.schedule(data,venue.id,venue.page),controls:boardControls(venue,model.schedule(data,venue.id,venue.page)).map(c=>c.toJSON())})).digest('hex');
+  const previous = published.get(key);
+  if(!message || previous?.messageId!==message.id || previous?.fingerprint!==fingerprint){
+    const content = await boardPayload(data, venue);
+    measureBoard(guild,content);
+    message = message ? await message.edit(content) : await channel.send(content);
+    published.set(key,{messageId:message.id,fingerprint});
+  }
   venue.messageId = message.id;
   venue.renderedDate = model.today();
   venue.dirty = false;
@@ -232,8 +249,11 @@ async function syncVenue(guild, venueId) {
 }
 
 async function publish(guild, venueId) {
-  try { await syncVenue(guild, venueId); return null; }
+  const key=`${guild.id}:${venueId}`;
+  try { await syncVenue(guild, venueId); venueRetry.delete(key); return null; }
   catch (error) {
+    const delay=Math.min(30*60000,Math.max(60000,(venueRetry.get(key)?.delay||30000)*2));
+    venueRetry.set(key,{delay,at:Date.now()+delay});
     const venue = model.config(guild.id).venues.find(item => item.id === venueId);
     if (venue) venue.dirty = true;
     console.error('来場予約表の更新失敗:', error.message);
@@ -537,6 +557,8 @@ async function tick(client, force = false) {
   if (!guild) return;
   await model.serialized(guild.id, async () => {
     for (const venue of model.config(guild.id).venues) {
+      const retry=venueRetry.get(`${guild.id}:${venue.id}`);
+      if (!force && retry && retry.at>Date.now()) continue;
       if (venue.channelId && (force || venue.dirty || venue.renderedDate !== model.today() || venue.retired?.length)) await publish(guild, venue.id);
     }
   });

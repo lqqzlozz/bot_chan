@@ -86,7 +86,7 @@ function record(guild, user, at = Date.now()) {
     // Do not batch revocation of an outstanding warning or approval.
     void persist(guild,s).catch(e=>console.error('活動再開の保存失敗:',e.message));
   } else if (!flush.has(guild.id)) {
-    const t = setTimeout(() => { flush.delete(guild.id); void persist(guild,s).catch(e=>console.error('活動履歴の保存失敗:',e.message)); }, CHECKPOINT);
+    const t = setTimeout(() => { flush.delete(guild.id); if(st.get(guild.id).inactive!==s || !s.enabled)return; void persist(guild,s).catch(e=>console.error('活動履歴の保存失敗:',e.message)); }, CHECKPOINT);
     t.unref?.(); flush.set(guild.id, t);
   }
 }
@@ -207,7 +207,7 @@ async function sweep(guild, now = Date.now()) {
         await issueWarning(guild, m, s, u, now);
         continue;
       }
-      if (now < u.warningAt + GRACE || (u.approvalToken && u.approvalMessage)) continue;
+      if (now < u.warningAt + GRACE) continue;
       // 直前の再取得後も、除外・参加日・VC・最新の発言時刻を再判定する。
       const fresh = await guild.members.fetch({ user: m.id, force: true }).catch(() => null);
       if (!fresh || !s.enabled || locked(guild.id, m.id) || !u.warningAt || !eligible(fresh, s, Date.now())) continue;

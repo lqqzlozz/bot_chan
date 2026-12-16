@@ -88,19 +88,19 @@ module.exports = {
     await tickEntry();
     every(60000, tickEntry);
 
-    // アラーム 1分ごとチェック
-    let prev = '';
-    every(20000, async () => {
-      const now = new Date().toLocaleTimeString('ja-JP', { timeZone: 'Asia/Tokyo', hour: '2-digit', minute: '2-digit', hour12: false });
-      if (now === prev) return;
-      prev = now;
-
-      // 来客リマインド
-      await wel.tick(client, now).catch(e => console.error('リマインド処理エラー:', e.message));
-      await vr.tick(client).catch(e => console.error('VC集計エラー:', e.message));
-      await bump.tick(client).catch(e => console.error('bumpエラー:', e.message));
-
-      await alarm.tick(client, now).catch(e => console.error('アラーム処理エラー:', e.message));
-    });
+    // Independent minute gates prevent slow VC/Welcome network work from blocking alarms.
+    const minuteJob = fn => {
+      let previous='';
+      every(20000, async()=>{
+        const now=new Date().toLocaleTimeString('ja-JP',{timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit',hour12:false});
+        if(now===previous)return;
+        previous=now;
+        await fn(now);
+      });
+    };
+    minuteJob(now=>alarm.tick(client,now));
+    minuteJob(now=>wel.tick(client,now));
+    minuteJob(()=>vr.tick(client));
+    minuteJob(()=>bump.tick(client));
   },
 };

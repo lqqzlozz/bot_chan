@@ -1,5 +1,7 @@
 const st=require('./store');
 const pending=new Set();
+const inFlight=new Map();
+const metadataPending=new Set();
 const {MessageFlags,PermissionFlagsBits,ActionRowBuilder,ButtonBuilder,ButtonStyle,ContainerBuilder,TextDisplayBuilder,SeparatorBuilder}=require('discord.js');
 // Record only intentional configuration values; exclude UID, member history, message bodies.
 const fields=[
@@ -103,8 +105,10 @@ function summary(guildId,page=0){
 async function publish(guild){
  if(!st.findCh(guild)) return;
  pending.add(guild.id);
- await publishInternal(guild);
- pending.delete(guild.id);
+ const previous=inFlight.get(guild.id)||Promise.resolve();
+ const job=previous.catch(()=>{}).then(async()=>{pending.add(guild.id);await publishInternal(guild);pending.delete(guild.id);});
+ inFlight.set(guild.id,job);
+ try{await job;}finally{if(inFlight.get(guild.id)===job)inFlight.delete(guild.id);}
 }
 async function publishInternal(guild){
  const ch=st.findCh(guild);if(!ch)throw Error('#bot-configが見つかりません');
@@ -124,9 +128,9 @@ async function publishInternal(guild){
   const buttonId=JSON.stringify(current||{}).match(/pt_audit_(?:prev|next)_(\d+)/);
   const index=buttonId?Number(buttonId[1]):0;
   const desired=view(guild.id,index);
-  if(JSON.stringify(msg.components?.map(c=>c.toJSON?.()||c))===JSON.stringify(desired.components.map(c=>c.toJSON?.()||c)))return;
+  if(JSON.stringify(msg.components?.map(c=>c.toJSON?.()||c))!==JSON.stringify(desired.components.map(c=>c.toJSON?.()||c)))
   try{await msg.edit(desired);}catch(e){console.warn('古い管理ログを更新できないため再作成:',guild.id,e.message);msg=null;}}
  if(!msg)msg=await ch.send({...body,flags:MessageFlags.IsComponentsV2 | MessageFlags.SuppressNotifications});
- if(d.managementLogMessageId!==msg.id){d.managementLogMessageId=msg.id;if(!await st.save(guild))throw Error('管理ログ投稿IDの保存失敗');}
+ if(d.managementLogMessageId!==msg.id || metadataPending.has(guild.id)){d.managementLogMessageId=msg.id;metadataPending.add(guild.id);if(!await st.save(guild))throw Error('管理ログ投稿IDの保存失敗');metadataPending.delete(guild.id);}
 }
 module.exports={compact,record,summary,view,publish,needsRetry:guildId=>pending.has(guildId)};

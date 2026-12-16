@@ -8,6 +8,15 @@ const alarm = require('../utils/alarm');
 const inactive = require('../utils/inactive');
 const { syncAll } = require('../utils/registerCommands');
 const analytics = require('../utils/analyticsCollector');
+// Avoid overlap when network calls outlive their tick interval.
+function every(ms, fn) {
+  let running=false;
+  return setInterval(async()=>{
+    if(running)return;
+    running=true;
+    try{await fn();}catch(e){console.error('定期処理エラー:',e.message);}finally{running=false;}
+  },ms);
+}
 
 module.exports = {
   name: 'clientReady',
@@ -20,7 +29,7 @@ module.exports = {
     const visit = require('../utils/visitPanel');
     await visit.ensureSetup(client).catch(error => console.error('来場予約の設定パネル設置失敗:', error.message));
     await visit.tick(client, true).catch(error => console.error('来場予約表の復元失敗:', error.message));
-    setInterval(() => visit.tick(client).catch(error => console.error('来場予約表の更新失敗:', error.message)), 60000);
+    every(60000, () => visit.tick(client));
     for (const guild of client.guilds.cache.values()) {
       await require('../utils/entryPanel').refresh(guild, client.user.id)
         .catch(error => console.error('参加募集の起動時更新エラー:', error.message));
@@ -29,7 +38,7 @@ module.exports = {
     const seasonPosts = require('../utils/seasonPosts');
     await seasonPosts.refresh(client).catch(e => console.error('日程の表示更新エラー:', e.message));
     await seasonPosts.tick(client).catch(e => console.error('日程リマインドエラー:', e.message));
-    setInterval(() => seasonPosts.tick(client).catch(e => console.error('日程リマインドエラー:', e.message)), 60000);
+    every(60000, () => seasonPosts.tick(client));
     const rest = new REST({ version: '10' }).setToken(process.env.DISCORD_TOKEN);
     try {
       await syncAll(client, rest);
@@ -38,6 +47,7 @@ module.exports = {
     }
 
     for(const guild of client.guilds.cache.values()){
+      if(!st.findCh(guild))continue;
       await require('../utils/managementPanel').ensure(guild).catch(e=>console.error('管理パネルの自動設置失敗:',guild.id,e.message));
       await require('../utils/managementAudit').publish(guild).catch(e=>console.error('管理ログの自動設置失敗:',guild.id,e.message));
     }
@@ -49,36 +59,38 @@ module.exports = {
 
     // Retry audit message synchronization if a transient Discord error prevented an edit.
     // Keep the number of API calls low by checking only once every 15 minutes.
-    setInterval(async()=>{
+    every(15*60*1000,async()=>{
+      const audit=require('../utils/managementAudit');
       for(const guild of client.guilds.cache.values()){
-        await require('../utils/managementAudit').publish(guild)
+        if(!st.findCh(guild)||!audit.needsRetry(guild.id))continue;
+        await audit.publish(guild)
           .catch(e=>console.error('管理ログ同期失敗:',guild.id,e.message));
       }
-    },15*60*1000);
+    });
 
     // Retry pending UID profiles after Enka recovers, including across restarts.
     const intro = require('../utils/intro');
     setTimeout(() => intro.retryPending(client).catch(e => console.error('自己紹介再取得エラー:', e)), 30000);
-    setInterval(() => intro.retryPending(client).catch(e => console.error('自己紹介再取得エラー:', e)), 10 * 60000);
+    every(10 * 60000, () => intro.retryPending(client));
 
     analytics.initialize(client);
     setInterval(()=>analytics.tick(client),60000);
     await vr.init(client).catch(e => console.error('VC集計の初期化エラー:', e.message));
     await inactive.tick(client);
-    setInterval(() => inactive.tick(client), 5 * 60000);
+    every(5 * 60000, () => inactive.tick(client));
 
     // 原神のお知らせ 1時間おき（起動1分後に1回）
     setTimeout(() => gn.tick(client).catch(() => null), 60000);
-    setInterval(() => gn.tick(client).catch(() => null), 3600000);
+    every(3600000, () => gn.tick(client));
 
     const entryWeekly = require('../utils/entryWeekly');
     const tickEntry = () => entryWeekly.tick(client).catch(e => console.error('大会募集の週次更新エラー:', e.message));
     await tickEntry();
-    setInterval(tickEntry, 60000);
+    every(60000, tickEntry);
 
     // アラーム 1分ごとチェック
     let prev = '';
-    setInterval(async () => {
+    every(20000, async () => {
       const now = new Date().toLocaleTimeString('ja-JP', { timeZone: 'Asia/Tokyo', hour: '2-digit', minute: '2-digit', hour12: false });
       if (now === prev) return;
       prev = now;
@@ -89,6 +101,6 @@ module.exports = {
       await bump.tick(client).catch(e => console.error('bumpエラー:', e.message));
 
       await alarm.tick(client, now).catch(e => console.error('アラーム処理エラー:', e.message));
-    }, 20000);
+    });
   },
 };

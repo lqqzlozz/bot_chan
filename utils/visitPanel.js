@@ -11,14 +11,7 @@ const TIMEOUT = 5 * 60 * 1000;
 const submitting = new Set();
 const published = new Map(); // confirmed message + display fingerprint, in-memory only
 const venueRetry = new Map();
-const uploadStats = new Map();
-function measureBoard(guild, content) {
-  const hour=Math.floor(Date.now()/3600000), k=guild.id;
-  const previous=uploadStats.get(k);
-  if(previous && previous.hour!==hour)console.log('bandwidth_visit_hour',JSON.stringify({guildId:k,...previous}));
-  const stat=previous?.hour===hour?previous:{hour,attempts:0,bytes:0};
-  stat.attempts++;stat.bytes+=(content.files||[]).reduce((n,f)=>n+(f.attachment?.length||0),0);uploadStats.set(k,stat);
-}
+const bandwidth = require('./bandwidthMetrics');
 const drafts = guildId => (st.get(guildId).visitDrafts ||= {});
 const row = (...components) => new ActionRowBuilder().addComponents(...components);
 const button = (id, label, style = ButtonStyle.Secondary) => new ButtonBuilder().setCustomId(id).setLabel(label).setStyle(style);
@@ -221,7 +214,7 @@ async function syncVenue(guild, venueId) {
   const previous = published.get(key);
   if(!message || previous?.messageId!==message.id || previous?.fingerprint!==fingerprint){
     const content = await boardPayload(data, venue);
-    measureBoard(guild,content);
+    bandwidth.files(guild.id,'visit-board',content.files);
     message = message ? await message.edit(content) : await channel.send(content);
     published.set(key,{messageId:message.id,fingerprint});
   }

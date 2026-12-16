@@ -114,8 +114,8 @@ async function onVoice(o, n) {
   const end = o.channelId ? sync(g, o.channelId, n.member.id) : false;
   if (n.channelId) sync(g, n.channelId);
   // Persist completed calls immediately; batch running activity.
-  if (end) { await st.save(g); await post(g); }
-  else st.saveLater(g, 15 * 60000);
+  if (end) { await st.save(g,{source:'voice-end'}); await post(g); }
+  else st.saveLater(g, 15 * 60000,'voice');
 }
 
 // 1位（同率は全部）
@@ -256,7 +256,7 @@ async function tick(client) {
     // 通話中の保存は15分おき
     if (Date.now() - (lastSv.get(g.id) || 0) > 15 * 60000) {
       lastSv.set(g.id, Date.now());
-      st.saveLater(g, 1000);
+      st.saveLater(g, 1000,'voice');
     }
   }
 }

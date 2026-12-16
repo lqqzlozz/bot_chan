@@ -14,6 +14,9 @@ test('config saves visibly with timestamp and updates the same message rather th
     st.get(g.id).bump.here = false;
     assert.equal(await st.save(g), true);
     assert.equal(sent.length, 1); assert.equal(edits.length, 1);
+    assert.equal(await st.save(g), true);
+    assert.equal(edits.length, 1, 'unchanged config must not upload again');
+    assert.equal(edits[0].files[0].attachment.toString().includes('\\n'), false);
     assert.match(edits[0].content, /最終保存：<t:/);
     assert.equal(JSON.parse(edits[0].files[0].attachment.toString()).bump.here, false);
     assert.equal(st.warn(g), '');

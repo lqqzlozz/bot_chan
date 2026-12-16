@@ -3,6 +3,7 @@ const st = require('./store');
 const ZONE = 'Asia/Tokyo';
 const live = new Map();
 const MAX_DAYS = 400;
+const CHECKPOINT = 30 * 60000;
 const dayKey = (at=Date.now()) => new Intl.DateTimeFormat('en-CA',{timeZone:ZONE,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(at));
 function history(g){
   const d=st.get(g.id);
@@ -19,7 +20,11 @@ function prune(g){
   for(const k of keys.slice(0,Math.max(0,keys.length-MAX_DAYS)))delete d[k];
 }
 function sampleMembers(g,at=Date.now()){
-  const d=record(g,at);d.members=g.memberCount||d.members;d.observedAt=at;prune(g);st.saveLater(g,60000);
+  const key=dayKey(at), exists=Boolean(history(g)[key]);
+  const d=record(g,at), count=g.memberCount??d.members;
+  if(!exists || count!==d.members || at-(d.observedAt||0)>=CHECKPOINT){
+    d.members=count;d.observedAt=at;prune(g);st.saveLater(g,CHECKPOINT);
+  }
 }
 function memberEvent(g,kind){
   const d=record(g);
@@ -32,10 +37,10 @@ function voiceChannels(g){
 }
 function accrue(g,now=Date.now()){
   const prev=live.get(g.id);
-  if(!prev){live.set(g.id,{at:now,channels:voiceChannels(g)});return;}
+  if(!prev){live.set(g.id,{at:now,channels:voiceChannels(g)});return false;}
   // Bot停止・イベント滞留中の時間を埋めない。
   const elapsed=Math.max(0,Math.min((now-prev.at)/1000,120));
-  if(elapsed){
+  if(elapsed && prev.channels.size){
     const start=prev.at;
     const end=prev.at+elapsed*1000;
     const k1=dayKey(start),k2=dayKey(end);
@@ -49,15 +54,16 @@ function accrue(g,now=Date.now()){
     }
   }
   prev.at=now;
+  return elapsed>0 && prev.channels.size>0;
 }
 function voiceChanged(g){
   const now=Date.now();
   if(!live.has(g.id)){live.set(g.id,{at:now,channels:voiceChannels(g)});return;}
-  accrue(g,now);
+  let changed=accrue(g,now);
   const prev=live.get(g.id),next=voiceChannels(g);
-  for(const id of next)if(!prev.channels.has(id))record(g,now).vcCalls++;
+  for(const id of next)if(!prev.channels.has(id)){record(g,now).vcCalls++;changed=true;}
   prev.channels=next;
-  prune(g);st.saveLater(g,60000);
+  if(changed){prune(g);st.saveLater(g,CHECKPOINT);}
 }
 function initialize(client){
   for(const g of client.guilds.cache.values()){

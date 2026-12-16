@@ -4,6 +4,7 @@ const st = require('./store');
 const { isOwner } = require('./perm');
 const DAY = 86400000, GRACE = 7 * DAY;
 const running = new Set(), flush = new Map();
+const CHECKPOINT = 30 * 60000;
 const buttonLocks = new Set();
 const locked = (gid, uid) => buttonLocks.has(`${gid}:${uid}`);
 function clearWarning(u) {
@@ -74,13 +75,18 @@ function record(guild, user, at = Date.now()) {
   const s = st.get(guild.id).inactive;
   if (!s?.enabled || user.bot) return;
   const u = s.users[user.id] ||= {};
+  const critical = Boolean(u.suspendedRole || u.restoreRole || u.warningAt || u.approvalToken || u.approvalMessage);
   u.at = Math.max(u.at || 0, at);
   if (u.suspendedRole) u.restoreRole = u.suspendedRole;
   if(u.approvalMessage) st.findCh(guild)?.messages.delete(u.approvalMessage).catch(()=>null);
   delete u.approvalToken;delete u.approvalMessage;
   clearWarning(u);
-  if (!flush.has(guild.id)) {
-    const t = setTimeout(() => { flush.delete(guild.id); st.save(guild); }, 60000);
+  if (critical) {
+    clearTimeout(flush.get(guild.id)); flush.delete(guild.id);
+    // Do not batch revocation of an outstanding warning or approval.
+    void persist(guild,s).catch(e=>console.error('活動再開の保存失敗:',e.message));
+  } else if (!flush.has(guild.id)) {
+    const t = setTimeout(() => { flush.delete(guild.id); void persist(guild,s).catch(e=>console.error('活動履歴の保存失敗:',e.message)); }, CHECKPOINT);
     t.unref?.(); flush.set(guild.id, t);
   }
 }
@@ -154,6 +160,14 @@ async function sweep(guild, now = Date.now()) {
   running.add(guild.id);
   try {
     s.seenAt = now;
+    const recoveryPending = Object.values(s.users).some(u=>u.restoreRole);
+    const checkDue = now - (s.checkedAt || 0) >= 3600000;
+    // No warnings, approvals or role changes are made in an idle sweep.
+    if(!recoveryPending && !checkDue){
+      st.saveLater(guild, CHECKPOINT);
+      return;
+    }
+    // Always verify durable state before any recovery or warning workflow.
     if (!await persist(guild, s)) return;
     // 活動再開・停止後の復元は、1時間ごとの候補判定を待たずに処理する。
     let recoveryChanged = false;
@@ -193,7 +207,7 @@ async function sweep(guild, now = Date.now()) {
         await issueWarning(guild, m, s, u, now);
         continue;
       }
-      if (now < u.warningAt + GRACE) continue;
+      if (now < u.warningAt + GRACE || (u.approvalToken && u.approvalMessage)) continue;
       // 直前の再取得後も、除外・参加日・VC・最新の発言時刻を再判定する。
       const fresh = await guild.members.fetch({ user: m.id, force: true }).catch(() => null);
       if (!fresh || !s.enabled || locked(guild.id, m.id) || !u.warningAt || !eligible(fresh, s, Date.now())) continue;

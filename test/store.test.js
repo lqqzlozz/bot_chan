@@ -14,6 +14,9 @@ test('config saves visibly with timestamp and updates the same message rather th
     st.get(g.id).bump.here = false;
     assert.equal(await st.save(g), true);
     assert.equal(sent.length, 1); assert.equal(edits.length, 1);
+    assert.equal(await st.save(g), true);
+    assert.equal(edits.length, 1, 'unchanged config must not upload again');
+    assert.equal(edits[0].files[0].attachment.toString().includes('\\n'), false);
     assert.match(edits[0].content, /最終保存：<t:/);
     assert.equal(JSON.parse(edits[0].files[0].attachment.toString()).bump.here, false);
     assert.equal(st.warn(g), '');
@@ -43,6 +46,7 @@ test('unreadable or buried configuration cannot be replaced by a fresh post', as
   assert.equal(st.get(guild.id).vc, 'voice');
   assert.equal(await st.save(guild), true);
   assert.deepEqual(edits[0].history, ['prior']);
+  st.get(guild.id).vc = 'changed';
   ch.messages.edit = async () => { throw Object.assign(new Error('temporarily unavailable'), { code: 503 }); };
   assert.equal(await st.save(guild), false);
   assert.equal(sends.length, 0);

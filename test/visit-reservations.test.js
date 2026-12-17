@@ -174,6 +174,9 @@ test('a failed image update keeps saved bookings and is retried by the regular t
   assert.match(JSON.stringify(finish.responses.at(-1).embeds[0].toJSON()), /保存されています/);
   message.edit = edit;
   await panel.tick(f.client);
+  assert.equal(venue.dirty, true, 'do not retry before backoff expires');
+  const clock=Date.now; Date.now=()=>clock()+61000;
+  try { await panel.tick(f.client); } finally { Date.now=clock; }
   assert.equal(venue.dirty, false);
   assert.equal(f.sends.length, 1);
 }));

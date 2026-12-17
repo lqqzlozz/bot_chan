@@ -1,0 +1,23 @@
+name: Bot bandwidth regression tests
+on:
+  push:
+    branches: ['fix/bandwidth-and-announce-20261216']
+  pull_request:
+    branches: [main]
+    paths: ['utils/**', 'commands/**', 'events/**', 'test/**', 'package.json', '.github/workflows/bot-bandwidth-tests.yml']
+permissions:
+  contents: read
+concurrency:
+  group: bot-regression-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm test

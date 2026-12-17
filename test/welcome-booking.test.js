@@ -144,6 +144,9 @@ test('an old summary with no saved ID is matched by its date and updated even af
   assert.equal(day.guests.length, 2);
   assert.equal(old.content, content);
   imageFails = false;
+  await welcome.tick(f.client, '11:00');
+  assert.equal(day.rem, false, 'retry waits for backoff');
+  at('11:01');
   await welcome.tick(f.client, '11:01');
   assert.equal(day.rem, true);
   assert.equal(day.daily.id, old.id);
@@ -297,9 +300,11 @@ test('daily image failures remain pending for retry rather than discarding the s
   console.error = () => {};
   try {
     imageFails = true;
+    at('08:15');
     await welcome.tick(f.client, '08:15');
     assert.equal(st.get(f.guild.id).welcome['2026-11-07'].rem, false);
     imageFails = false;
+    at('08:16');
     await welcome.tick(f.client, '08:16');
     assert.equal(st.get(f.guild.id).welcome['2026-11-07'].rem, true);
     assert.equal(f.messages.size, 1);

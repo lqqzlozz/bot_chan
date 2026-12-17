@@ -1,6 +1,8 @@
 const { EmbedBuilder, AttachmentBuilder, MessageFlags } = require('discord.js');
 const { jstToday, generateWelcomeImage } = require('./imageGenerator');
 const st = require('./store');
+const bandwidth = require('./bandwidthMetrics');
+const retry = new Map();
 
 const ROLE = '1496147336043298866';
 const REMIND = '08:15';
@@ -44,6 +46,7 @@ async function findDaily(ch, date, daily) {
 
 async function publish(guild, date, day, progress) {
   let status;
+  const key=`${guild.id}:${date}`;
   try {
     const ch = await guild.channels.fetch(day.daily?.ch || day.ch);
     const guests = ordered(day.guests);
@@ -56,6 +59,7 @@ async function publish(guild, date, day, progress) {
       files: [await img(date, guests)],
     } : { content: '本日の来場予約はすべてキャンセルされました。', files: [] };
     let posted;
+    if(old || guests.length)bandwidth.files(guild.id,'welcome',payload.files);
     if (old) {
       posted = await old.edit({ ...payload, attachments: [], allowedMentions: { parse: [] } });
     } else if (guests.length) {
@@ -68,8 +72,11 @@ async function publish(guild, date, day, progress) {
     }
     if (posted) day.daily = { ch: ch.id, id: posted.id };
     day.rem = true;
+    retry.delete(key);
     return true;
   } catch (e) {
+    const delay=Math.min(30*60000,Math.max(60000,(retry.get(key)?.delay||30000)*2));
+    retry.set(key,{delay,at:Date.now()+delay});
     console.error('Welcome画像の更新に失敗:', e.message);
     return false;
   } finally {
@@ -157,8 +164,8 @@ async function tick(client, now) {
     await locked(g, async () => {
       let dirty = false;
       for (const [dt, day] of Object.entries(d.welcome)) {
-        if (dt < td) { delete d.welcome[dt]; dirty = true; continue; }
-        if (dt !== td || day.rem || now < REMIND) continue;
+        if (dt < td) { delete d.welcome[dt]; retry.delete(`${gid}:${dt}`); dirty = true; continue; }
+        if (dt !== td || day.rem || now < REMIND || (retry.get(`${gid}:${dt}`)?.at||0)>Date.now()) continue;
         if (await publish(g, dt, day)) dirty = true;
       }
       if (dirty && !await st.save(g)) st.saveLater(g);

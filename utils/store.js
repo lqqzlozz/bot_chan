@@ -11,6 +11,11 @@ const loading = new Map();
 const tmr = new Map();   // 遅延保存用
 const q = new Map();     // 保存の順番待ち
 const failures = new Map(); // guildId -> 最後の保存失敗理由
+const saved = new Map(); // last successfully uploaded bytes + channel
+const due = new Map(); // bound coalescing delay, no indefinite postponement
+const retry = new Map(); // background retry state only
+const bandwidth = require('./bandwidthMetrics');
+const sources = new Map(); // pending save reasons
 
 const blank = () => ({ vc: null, sticky: {}, alarms: [], entry: {}, welcome: {} });
 
@@ -46,6 +51,7 @@ async function readConfig(g, ch) {
     if (page.size < 100) { last.delete(g.id); break; }
     before = page.last().id;
   }
+  saved.delete(g.id);
   loadedChannels.set(g.id, ch.id);
 }
 
@@ -64,7 +70,7 @@ async function loadAll(client) {
   }
 }
 
-async function write(g) {
+async function write(g, force = false, source = 'config') {
   const ch = findCh(g);
   if (!ch) throw new Error('#bot-config が見つかりません。/setup で準備してください。');
   const me = g.members?.me;
@@ -79,41 +85,63 @@ async function write(g) {
     await ensureLoaded(g, ch);
     if (last.has(g.id)) throw new Error('既存の設定を復元しました。変更をもう一度実行してください。');
   }
-  const buf = Buffer.from(JSON.stringify(get(g.id), null, 2));
+  const buf = Buffer.from(JSON.stringify(get(g.id)));
+  const prior = saved.get(g.id);
+  if (!force && prior?.channel === ch.id && last.has(g.id) && prior.buf.equals(buf)) return true;
   const f = new AttachmentBuilder(buf, { name: FILE });
   const content = `Botの設定保存用ファイルです。この投稿は設定変更時に更新されます。\n最終保存：<t:${Math.floor(Date.now() / 1000)}:F>\nこのチャンネルとファイルは削除しないでください。`;
 
   // 前のがあればファイルを差し替えて編集（新規投稿しない）
   if (last.has(g.id)) {
     try {
+      bandwidth.record(g.id, 'config:'+source, buf.length);
       await ch.messages.edit(last.get(g.id), { content, files: [f], attachments: [] });
+      saved.set(g.id, {channel:ch.id, buf});
       return true;
     } catch (error) {
       if (error.code !== 10008) throw error;
     }
   }
 
+  bandwidth.record(g.id, 'config:'+source, buf.length);
   const m = await ch.send({ content, files: [f], flags: MessageFlags.SuppressNotifications }).catch(error => {
     loadedChannels.delete(g.id);
     throw error;
   });
   last.set(g.id, m.id);
+  saved.set(g.id, {channel:ch.id, buf});
   return true;
 }
 
 // 書き込みが被らないよう順番に
-function save(g) {
+function save(g, {force = false, source = 'immediate'} = {}) {
   const p = (q.get(g.id) || Promise.resolve())
-    .then(async () => { await write(g); failures.delete(g.id); return true; })
+    .then(async () => { await write(g, force, source); failures.delete(g.id); retry.delete(g.id); return true; })
     .catch(e => { failures.set(g.id, e.message); console.error(`設定保存失敗 ${g.name} (${g.id}):`, e.message); return false; });
   q.set(g.id, p);
   return p;
 }
 
 // stickyみたいに頻繁に変わるやつはまとめて保存
-function saveLater(g, ms = 15000) {
+function saveLater(g, ms = 15000, source = 'other') {
+  // A guild without a config channel is not set up; do not schedule network writes.
+  if (!findCh(g)) return;
+  const reasons=sources.get(g.id)||new Set();reasons.add(source);sources.set(g.id,reasons);
+  const target = Math.max(Date.now() + ms, retry.get(g.id)?.at || 0);
+  if (due.has(g.id) && due.get(g.id) <= target) return;
   clearTimeout(tmr.get(g.id));
-  tmr.set(g.id, setTimeout(() => save(g), ms));
+  due.set(g.id, target);
+  const timer = setTimeout(async () => {
+    due.delete(g.id); tmr.delete(g.id);
+    const source=[...(sources.get(g.id)||[])].sort().join('+')||'other';sources.delete(g.id);
+    if (!findCh(g)) return;
+    if (!await save(g,{source})) {
+      const delay = Math.min(30 * 60000, Math.max(60000, (retry.get(g.id)?.delay || 30000) * 2));
+      retry.set(g.id, {delay, at:Date.now()+delay});
+      saveLater(g, delay, 'retry');
+    }
+  }, Math.max(0, target - Date.now()));
+  timer.unref?.(); tmr.set(g.id, timer);
 }
 
 // bot-config無い時の注意書き

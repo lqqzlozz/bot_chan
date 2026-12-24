@@ -310,7 +310,7 @@ test('bump updates existing message without mentions; repeated ticks do not repe
 test('announce removes success reply, while failed image warning stays visible', async () => {
   const make = image => {
     const i = { customId: 'ann_mdl_123', user: { id: 'u' }, guildId: 'g', channelId: 'c',
-      isChatInputCommand: () => false, isRoleSelectMenu: () => false, isStringSelectMenu: () => false, isButton: () => false, isModalSubmit: () => true,
+      isChatInputCommand: () => false, isRoleSelectMenu: () => false, isStringSelectMenu: () => false, isChannelSelectMenu: () => false, isButton: () => false, isModalSubmit: () => true,
       deferReply: async () => {}, deleteReply: async () => { i.deleted = true; }, editReply: async p => { i.warning = p; },
       fields: { getTextInputValue: () => '本文', getUploadedFiles: () => ({ first: () => image }) },
       guild: { roles: { cache: new Collection() } }, channel: { send: async p => { i.post = p; return { id: 'm' }; } } };

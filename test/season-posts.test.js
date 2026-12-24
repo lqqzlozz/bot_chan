@@ -28,8 +28,9 @@ function fixture() {
   return { channel, messages, sent, replies, client: { user: { id: 'bot' }, channels: { fetch: async () => channel } } };
 }
 async function withStore(run) {
-  const save = st.save; st.save = async () => true; st.db.delete(GUILD);
-  try { await run(); } finally { st.save = save; st.db.delete(GUILD); }
+  const save = st.save, clock=Date.now; st.save = async () => true; st.db.delete(GUILD);
+  Date.now=()=>Date.parse('2026-11-01T08:00:00+09:00');
+  try { await run(); } finally { Date.now=clock; st.save = save; st.db.delete(GUILD); }
 }
 
 test('display rules preserve names while translating difficulty, labels and numeric magnitudes', () => {

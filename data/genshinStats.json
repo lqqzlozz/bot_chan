@@ -5,11 +5,11 @@
   "apiVersion": "5.6",
   "period": "2026-12-15T20:00:00.000Z ～ 2027-01-15T19:59:59.000Z",
   "scheduleId": 126,
-  "updatedAt": "2026-12-30T09:00:00.387Z",
-  "fetchedAt": "2026-12-30T09:19:08.650Z",
+  "updatedAt": "2026-12-31T09:00:00.343Z",
+  "fetchedAt": "2026-12-31T09:24:59.852Z",
   "sampleSize": null,
   "sample": {
-    "origin": 1333,
+    "origin": 1337,
     "reference": 3000
   },
   "methodology": "AZA.GG投稿サンプル。所持率=own_rate、使用率=use_by_own_rate（所持者中）、採用率=use_rate（全サンプル中）。全プレイヤーの代表値ではありません。",
@@ -19,283 +19,283 @@
       "avatarId": 10000003,
       "name": "ジン",
       "rarity": 5,
-      "rate": 98.02
+      "rate": 98.04
     },
     {
       "avatarId": 10000041,
       "name": "モナ",
       "rarity": 5,
-      "rate": 98.02
+      "rate": 98.04
     },
     {
       "avatarId": 10000109,
       "name": "夢見月瑞希",
       "rarity": 5,
-      "rate": 97.66
+      "rate": 97.68
     },
     {
       "avatarId": 10000035,
       "name": "七七",
       "rarity": 5,
-      "rate": 97.3
+      "rate": 97.32
     },
     {
       "avatarId": 10000042,
       "name": "刻晴",
       "rarity": 5,
-      "rate": 96.94
+      "rate": 96.96
     },
     {
       "avatarId": 10000079,
       "name": "ディシア",
       "rarity": 5,
-      "rate": 96.94
+      "rate": 96.96
     },
     {
       "avatarId": 10000089,
       "name": "フリーナ",
       "rarity": 5,
-      "rate": 96.94
+      "rate": 96.96
     },
     {
       "avatarId": 10000069,
       "name": "ティナリ",
       "rarity": 5,
-      "rate": 96.58
+      "rate": 96.43
     },
     {
       "avatarId": 10000016,
       "name": "ディルック",
       "rarity": 5,
-      "rate": 95.32
+      "rate": 95.36
     },
     {
       "avatarId": 10000125,
       "name": "コロンビーナ",
       "rarity": 5,
-      "rate": 94.96
+      "rate": 95
     },
     {
       "avatarId": 10000073,
       "name": "ナヒーダ",
       "rarity": 5,
-      "rate": 91.55
+      "rate": 91.43
     },
     {
       "avatarId": 10000150,
       "name": "オデット",
       "rarity": 5,
-      "rate": 91.01
+      "rate": 91.07
     },
     {
       "avatarId": 10000103,
       "name": "シロネン",
       "rarity": 5,
-      "rate": 88.49
+      "rate": 88.39
     },
     {
       "avatarId": 10000149,
       "name": "アナスターシャ",
       "rarity": 5,
-      "rate": 88.31
+      "rate": 88.21
     },
     {
       "avatarId": 10000047,
       "name": "楓原万葉",
       "rarity": 5,
-      "rate": 85.79
+      "rate": 85.89
     },
     {
       "avatarId": 10000052,
       "name": "雷電将軍",
       "rarity": 5,
-      "rate": 82.55
+      "rate": 82.68
     },
     {
       "avatarId": 10000112,
       "name": "エスコフィエ",
       "rarity": 5,
-      "rate": 82.55
+      "rate": 82.5
     },
     {
       "avatarId": 10000107,
       "name": "シトラリ",
       "rarity": 5,
-      "rate": 82.19
+      "rate": 81.96
     },
     {
       "avatarId": 10000060,
       "name": "夜蘭",
       "rarity": 5,
-      "rate": 81.65
+      "rate": 81.79
     },
     {
       "avatarId": 10000106,
       "name": "マーヴィカ",
       "rarity": 5,
-      "rate": 80.58
+      "rate": 80.71
     },
     {
       "avatarId": 10000111,
       "name": "ヴァレサ",
       "rarity": 5,
-      "rate": 80.4
+      "rate": 80.18
     },
     {
       "avatarId": 10000114,
       "name": "スカーク",
       "rarity": 5,
-      "rate": 80.4
+      "rate": 80.18
     },
     {
       "avatarId": 10000030,
       "name": "鍾離",
       "rarity": 5,
-      "rate": 78.42
+      "rate": 78.57
     },
     {
       "avatarId": 10000140,
       "name": "ヴォジャニーツァ",
       "rarity": 5,
-      "rate": 76.08
+      "rate": 76.25
     },
     {
       "avatarId": 10000116,
       "name": "イネファ",
       "rarity": 5,
-      "rate": 75.54
+      "rate": 75.71
     },
     {
       "avatarId": 10000133,
       "name": "サンドローネ",
       "rarity": 5,
-      "rate": 75.18
+      "rate": 75
     },
     {
       "avatarId": 10000007,
       "name": "旅人",
       "rarity": 5,
-      "rate": 75
+      "rate": 74.82
     },
     {
       "avatarId": 10000119,
       "name": "ラウマ",
       "rarity": 5,
-      "rate": 73.74
+      "rate": 73.93
     },
     {
       "avatarId": 10000087,
       "name": "ヌヴィレット",
       "rarity": 5,
-      "rate": 71.22
+      "rate": 71.07
     },
     {
       "avatarId": 10000131,
       "name": "ニコ",
       "rarity": 5,
-      "rate": 68.71
+      "rate": 68.93
     },
     {
       "avatarId": 10000122,
       "name": "ネフェル",
       "rarity": 5,
-      "rate": 67.99
+      "rate": 68.04
     },
     {
       "avatarId": 10000130,
       "name": "リンネア",
       "rarity": 5,
-      "rate": 67.99
+      "rate": 68.04
     },
     {
       "avatarId": 10000096,
       "name": "アルレッキーノ",
       "rarity": 5,
-      "rate": 67.45
+      "rate": 67.5
     },
     {
       "avatarId": 10000147,
       "name": "ダニカ",
       "rarity": 5,
-      "rate": 67.09
+      "rate": 66.96
     },
     {
       "avatarId": 10000058,
       "name": "八重神子",
       "rarity": 5,
-      "rate": 65.11
+      "rate": 65
     },
     {
       "avatarId": 10000123,
       "name": "ドゥリン",
       "rarity": 5,
-      "rate": 62.95
+      "rate": 63.39
     },
     {
       "avatarId": 10000070,
       "name": "ニィロウ",
       "rarity": 5,
-      "rate": 62.23
+      "rate": 62.32
     },
     {
       "avatarId": 10000046,
       "name": "胡桃",
       "rarity": 5,
-      "rate": 61.69
+      "rate": 61.61
     },
     {
       "avatarId": 10000126,
       "name": "兹白",
       "rarity": 5,
-      "rate": 58.45
+      "rate": 58.39
     },
     {
       "avatarId": 10000091,
       "name": "ナヴィア",
       "rarity": 5,
-      "rate": 58.09
+      "rate": 58.04
     },
     {
       "avatarId": 10000037,
       "name": "甘雨",
       "rarity": 5,
-      "rate": 55.76
-    },
-    {
-      "avatarId": 10000098,
-      "name": "クロリンデ",
-      "rarity": 5,
-      "rate": 54.5
+      "rate": 55.54
     },
     {
       "avatarId": 10000054,
       "name": "珊瑚宮心海",
       "rarity": 5,
-      "rate": 54.32
+      "rate": 54.64
+    },
+    {
+      "avatarId": 10000098,
+      "name": "クロリンデ",
+      "rarity": 5,
+      "rate": 54.64
     },
     {
       "avatarId": 10000093,
       "name": "閑雲",
       "rarity": 5,
-      "rate": 53.96
+      "rate": 54.11
     },
     {
       "avatarId": 10000002,
       "name": "神里綾華",
       "rarity": 5,
-      "rate": 52.16
+      "rate": 52.14
     },
     {
       "avatarId": 10000104,
       "name": "チャスカ",
       "rarity": 5,
-      "rate": 52.16
+      "rate": 51.96
     },
     {
       "avatarId": 10000075,
       "name": "放浪者",
       "rarity": 5,
-      "rate": 50.18
+      "rate": 50
     },
     {
       "avatarId": 10000120,
@@ -307,151 +307,151 @@
       "avatarId": 10000143,
       "name": "ヴェスナ",
       "rarity": 5,
-      "rate": 49.82
+      "rate": 49.64
     },
     {
       "avatarId": 10000022,
       "name": "ウェンティ",
       "rarity": 5,
-      "rate": 49.28
+      "rate": 49.11
     },
     {
       "avatarId": 10000102,
       "name": "ムアラニ",
       "rarity": 5,
-      "rate": 46.4
+      "rate": 46.07
     },
     {
       "avatarId": 10000063,
       "name": "申鶴",
       "rarity": 5,
-      "rate": 45.5
+      "rate": 45.18
     },
     {
       "avatarId": 10000082,
       "name": "白朮",
       "rarity": 5,
-      "rate": 45.14
+      "rate": 45.18
     },
     {
       "avatarId": 10000078,
       "name": "アルハイゼン",
       "rarity": 5,
-      "rate": 43.88
+      "rate": 44.11
     },
     {
       "avatarId": 10000049,
       "name": "宵宮",
       "rarity": 5,
-      "rate": 42.63
+      "rate": 42.32
     },
     {
       "avatarId": 10000094,
       "name": "千織",
       "rarity": 5,
-      "rate": 39.57
+      "rate": 39.46
     },
     {
       "avatarId": 10000101,
       "name": "キィニチ",
       "rarity": 5,
-      "rate": 38.13
+      "rate": 38.21
     },
     {
       "avatarId": 10000136,
       "name": "ミティヤ",
       "rarity": 5,
-      "rate": 37.05
+      "rate": 36.96
     },
     {
       "avatarId": 10000099,
       "name": "エミリエ",
       "rarity": 5,
-      "rate": 34.89
+      "rate": 35.18
     },
     {
       "avatarId": 10000051,
       "name": "エウルア",
       "rarity": 5,
-      "rate": 34.53
+      "rate": 34.46
     },
     {
       "avatarId": 10000038,
       "name": "アルベド",
       "rarity": 5,
-      "rate": 31.47
+      "rate": 31.43
     },
     {
       "avatarId": 10000029,
       "name": "クレー",
       "rarity": 5,
-      "rate": 30.76
+      "rate": 30.71
     },
     {
       "avatarId": 10000066,
       "name": "神里綾人",
       "rarity": 5,
-      "rate": 30.22
+      "rate": 30.36
     },
     {
       "avatarId": 10000033,
       "name": "タルタリヤ",
       "rarity": 5,
-      "rate": 29.86
+      "rate": 29.64
     },
     {
       "avatarId": 10000026,
       "name": "魈",
       "rarity": 5,
-      "rate": 28.78
+      "rate": 28.75
     },
     {
       "avatarId": 10000128,
       "name": "ファルカ",
       "rarity": 5,
-      "rate": 28.24
+      "rate": 28.21
     },
     {
       "avatarId": 10000071,
       "name": "セノ",
       "rarity": 5,
-      "rate": 26.98
+      "rate": 27.14
     },
     {
       "avatarId": 10000005,
       "name": "旅人",
       "rarity": 5,
-      "rate": 25
+      "rate": 25.18
     },
     {
       "avatarId": 10000086,
       "name": "リオセスリ",
       "rarity": 5,
-      "rate": 20.5
+      "rate": 20.54
     },
     {
       "avatarId": 10000095,
       "name": "シグウィン",
       "rarity": 5,
-      "rate": 20.32
+      "rate": 20.54
     },
     {
       "avatarId": 10000057,
       "name": "荒瀧一斗",
       "rarity": 5,
-      "rate": 19.42
+      "rate": 19.82
     },
     {
       "avatarId": 10000084,
       "name": "リネ",
       "rarity": 5,
-      "rate": 17.63
+      "rate": 17.68
     },
     {
       "avatarId": 10000129,
       "name": "ローエン",
       "rarity": 5,
-      "rate": 10.97
+      "rate": 11.07
     }
   ],
   "usage": [
@@ -459,322 +459,329 @@
       "avatarId": 10000150,
       "name": "オデット",
       "rarity": 5,
-      "rate": 91.11,
-      "appearanceRate": 82.91
+      "rate": 91.18,
+      "appearanceRate": 83.04
     },
     {
       "avatarId": 10000058,
       "name": "八重神子",
       "rarity": 5,
-      "rate": 69.06,
-      "appearanceRate": 44.96
+      "rate": 68.96,
+      "appearanceRate": 44.82
     },
     {
       "avatarId": 10000136,
       "name": "ミティヤ",
       "rarity": 5,
-      "rate": 66.02,
+      "rate": 66.18,
       "appearanceRate": 24.46
     },
     {
       "avatarId": 10000133,
       "name": "サンドローネ",
       "rarity": 5,
-      "rate": 62.92,
-      "appearanceRate": 47.3
+      "rate": 62.62,
+      "appearanceRate": 46.96
     },
     {
       "avatarId": 10000128,
       "name": "ファルカ",
       "rarity": 5,
-      "rate": 59.24,
-      "appearanceRate": 16.73
+      "rate": 59.49,
+      "appearanceRate": 16.79
     },
     {
       "avatarId": 10000131,
       "name": "ニコ",
       "rarity": 5,
-      "rate": 58.38,
-      "appearanceRate": 40.11
+      "rate": 58.81,
+      "appearanceRate": 40.54
     },
     {
       "avatarId": 10000149,
       "name": "アナスターシャ",
       "rarity": 5,
-      "rate": 53.97,
-      "appearanceRate": 47.66
+      "rate": 54.25,
+      "appearanceRate": 47.86
     },
     {
       "avatarId": 10000140,
       "name": "ヴォジャニーツァ",
       "rarity": 5,
-      "rate": 52.72,
-      "appearanceRate": 40.11
+      "rate": 52.22,
+      "appearanceRate": 39.82
     },
     {
       "avatarId": 10000147,
       "name": "ダニカ",
       "rarity": 5,
-      "rate": 51.21,
-      "appearanceRate": 34.35
+      "rate": 51.47,
+      "appearanceRate": 34.46
     },
     {
       "avatarId": 10000123,
       "name": "ドゥリン",
       "rarity": 5,
-      "rate": 48.86,
-      "appearanceRate": 30.76
+      "rate": 49.01,
+      "appearanceRate": 31.07
     },
     {
       "avatarId": 10000143,
       "name": "ヴェスナ",
       "rarity": 5,
-      "rate": 43.68,
-      "appearanceRate": 21.76
+      "rate": 43.53,
+      "appearanceRate": 21.61
     },
     {
       "avatarId": 10000125,
       "name": "コロンビーナ",
       "rarity": 5,
-      "rate": 29.55,
-      "appearanceRate": 28.06
+      "rate": 29.51,
+      "appearanceRate": 28.04
     },
     {
       "avatarId": 10000116,
       "name": "イネファ",
       "rarity": 5,
-      "rate": 26.19,
-      "appearanceRate": 19.78
+      "rate": 26.18,
+      "appearanceRate": 19.82
     },
     {
       "avatarId": 10000022,
       "name": "ウェンティ",
       "rarity": 5,
-      "rate": 24.82,
-      "appearanceRate": 12.23
+      "rate": 24.73,
+      "appearanceRate": 12.14
     },
     {
       "avatarId": 10000106,
       "name": "マーヴィカ",
       "rarity": 5,
-      "rate": 22.32,
-      "appearanceRate": 17.99
+      "rate": 22.12,
+      "appearanceRate": 17.86
     },
     {
       "avatarId": 10000120,
       "name": "フリンズ",
       "rarity": 5,
-      "rate": 21.66,
-      "appearanceRate": 10.79
+      "rate": 21.51,
+      "appearanceRate": 10.71
     },
     {
       "avatarId": 10000107,
       "name": "シトラリ",
       "rarity": 5,
-      "rate": 20.57,
-      "appearanceRate": 16.91
+      "rate": 20.7,
+      "appearanceRate": 16.96
     },
     {
       "avatarId": 10000103,
       "name": "シロネン",
       "rarity": 5,
-      "rate": 18.09,
-      "appearanceRate": 16.01
+      "rate": 17.98,
+      "appearanceRate": 15.89
     },
     {
       "avatarId": 10000112,
       "name": "エスコフィエ",
       "rarity": 5,
-      "rate": 16.56,
-      "appearanceRate": 13.67
+      "rate": 16.45,
+      "appearanceRate": 13.57
     },
     {
       "avatarId": 10000007,
       "name": "旅人",
       "rarity": 5,
-      "rate": 15.35,
-      "appearanceRate": 11.51
+      "rate": 15.51,
+      "appearanceRate": 11.61
     },
     {
       "avatarId": 10000086,
       "name": "リオセスリ",
       "rarity": 5,
-      "rate": 14.91,
-      "appearanceRate": 3.06
+      "rate": 14.78,
+      "appearanceRate": 3.04
     },
     {
       "avatarId": 10000035,
       "name": "七七",
       "rarity": 5,
-      "rate": 13.49,
-      "appearanceRate": 13.13
+      "rate": 13.58,
+      "appearanceRate": 13.21
     },
     {
       "avatarId": 10000005,
       "name": "旅人",
       "rarity": 5,
-      "rate": 12.95,
-      "appearanceRate": 3.24
+      "rate": 12.77,
+      "appearanceRate": 3.21
     },
     {
       "avatarId": 10000047,
       "name": "楓原万葉",
       "rarity": 5,
-      "rate": 12.79,
-      "appearanceRate": 10.97
+      "rate": 12.68,
+      "appearanceRate": 10.89
     },
     {
       "avatarId": 10000104,
       "name": "チャスカ",
       "rarity": 5,
-      "rate": 12.07,
-      "appearanceRate": 6.29
+      "rate": 12.37,
+      "appearanceRate": 6.43
     },
     {
       "avatarId": 10000089,
       "name": "フリーナ",
       "rarity": 5,
-      "rate": 11.69,
-      "appearanceRate": 11.33
+      "rate": 11.6,
+      "appearanceRate": 11.25
     },
     {
       "avatarId": 10000130,
       "name": "リンネア",
       "rarity": 5,
-      "rate": 10.58,
-      "appearanceRate": 7.19
+      "rate": 10.5,
+      "appearanceRate": 7.14
     },
     {
       "avatarId": 10000109,
       "name": "夢見月瑞希",
       "rarity": 5,
-      "rate": 9.21,
-      "appearanceRate": 8.99
+      "rate": 9.32,
+      "appearanceRate": 9.11
     },
     {
       "avatarId": 10000126,
       "name": "兹白",
       "rarity": 5,
-      "rate": 8.62,
-      "appearanceRate": 5.04
+      "rate": 8.56,
+      "appearanceRate": 5
     },
     {
       "avatarId": 10000114,
       "name": "スカーク",
       "rarity": 5,
-      "rate": 8.05,
-      "appearanceRate": 6.47
+      "rate": 8.02,
+      "appearanceRate": 6.43
     },
     {
       "avatarId": 10000096,
       "name": "アルレッキーノ",
       "rarity": 5,
-      "rate": 7.73,
-      "appearanceRate": 5.22
+      "rate": 7.67,
+      "appearanceRate": 5.18
     },
     {
       "avatarId": 10000129,
       "name": "ローエン",
       "rarity": 5,
-      "rate": 6.56,
-      "appearanceRate": 0.72
+      "rate": 6.45,
+      "appearanceRate": 0.71
     },
     {
       "avatarId": 10000075,
       "name": "放浪者",
       "rarity": 5,
-      "rate": 6.09,
-      "appearanceRate": 3.06
+      "rate": 6.07,
+      "appearanceRate": 3.04
     },
     {
       "avatarId": 10000122,
       "name": "ネフェル",
       "rarity": 5,
-      "rate": 5.03,
-      "appearanceRate": 3.42
+      "rate": 4.99,
+      "appearanceRate": 3.39
     },
     {
       "avatarId": 10000119,
       "name": "ラウマ",
       "rarity": 5,
-      "rate": 4.63,
-      "appearanceRate": 3.42
+      "rate": 4.59,
+      "appearanceRate": 3.39
     },
     {
       "avatarId": 10000094,
       "name": "千織",
       "rarity": 5,
-      "rate": 3.64,
-      "appearanceRate": 1.44
+      "rate": 3.62,
+      "appearanceRate": 1.43
     },
     {
       "avatarId": 10000071,
       "name": "セノ",
       "rarity": 5,
-      "rate": 2.67,
-      "appearanceRate": 0.72
+      "rate": 2.63,
+      "appearanceRate": 0.71
     },
     {
       "avatarId": 10000070,
       "name": "ニィロウ",
       "rarity": 5,
-      "rate": 2.6,
-      "appearanceRate": 1.62
+      "rate": 2.58,
+      "appearanceRate": 1.61
     },
     {
       "avatarId": 10000063,
       "name": "申鶴",
       "rarity": 5,
       "rate": 2.37,
-      "appearanceRate": 1.08
+      "appearanceRate": 1.07
     },
     {
       "avatarId": 10000087,
       "name": "ヌヴィレット",
       "rarity": 5,
-      "rate": 2.27,
-      "appearanceRate": 1.62
+      "rate": 2.26,
+      "appearanceRate": 1.61
     },
     {
       "avatarId": 10000098,
       "name": "クロリンデ",
       "rarity": 5,
-      "rate": 1.98,
-      "appearanceRate": 1.08
+      "rate": 1.96,
+      "appearanceRate": 1.07
+    },
+    {
+      "avatarId": 10000026,
+      "name": "魈",
+      "rarity": 5,
+      "rate": 1.86,
+      "appearanceRate": 0.54
     },
     {
       "avatarId": 10000052,
       "name": "雷電将軍",
       "rarity": 5,
-      "rate": 1.74,
-      "appearanceRate": 1.44
+      "rate": 1.73,
+      "appearanceRate": 1.43
     },
     {
       "avatarId": 10000030,
       "name": "鍾離",
       "rarity": 5,
-      "rate": 1.61,
-      "appearanceRate": 1.26
+      "rate": 1.59,
+      "appearanceRate": 1.25
     },
     {
       "avatarId": 10000073,
       "name": "ナヒーダ",
       "rarity": 5,
-      "rate": 1.57,
-      "appearanceRate": 1.44
+      "rate": 1.56,
+      "appearanceRate": 1.43
     },
     {
       "avatarId": 10000060,
       "name": "夜蘭",
       "rarity": 5,
-      "rate": 1.54,
-      "appearanceRate": 1.26
+      "rate": 1.53,
+      "appearanceRate": 1.25
     },
     {
       "avatarId": 10000101,
       "name": "キィニチ",
       "rarity": 5,
-      "rate": 1.42,
+      "rate": 1.4,
       "appearanceRate": 0.54
     },
     {
@@ -782,21 +789,14 @@
       "name": "ヴァレサ",
       "rarity": 5,
       "rate": 1.34,
-      "appearanceRate": 1.08
+      "appearanceRate": 1.07
     },
     {
       "avatarId": 10000003,
       "name": "ジン",
       "rarity": 5,
       "rate": 1.28,
-      "appearanceRate": 1.26
-    },
-    {
-      "avatarId": 10000026,
-      "name": "魈",
-      "rarity": 5,
-      "rate": 1.25,
-      "appearanceRate": 0.36
+      "appearanceRate": 1.25
     },
     {
       "avatarId": 10000102,
@@ -809,14 +809,7 @@
       "avatarId": 10000057,
       "name": "荒瀧一斗",
       "rarity": 5,
-      "rate": 0.93,
-      "appearanceRate": 0.18
-    },
-    {
-      "avatarId": 10000095,
-      "name": "シグウィン",
-      "rarity": 5,
-      "rate": 0.88,
+      "rate": 0.9,
       "appearanceRate": 0.18
     },
     {
@@ -827,10 +820,17 @@
       "appearanceRate": 0.54
     },
     {
+      "avatarId": 10000095,
+      "name": "シグウィン",
+      "rarity": 5,
+      "rate": 0.87,
+      "appearanceRate": 0.18
+    },
+    {
       "avatarId": 10000082,
       "name": "白朮",
       "rarity": 5,
-      "rate": 0.8,
+      "rate": 0.79,
       "appearanceRate": 0.36
     },
     {
@@ -838,13 +838,13 @@
       "name": "刻晴",
       "rarity": 5,
       "rate": 0.74,
-      "appearanceRate": 0.72
+      "appearanceRate": 0.71
     },
     {
       "avatarId": 10000054,
       "name": "珊瑚宮心海",
       "rarity": 5,
-      "rate": 0.66,
+      "rate": 0.65,
       "appearanceRate": 0.36
     },
     {
@@ -872,7 +872,7 @@
       "avatarId": 10000041,
       "name": "モナ",
       "rarity": 5,
-      "rate": 0.37,
+      "rate": 0.36,
       "appearanceRate": 0.36
     },
     {
@@ -975,15 +975,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 76.55
+          "rate": 76.62
         },
         {
           "level": 1,
-          "rate": 7.66
+          "rate": 7.72
         },
         {
           "level": 2,
-          "rate": 13.31
+          "rate": 13.19
         },
         {
           "level": 3,
@@ -999,7 +999,7 @@
         },
         {
           "level": 6,
-          "rate": 1.86
+          "rate": 1.85
         }
       ],
       "artifacts": [
@@ -1007,7 +1007,7 @@
           "sets": {
             "15048": 4
           },
-          "rate": 89.95
+          "rate": 89.82
         },
         {
           "sets": {
@@ -1025,15 +1025,15 @@
       "weapons": [
         {
           "id": 11521,
-          "rate": 15.79
+          "rate": 15.82
         },
         {
           "id": 11520,
-          "rate": 15.63
+          "rate": 15.59
         },
         {
           "id": 11438,
-          "rate": 14.24
+          "rate": 14.12
         }
       ]
     },
@@ -1044,19 +1044,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 70.87
+          "rate": 70.97
         },
         {
           "level": 1,
-          "rate": 7.12
+          "rate": 6.86
         },
         {
           "level": 2,
-          "rate": 14.89
+          "rate": 15.15
         },
         {
           "level": 3,
-          "rate": 0.81
+          "rate": 0.64
         },
         {
           "level": 4,
@@ -1064,7 +1064,7 @@
         },
         {
           "level": 6,
-          "rate": 6.15
+          "rate": 6.22
         }
       ],
       "artifacts": [
@@ -1072,33 +1072,33 @@
           "sets": {
             "15049": 4
           },
-          "rate": 40.94
+          "rate": 41.35
         },
         {
           "sets": {
             "15046": 4
           },
-          "rate": 37.8
+          "rate": 36.09
         },
         {
           "sets": {
             "15048": 4
           },
-          "rate": 9.45
+          "rate": 11.28
         }
       ],
       "weapons": [
         {
           "id": 15517,
-          "rate": 53.07
+          "rate": 52.95
         },
         {
           "id": 15437,
-          "rate": 16.99
+          "rate": 17.7
         },
         {
           "id": 15501,
-          "rate": 7.28
+          "rate": 7.02
         }
       ]
     },
@@ -1109,15 +1109,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 87.39
+          "rate": 87.46
         },
         {
           "level": 1,
-          "rate": 5.56
+          "rate": 5.53
         },
         {
           "level": 2,
-          "rate": 3.67
+          "rate": 3.65
         },
         {
           "level": 3,
@@ -1125,7 +1125,7 @@
         },
         {
           "level": 6,
-          "rate": 2.38
+          "rate": 2.37
         }
       ],
       "artifacts": [
@@ -1133,21 +1133,21 @@
           "sets": {
             "15046": 4
           },
-          "rate": 97.96
+          "rate": 97.98
         }
       ],
       "weapons": [
         {
           "id": 12516,
-          "rate": 43.3
+          "rate": 43.44
         },
         {
           "id": 12502,
-          "rate": 20.06
+          "rate": 19.74
         },
         {
           "id": 12425,
-          "rate": 9.14
+          "rate": 9.18
         }
       ]
     },
@@ -1158,19 +1158,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 9.18
+          "rate": 9.15
         },
         {
           "level": 1,
-          "rate": 63.56
+          "rate": 63.66
         },
         {
           "level": 2,
-          "rate": 11.23
+          "rate": 11.34
         },
         {
           "level": 3,
-          "rate": 8.22
+          "rate": 8.06
         },
         {
           "level": 4,
@@ -1182,7 +1182,7 @@
         },
         {
           "level": 6,
-          "rate": 6.16
+          "rate": 6.15
         }
       ],
       "artifacts": [
@@ -1196,27 +1196,27 @@
           "sets": {
             "15032": 4
           },
-          "rate": 11.41
+          "rate": 11.14
         },
         {
           "sets": {
             "15026": 4
           },
-          "rate": 7.88
+          "rate": 8.15
         }
       ],
       "weapons": [
         {
           "id": 14509,
-          "rate": 35.62
+          "rate": 35.66
         },
         {
           "id": 14402,
-          "rate": 27.81
+          "rate": 27.87
         },
         {
           "id": 14436,
-          "rate": 7.95
+          "rate": 7.79
         }
       ]
     },
@@ -1227,15 +1227,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 77.5
+          "rate": 77.6
         },
         {
           "level": 1,
-          "rate": 5.15
+          "rate": 5.12
         },
         {
           "level": 2,
-          "rate": 9.56
+          "rate": 9.66
         },
         {
           "level": 3,
@@ -1247,7 +1247,7 @@
         },
         {
           "level": 6,
-          "rate": 7.06
+          "rate": 6.88
         }
       ],
       "artifacts": [
@@ -1255,13 +1255,13 @@
           "sets": {
             "15045": 4
           },
-          "rate": 94.95
+          "rate": 94.93
         },
         {
           "sets": {
             "15045": 2
           },
-          "rate": 1.68
+          "rate": 1.69
         },
         {
           "sets": {
@@ -1274,15 +1274,15 @@
       "weapons": [
         {
           "id": 14523,
-          "rate": 33.53
+          "rate": 33.24
         },
         {
           "id": 14501,
-          "rate": 30.29
+          "rate": 30.6
         },
         {
           "id": 14425,
-          "rate": 13.53
+          "rate": 13.47
         }
       ]
     },
@@ -1293,15 +1293,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 82.49
+          "rate": 82.64
         },
         {
           "level": 1,
-          "rate": 6.66
+          "rate": 6.6
         },
         {
           "level": 2,
-          "rate": 8.68
+          "rate": 8.61
         },
         {
           "level": 3,
@@ -1309,7 +1309,7 @@
         },
         {
           "level": 6,
-          "rate": 1.88
+          "rate": 1.87
         }
       ],
       "artifacts": [
@@ -1317,28 +1317,28 @@
           "sets": {
             "15017": 4
           },
-          "rate": 91.04
+          "rate": 91.11
         },
         {
           "sets": {
             "15017": 2,
             "15030": 2
           },
-          "rate": 5.97
+          "rate": 5.93
         }
       ],
       "weapons": [
         {
           "id": 14302,
-          "rate": 51.09
+          "rate": 51.36
         },
         {
           "id": 14524,
-          "rate": 39.65
+          "rate": 39.45
         },
         {
           "id": 14406,
-          "rate": 4.92
+          "rate": 4.88
         }
       ]
     },
@@ -1349,15 +1349,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 83.99
+          "rate": 83.91
         },
         {
           "level": 1,
-          "rate": 11.6
+          "rate": 11.72
         },
         {
           "level": 2,
-          "rate": 2.78
+          "rate": 2.76
         },
         {
           "level": 3,
@@ -1365,7 +1365,7 @@
         },
         {
           "level": 6,
-          "rate": 1.16
+          "rate": 1.15
         }
       ],
       "artifacts": [
@@ -1373,33 +1373,33 @@
           "sets": {
             "15017": 4
           },
-          "rate": 74.14
+          "rate": 75
         },
         {
           "sets": {
             "15048": 4
           },
-          "rate": 15.52
+          "rate": 15
         },
         {
           "sets": {
             "15007": 4
           },
-          "rate": 1.72
+          "rate": 1.67
         }
       ],
       "weapons": [
         {
           "id": 12517,
-          "rate": 40.37
+          "rate": 40.23
         },
         {
           "id": 12502,
-          "rate": 23.2
+          "rate": 22.99
         },
         {
           "id": 12426,
-          "rate": 15.55
+          "rate": 15.63
         }
       ]
     },
@@ -1410,15 +1410,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 79.09
+          "rate": 79.01
         },
         {
           "level": 1,
-          "rate": 7.06
+          "rate": 7.04
         },
         {
           "level": 2,
-          "rate": 10.66
+          "rate": 10.77
         },
         {
           "level": 3,
@@ -1430,7 +1430,7 @@
         },
         {
           "level": 6,
-          "rate": 2.08
+          "rate": 2.07
         }
       ],
       "artifacts": [
@@ -1438,33 +1438,33 @@
           "sets": {
             "15044": 4
           },
-          "rate": 62.63
+          "rate": 62.87
         },
         {
           "sets": {
             "15007": 4
           },
-          "rate": 15.05
+          "rate": 14.63
         },
         {
           "sets": {
             "15020": 4
           },
-          "rate": 9.95
+          "rate": 10.03
         }
       ],
       "weapons": [
         {
           "id": 11518,
-          "rate": 35.87
+          "rate": 35.77
         },
         {
           "id": 11424,
-          "rate": 28.67
+          "rate": 28.73
         },
         {
           "id": 11434,
-          "rate": 8.45
+          "rate": 8.29
         }
       ]
     },
@@ -1475,19 +1475,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 71.67
+          "rate": 71.64
         },
         {
           "level": 1,
-          "rate": 7.08
+          "rate": 7.03
         },
         {
           "level": 2,
-          "rate": 15.13
+          "rate": 15.15
         },
         {
           "level": 3,
-          "rate": 0.3
+          "rate": 0.36
         },
         {
           "level": 4,
@@ -1507,33 +1507,33 @@
           "sets": {
             "15042": 4
           },
-          "rate": 53.2
+          "rate": 53.49
         },
         {
           "sets": {
             "15043": 4
           },
-          "rate": 40.04
+          "rate": 39.8
         },
         {
           "sets": {
             "15041": 4
           },
-          "rate": 4.18
+          "rate": 4.11
         }
       ],
       "weapons": [
         {
           "id": 14522,
-          "rate": 41.28
+          "rate": 41.09
         },
         {
           "id": 14406,
-          "rate": 27.3
+          "rate": 27.27
         },
         {
           "id": 14401,
-          "rate": 19.61
+          "rate": 19.64
         }
       ]
     },
@@ -1544,15 +1544,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 61.18
+          "rate": 61.52
         },
         {
           "level": 1,
-          "rate": 11.55
+          "rate": 11.76
         },
         {
           "level": 2,
-          "rate": 20.39
+          "rate": 19.85
         },
         {
           "level": 3,
@@ -1560,7 +1560,7 @@
         },
         {
           "level": 6,
-          "rate": 5.65
+          "rate": 5.64
         }
       ],
       "artifacts": [
@@ -1568,7 +1568,7 @@
           "sets": {
             "15046": 4
           },
-          "rate": 24
+          "rate": 25.5
         },
         {
           "sets": {
@@ -1582,21 +1582,21 @@
             "15003": 2,
             "15026": 2
           },
-          "rate": 11.5
+          "rate": 10.5
         }
       ],
       "weapons": [
         {
           "id": 14525,
-          "rate": 31.7
+          "rate": 32.11
         },
         {
           "id": 14437,
-          "rate": 15.72
+          "rate": 15.2
         },
         {
           "id": 14402,
-          "rate": 8.6
+          "rate": 8.58
         }
       ]
     },
@@ -1607,27 +1607,27 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 79.14
+          "rate": 79.41
         },
         {
           "level": 1,
-          "rate": 6.89
+          "rate": 6.8
         },
         {
           "level": 2,
-          "rate": 8.75
+          "rate": 8.64
         },
         {
           "level": 3,
-          "rate": 0.56
+          "rate": 0.55
         },
         {
           "level": 4,
-          "rate": 0.19
+          "rate": 0.18
         },
         {
           "level": 6,
-          "rate": 4.47
+          "rate": 4.41
         }
       ],
       "artifacts": [
@@ -1635,21 +1635,27 @@
           "sets": {
             "15047": 4
           },
-          "rate": 97.69
+          "rate": 97.37
+        },
+        {
+          "sets": {
+            "15047": 2
+          },
+          "rate": 0.75
         }
       ],
       "weapons": [
         {
           "id": 11522,
-          "rate": 72.07
+          "rate": 71.69
         },
         {
           "id": 11437,
-          "rate": 7.45
+          "rate": 7.54
         },
         {
           "id": 11436,
-          "rate": 4.84
+          "rate": 4.78
         }
       ]
     },
@@ -1664,7 +1670,7 @@
         },
         {
           "level": 1,
-          "rate": 1.21
+          "rate": 1.2
         },
         {
           "level": 2,
@@ -1676,15 +1682,15 @@
         },
         {
           "level": 4,
-          "rate": 1.66
+          "rate": 1.5
         },
         {
           "level": 5,
-          "rate": 1.96
+          "rate": 2.1
         },
         {
           "level": 6,
-          "rate": 92.76
+          "rate": 92.8
         }
       ],
       "artifacts": [
@@ -1692,13 +1698,13 @@
           "sets": {
             "15002": 4
           },
-          "rate": 84.11
+          "rate": 83.18
         },
         {
           "sets": {
             "10007": 4
           },
-          "rate": 5.61
+          "rate": 6.54
         },
         {
           "sets": {
@@ -1710,15 +1716,15 @@
       "weapons": [
         {
           "id": 14403,
-          "rate": 54.75
+          "rate": 54.87
         },
         {
           "id": 14302,
-          "rate": 16.29
+          "rate": 16.64
         },
         {
           "id": 14416,
-          "rate": 7.09
+          "rate": 7.05
         }
       ]
     },
@@ -1729,31 +1735,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.17
+          "rate": 1.16
         },
         {
           "level": 1,
-          "rate": 2
+          "rate": 1.99
         },
         {
           "level": 2,
-          "rate": 2
+          "rate": 1.82
         },
         {
           "level": 3,
-          "rate": 1.84
+          "rate": 1.82
         },
         {
           "level": 4,
-          "rate": 2.34
+          "rate": 2.32
         },
         {
           "level": 5,
-          "rate": 2.17
+          "rate": 2.16
         },
         {
           "level": 6,
-          "rate": 88.48
+          "rate": 88.72
         }
       ],
       "artifacts": [
@@ -1779,15 +1785,15 @@
       "weapons": [
         {
           "id": 15401,
-          "rate": 60.1
+          "rate": 60.36
         },
         {
           "id": 15437,
-          "rate": 9.85
+          "rate": 9.78
         },
         {
           "id": 15101,
-          "rate": 9.52
+          "rate": 9.45
         }
       ]
     },
@@ -1798,15 +1804,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 91.57
+          "rate": 91.76
         },
         {
           "level": 1,
-          "rate": 5.93
+          "rate": 5.83
         },
         {
           "level": 2,
-          "rate": 1.94
+          "rate": 1.85
         },
         {
           "level": 4,
@@ -1822,19 +1828,19 @@
           "sets": {
             "15043": 4
           },
-          "rate": 55.69
+          "rate": 56.13
         },
         {
           "sets": {
             "15042": 4
           },
-          "rate": 29.49
+          "rate": 29.25
         },
         {
           "sets": {
             "15026": 4
           },
-          "rate": 7.02
+          "rate": 6.92
         }
       ],
       "weapons": [
@@ -1844,11 +1850,11 @@
         },
         {
           "id": 13433,
-          "rate": 14.54
+          "rate": 14.63
         },
         {
           "id": 13424,
-          "rate": 11.76
+          "rate": 11.67
         }
       ]
     },
@@ -1859,15 +1865,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 67.74
+          "rate": 67.73
         },
         {
           "level": 1,
-          "rate": 7.91
+          "rate": 7.96
         },
         {
           "level": 2,
-          "rate": 16.67
+          "rate": 16.63
         },
         {
           "level": 3,
@@ -1883,7 +1889,7 @@
         },
         {
           "level": 6,
-          "rate": 5.2
+          "rate": 5.19
         }
       ],
       "artifacts": [
@@ -1909,15 +1915,15 @@
       "weapons": [
         {
           "id": 12514,
-          "rate": 58.26
+          "rate": 58.14
         },
         {
           "id": 12502,
-          "rate": 12.04
+          "rate": 11.87
         },
         {
           "id": 12409,
-          "rate": 10.47
+          "rate": 10.66
         }
       ]
     },
@@ -1928,31 +1934,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.74
+          "rate": 1.73
         },
         {
           "level": 1,
-          "rate": 3.01
+          "rate": 2.83
         },
         {
           "level": 2,
-          "rate": 4.75
+          "rate": 4.71
         },
         {
           "level": 3,
-          "rate": 6.02
+          "rate": 6.12
         },
         {
           "level": 4,
-          "rate": 5.39
+          "rate": 5.49
         },
         {
           "level": 5,
-          "rate": 8.4
+          "rate": 8.32
         },
         {
           "level": 6,
-          "rate": 70.68
+          "rate": 70.8
         }
       ],
       "artifacts": [
@@ -1960,19 +1966,19 @@
           "sets": {
             "15007": 4
           },
-          "rate": 69.74
+          "rate": 67.95
         },
         {
           "sets": {
             "15048": 4
           },
-          "rate": 21.05
+          "rate": 23.08
         },
         {
           "sets": {
             "15048": 2
           },
-          "rate": 1.32
+          "rate": 1.28
         }
       ],
       "weapons": [
@@ -1982,11 +1988,11 @@
         },
         {
           "id": 13101,
-          "rate": 23.61
+          "rate": 23.39
         },
         {
           "id": 13435,
-          "rate": 12.36
+          "rate": 12.24
         }
       ]
     },
@@ -1997,7 +2003,7 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 79.17
+          "rate": 79.27
         },
         {
           "level": 1,
@@ -2017,7 +2023,7 @@
         },
         {
           "level": 6,
-          "rate": 3.67
+          "rate": 3.57
         }
       ],
       "artifacts": [
@@ -2025,25 +2031,25 @@
           "sets": {
             "15037": 4
           },
-          "rate": 82.57
+          "rate": 82.5
         },
         {
           "sets": {
             "10007": 4
           },
-          "rate": 7.52
+          "rate": 7.55
         },
         {
           "sets": {
             "15017": 4
           },
-          "rate": 5.32
+          "rate": 5.34
         }
       ],
       "weapons": [
         {
           "id": 14517,
-          "rate": 37.6
+          "rate": 37.5
         },
         {
           "id": 14302,
@@ -2062,15 +2068,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 79.64
+          "rate": 79.88
         },
         {
           "level": 1,
-          "rate": 8.51
+          "rate": 8.54
         },
         {
           "level": 2,
-          "rate": 6.99
+          "rate": 7.01
         },
         {
           "level": 3,
@@ -2078,7 +2084,7 @@
         },
         {
           "level": 6,
-          "rate": 3.95
+          "rate": 3.66
         }
       ],
       "artifacts": [
@@ -2086,34 +2092,34 @@
           "sets": {
             "15044": 4
           },
-          "rate": 97.67
+          "rate": 97.65
         },
         {
           "sets": {
             "15019": 4
           },
-          "rate": 1.16
+          "rate": 1.18
         },
         {
           "sets": {
             "15044": 2,
             "15045": 2
           },
-          "rate": 0.58
+          "rate": 0.59
         }
       ],
       "weapons": [
         {
           "id": 12515,
-          "rate": 60.79
+          "rate": 60.98
         },
         {
           "id": 12409,
-          "rate": 14.59
+          "rate": 14.63
         },
         {
           "id": 12502,
-          "rate": 6.38
+          "rate": 6.1
         }
       ]
     },
@@ -2124,7 +2130,7 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 71.97
+          "rate": 72.2
         },
         {
           "level": 1,
@@ -2132,7 +2138,7 @@
         },
         {
           "level": 2,
-          "rate": 19.51
+          "rate": 19.28
         },
         {
           "level": 3,
@@ -2152,19 +2158,19 @@
           "sets": {
             "15037": 4
           },
-          "rate": 76.75
+          "rate": 76.57
         },
         {
           "sets": {
             "15014": 4
           },
-          "rate": 13.25
+          "rate": 13.35
         },
         {
           "sets": {
             "10007": 4
           },
-          "rate": 7.25
+          "rate": 7.3
         }
       ],
       "weapons": [
@@ -2174,11 +2180,11 @@
         },
         {
           "id": 11516,
-          "rate": 39.13
+          "rate": 39.24
         },
         {
           "id": 11431,
-          "rate": 13.68
+          "rate": 13.57
         }
       ]
     },
@@ -2189,15 +2195,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 79.64
+          "rate": 79.94
         },
         {
           "level": 1,
-          "rate": 16.58
+          "rate": 16.39
         },
         {
           "level": 2,
-          "rate": 2.78
+          "rate": 2.68
         },
         {
           "level": 3,
@@ -2217,33 +2223,33 @@
           "sets": {
             "15032": 4
           },
-          "rate": 75.18
+          "rate": 75.05
         },
         {
           "sets": {
             "15037": 4
           },
-          "rate": 13.32
+          "rate": 13.39
         },
         {
           "sets": {
             "15017": 4
           },
-          "rate": 4.01
+          "rate": 4.04
         }
       ],
       "weapons": [
         {
           "id": 13514,
-          "rate": 32.47
+          "rate": 32.17
         },
         {
           "id": 13407,
-          "rate": 20.36
+          "rate": 20.26
         },
         {
           "id": 13405,
-          "rate": 11.12
+          "rate": 11.22
         }
       ]
     },
@@ -2254,31 +2260,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 7.48
+          "rate": 7.57
         },
         {
           "level": 1,
-          "rate": 15.26
+          "rate": 15.3
         },
         {
           "level": 2,
-          "rate": 17.45
+          "rate": 17.77
         },
         {
           "level": 3,
-          "rate": 14.33
+          "rate": 14.22
         },
         {
           "level": 4,
-          "rate": 12.15
+          "rate": 11.75
         },
         {
           "level": 5,
-          "rate": 6.7
+          "rate": 6.65
         },
         {
           "level": 6,
-          "rate": 26.64
+          "rate": 26.74
         }
       ],
       "artifacts": [
@@ -2286,33 +2292,33 @@
           "sets": {
             "15017": 4
           },
-          "rate": 53.47
+          "rate": 53.92
         },
         {
           "sets": {
             "15017": 2
           },
-          "rate": 7.92
+          "rate": 7.84
         },
         {
           "sets": {
             "15048": 4
           },
-          "rate": 4.95
+          "rate": 4.9
         }
       ],
       "weapons": [
         {
           "id": 11401,
-          "rate": 40.34
+          "rate": 40.49
         },
         {
           "id": 11403,
-          "rate": 8.41
+          "rate": 8.35
         },
         {
           "id": 11101,
-          "rate": 7.63
+          "rate": 7.26
         }
       ]
     },
@@ -2323,15 +2329,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 90.78
+          "rate": 90.76
         },
         {
           "level": 1,
-          "rate": 3.07
+          "rate": 3.08
         },
         {
           "level": 2,
-          "rate": 3.31
+          "rate": 3.32
         },
         {
           "level": 3,
@@ -2343,7 +2349,7 @@
         },
         {
           "level": 6,
-          "rate": 1.65
+          "rate": 1.66
         }
       ],
       "artifacts": [
@@ -2351,33 +2357,33 @@
           "sets": {
             "15002": 4
           },
-          "rate": 55.7
+          "rate": 56.46
         },
         {
           "sets": {
             "15044": 4
           },
-          "rate": 24.16
+          "rate": 23.13
         },
         {
           "sets": {
             "15002": 2
           },
-          "rate": 3.36
+          "rate": 3.4
         }
       ],
       "weapons": [
         {
-          "id": 15515,
-          "rate": 17.97
+          "id": 15501,
+          "rate": 18.01
         },
         {
-          "id": 15501,
-          "rate": 17.73
+          "id": 15515,
+          "rate": 18.01
         },
         {
           "id": 15402,
-          "rate": 16.31
+          "rate": 15.88
         }
       ]
     },
@@ -2388,7 +2394,7 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 2.73
+          "rate": 2.7
         },
         {
           "level": 1,
@@ -2396,23 +2402,23 @@
         },
         {
           "level": 2,
-          "rate": 4.36
+          "rate": 4.32
         },
         {
           "level": 3,
-          "rate": 3.82
+          "rate": 3.78
         },
         {
           "level": 4,
-          "rate": 10.18
+          "rate": 10.09
         },
         {
           "level": 5,
-          "rate": 12.18
+          "rate": 12.79
         },
         {
           "level": 6,
-          "rate": 66.55
+          "rate": 66.13
         }
       ],
       "artifacts": [
@@ -2420,33 +2426,33 @@
           "sets": {
             "15046": 4
           },
-          "rate": 34.59
+          "rate": 33.82
         },
         {
           "sets": {
             "15048": 4
           },
-          "rate": 14.29
+          "rate": 14.71
         },
         {
           "sets": {
             "15007": 4
           },
-          "rate": 6.77
+          "rate": 6.62
         }
       ],
       "weapons": [
         {
           "id": 11521,
-          "rate": 82.91
+          "rate": 83.06
         },
         {
           "id": 11401,
-          "rate": 4
+          "rate": 3.96
         },
         {
           "id": 11438,
-          "rate": 2
+          "rate": 1.98
         }
       ]
     },
@@ -2457,19 +2463,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 46.42
+          "rate": 46.52
         },
         {
           "level": 1,
-          "rate": 12.15
+          "rate": 12.08
         },
         {
           "level": 2,
-          "rate": 26.51
+          "rate": 26.56
         },
         {
           "level": 3,
-          "rate": 2.84
+          "rate": 2.83
         },
         {
           "level": 4,
@@ -2481,7 +2487,7 @@
         },
         {
           "level": 6,
-          "rate": 10.3
+          "rate": 10.23
         }
       ],
       "artifacts": [
@@ -2489,102 +2495,33 @@
           "sets": {
             "15032": 4
           },
-          "rate": 85.23
+          "rate": 85.19
         },
         {
           "sets": {
             "15017": 4
           },
-          "rate": 9.14
+          "rate": 9.17
         },
         {
           "sets": {
             "15031": 4
           },
-          "rate": 2.03
+          "rate": 2.04
         }
       ],
       "weapons": [
         {
           "id": 11401,
-          "rate": 36.37
+          "rate": 36.29
         },
         {
           "id": 11513,
-          "rate": 33.85
+          "rate": 33.89
         },
         {
           "id": 11426,
-          "rate": 11.1
-        }
-      ]
-    },
-    {
-      "avatarId": 10000032,
-      "name": "ベネット",
-      "rarity": 4,
-      "constellations": [
-        {
-          "level": 0,
-          "rate": 0.59
-        },
-        {
-          "level": 1,
-          "rate": 1.48
-        },
-        {
-          "level": 2,
-          "rate": 1.33
-        },
-        {
-          "level": 3,
-          "rate": 1.77
-        },
-        {
-          "level": 4,
-          "rate": 1.48
-        },
-        {
-          "level": 5,
-          "rate": 8.57
-        },
-        {
-          "level": 6,
-          "rate": 84.79
-        }
-      ],
-      "artifacts": [
-        {
-          "sets": {
-            "15007": 4
-          },
-          "rate": 91.06
-        },
-        {
-          "sets": {
-            "15007": 2
-          },
-          "rate": 3.25
-        },
-        {
-          "sets": {
-            "10007": 4
-          },
-          "rate": 1.63
-        }
-      ],
-      "weapons": [
-        {
-          "id": 11502,
-          "rate": 37.52
-        },
-        {
-          "id": 11501,
-          "rate": 18.76
-        },
-        {
-          "id": 11417,
-          "rate": 17.73
+          "rate": 11.09
         }
       ]
     },
@@ -2595,15 +2532,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 73.91
+          "rate": 74.17
         },
         {
           "level": 1,
-          "rate": 10.64
+          "rate": 10.45
         },
         {
           "level": 2,
-          "rate": 10.93
+          "rate": 10.89
         },
         {
           "level": 3,
@@ -2619,7 +2556,7 @@
         },
         {
           "level": 6,
-          "rate": 3.06
+          "rate": 3.05
         }
       ],
       "artifacts": [
@@ -2627,27 +2564,96 @@
           "sets": {
             "15002": 4
           },
-          "rate": 91.87
+          "rate": 91.83
         },
         {
           "sets": {
             "15002": 2
           },
-          "rate": 3.83
+          "rate": 3.85
         }
       ],
       "weapons": [
         {
           "id": 11418,
-          "rate": 32.51
+          "rate": 32.66
         },
         {
           "id": 11503,
-          "rate": 25.51
+          "rate": 25.54
         },
         {
           "id": 11407,
-          "rate": 18.8
+          "rate": 18.72
+        }
+      ]
+    },
+    {
+      "avatarId": 10000032,
+      "name": "ベネット",
+      "rarity": 4,
+      "constellations": [
+        {
+          "level": 0,
+          "rate": 0.59
+        },
+        {
+          "level": 1,
+          "rate": 1.47
+        },
+        {
+          "level": 2,
+          "rate": 1.32
+        },
+        {
+          "level": 3,
+          "rate": 1.76
+        },
+        {
+          "level": 4,
+          "rate": 1.47
+        },
+        {
+          "level": 5,
+          "rate": 8.5
+        },
+        {
+          "level": 6,
+          "rate": 84.9
+        }
+      ],
+      "artifacts": [
+        {
+          "sets": {
+            "15007": 4
+          },
+          "rate": 91.13
+        },
+        {
+          "sets": {
+            "15007": 2
+          },
+          "rate": 3.23
+        },
+        {
+          "sets": {
+            "10007": 4
+          },
+          "rate": 1.61
+        }
+      ],
+      "weapons": [
+        {
+          "id": 11502,
+          "rate": 37.39
+        },
+        {
+          "id": 11501,
+          "rate": 18.91
+        },
+        {
+          "id": 11417,
+          "rate": 17.6
         }
       ]
     },
@@ -2666,7 +2672,7 @@
         },
         {
           "level": 2,
-          "rate": 10.36
+          "rate": 10.27
         },
         {
           "level": 3,
@@ -2678,7 +2684,7 @@
         },
         {
           "level": 6,
-          "rate": 2.99
+          "rate": 3.08
         }
       ],
       "artifacts": [
@@ -2698,7 +2704,7 @@
       "weapons": [
         {
           "id": 13516,
-          "rate": 49.77
+          "rate": 49.95
         },
         {
           "id": 13505,
@@ -2706,7 +2712,7 @@
         },
         {
           "id": 13433,
-          "rate": 11.86
+          "rate": 11.67
         }
       ]
     },
@@ -2717,31 +2723,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 19.49
+          "rate": 19.57
         },
         {
           "level": 1,
-          "rate": 16.06
+          "rate": 15.96
         },
         {
           "level": 2,
-          "rate": 19.27
+          "rate": 19.36
         },
         {
           "level": 3,
-          "rate": 11.78
+          "rate": 11.7
         },
         {
           "level": 4,
-          "rate": 8.78
+          "rate": 8.72
         },
         {
           "level": 5,
-          "rate": 4.28
+          "rate": 4.26
         },
         {
           "level": 6,
-          "rate": 20.34
+          "rate": 20.43
         }
       ],
       "artifacts": [
@@ -2767,15 +2773,15 @@
       "weapons": [
         {
           "id": 14101,
-          "rate": 38.97
+          "rate": 38.72
         },
         {
           "id": 14501,
-          "rate": 14.99
+          "rate": 14.89
         },
         {
           "id": 14401,
-          "rate": 10.06
+          "rate": 10
         }
       ]
     },
@@ -2786,31 +2792,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 10.96
+          "rate": 10.78
         },
         {
           "level": 1,
-          "rate": 20.72
+          "rate": 20.84
         },
         {
           "level": 2,
-          "rate": 38.07
+          "rate": 38.2
         },
         {
           "level": 3,
-          "rate": 17.23
+          "rate": 17.6
         },
         {
           "level": 4,
-          "rate": 7.71
+          "rate": 7.43
         },
         {
           "level": 5,
-          "rate": 2.05
+          "rate": 2.04
         },
         {
           "level": 6,
-          "rate": 3.25
+          "rate": 3.11
         }
       ],
       "artifacts": [
@@ -2818,34 +2824,34 @@
           "sets": {
             "15047": 4
           },
-          "rate": 42.86
+          "rate": 43.4
         },
         {
           "sets": {
             "15002": 4
           },
-          "rate": 12.2
+          "rate": 11.81
         },
         {
           "sets": {
             "15003": 2,
             "15041": 2
           },
-          "rate": 9.41
+          "rate": 9.72
         }
       ],
       "weapons": [
         {
           "id": 14403,
-          "rate": 25.54
+          "rate": 25.63
         },
         {
           "id": 14402,
-          "rate": 13.86
+          "rate": 14.01
         },
         {
           "id": 14101,
-          "rate": 12.29
+          "rate": 12.22
         }
       ]
     },
@@ -2856,15 +2862,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 81.85
+          "rate": 81.8
         },
         {
           "level": 1,
-          "rate": 5.56
+          "rate": 5.54
         },
         {
           "level": 2,
-          "rate": 9.88
+          "rate": 9.96
         },
         {
           "level": 3,
@@ -2876,7 +2882,7 @@
         },
         {
           "level": 6,
-          "rate": 1.98
+          "rate": 1.97
         }
       ],
       "artifacts": [
@@ -2884,13 +2890,13 @@
           "sets": {
             "15043": 4
           },
-          "rate": 79.86
+          "rate": 80.32
         },
         {
           "sets": {
             "15021": 4
           },
-          "rate": 12.04
+          "rate": 11.57
         },
         {
           "sets": {
@@ -2902,15 +2908,77 @@
       "weapons": [
         {
           "id": 15304,
-          "rate": 34.07
+          "rate": 33.95
         },
         {
           "id": 15516,
-          "rate": 25.43
+          "rate": 25.34
         },
         {
-          "id": 15436,
-          "rate": 10.37
+          "id": 15501,
+          "rate": 10.46
+        }
+      ]
+    },
+    {
+      "avatarId": 10000104,
+      "name": "チャスカ",
+      "rarity": 5,
+      "constellations": [
+        {
+          "level": 0,
+          "rate": 67.53
+        },
+        {
+          "level": 1,
+          "rate": 14.62
+        },
+        {
+          "level": 2,
+          "rate": 9.25
+        },
+        {
+          "level": 3,
+          "rate": 1.29
+        },
+        {
+          "level": 6,
+          "rate": 7.31
+        }
+      ],
+      "artifacts": [
+        {
+          "sets": {
+            "15038": 4
+          },
+          "rate": 92.53
+        },
+        {
+          "sets": {
+            "15038": 2
+          },
+          "rate": 2.3
+        },
+        {
+          "sets": {
+            "15037": 2,
+            "15038": 2
+          },
+          "rate": 1.15
+        }
+      ],
+      "weapons": [
+        {
+          "id": 15514,
+          "rate": 39.57
+        },
+        {
+          "id": 15512,
+          "rate": 13.76
+        },
+        {
+          "id": 15431,
+          "rate": 8.82
         }
       ]
     },
@@ -2921,7 +2989,7 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 77.36
+          "rate": 77.2
         },
         {
           "level": 1,
@@ -2929,11 +2997,11 @@
         },
         {
           "level": 2,
-          "rate": 9
+          "rate": 9.08
         },
         {
           "level": 3,
-          "rate": 1.02
+          "rate": 1.09
         },
         {
           "level": 4,
@@ -2949,95 +3017,33 @@
           "sets": {
             "15040": 4
           },
-          "rate": 85.93
+          "rate": 86.1
         },
         {
           "sets": {
             "15031": 4
           },
-          "rate": 11.92
+          "rate": 11.75
         },
         {
           "sets": {
             "15040": 2
           },
-          "rate": 0.64
+          "rate": 0.65
         }
       ],
       "weapons": [
         {
           "id": 11517,
-          "rate": 62.84
+          "rate": 62.82
         },
         {
           "id": 11425,
-          "rate": 9.58
+          "rate": 9.51
         },
         {
           "id": 11509,
           "rate": 4.14
-        }
-      ]
-    },
-    {
-      "avatarId": 10000104,
-      "name": "チャスカ",
-      "rarity": 5,
-      "constellations": [
-        {
-          "level": 0,
-          "rate": 67.31
-        },
-        {
-          "level": 1,
-          "rate": 14.62
-        },
-        {
-          "level": 2,
-          "rate": 9.25
-        },
-        {
-          "level": 3,
-          "rate": 1.51
-        },
-        {
-          "level": 6,
-          "rate": 7.31
-        }
-      ],
-      "artifacts": [
-        {
-          "sets": {
-            "15038": 4
-          },
-          "rate": 92.57
-        },
-        {
-          "sets": {
-            "15038": 2
-          },
-          "rate": 2.29
-        },
-        {
-          "sets": {
-            "15037": 2,
-            "15038": 2
-          },
-          "rate": 1.14
-        }
-      ],
-      "weapons": [
-        {
-          "id": 15514,
-          "rate": 39.78
-        },
-        {
-          "id": 15512,
-          "rate": 13.55
-        },
-        {
-          "id": 15430,
-          "rate": 8.6
         }
       ]
     },
@@ -3048,31 +3054,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 32.79
+          "rate": 33.24
         },
         {
           "level": 1,
-          "rate": 16.12
+          "rate": 16.08
         },
         {
           "level": 2,
-          "rate": 16.39
+          "rate": 16.35
         },
         {
           "level": 3,
-          "rate": 6.56
+          "rate": 6.54
         },
         {
           "level": 4,
-          "rate": 5.46
+          "rate": 5.45
         },
         {
           "level": 5,
-          "rate": 3.01
+          "rate": 3
         },
         {
           "level": 6,
-          "rate": 19.67
+          "rate": 19.35
         }
       ],
       "artifacts": [
@@ -3080,33 +3086,33 @@
           "sets": {
             "10007": 4
           },
-          "rate": 21.95
+          "rate": 25
         },
         {
           "sets": {
             "15044": 4
           },
-          "rate": 17.07
+          "rate": 17.5
         },
         {
           "sets": {
             "15048": 4
           },
-          "rate": 17.07
+          "rate": 17.5
         }
       ],
       "weapons": [
         {
           "id": 11101,
-          "rate": 35.52
+          "rate": 35.69
         },
         {
           "id": 11425,
-          "rate": 13.66
+          "rate": 13.9
         },
         {
           "id": 11501,
-          "rate": 12.57
+          "rate": 12.53
         }
       ]
     },
@@ -3117,15 +3123,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 61.33
+          "rate": 61.31
         },
         {
           "level": 1,
-          "rate": 19.43
+          "rate": 19.49
         },
         {
           "level": 2,
-          "rate": 10.41
+          "rate": 10.39
         },
         {
           "level": 3,
@@ -3141,7 +3147,7 @@
         },
         {
           "level": 6,
-          "rate": 5.25
+          "rate": 5.24
         }
       ],
       "artifacts": [
@@ -3149,13 +3155,13 @@
           "sets": {
             "15035": 4
           },
-          "rate": 84.67
+          "rate": 84.65
         },
         {
           "sets": {
             "15001": 4
           },
-          "rate": 10.97
+          "rate": 10.99
         },
         {
           "sets": {
@@ -3167,15 +3173,15 @@
       "weapons": [
         {
           "id": 13512,
-          "rate": 57.18
+          "rate": 57.17
         },
         {
           "id": 13505,
-          "rate": 16.57
+          "rate": 16.45
         },
         {
           "id": 13405,
-          "rate": 8.1
+          "rate": 8.18
         }
       ]
     },
@@ -3186,19 +3192,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 73.76
+          "rate": 73.74
         },
         {
           "level": 1,
-          "rate": 14.11
+          "rate": 14.18
         },
         {
           "level": 2,
-          "rate": 8.66
+          "rate": 8.63
         },
         {
           "level": 3,
-          "rate": 1.24
+          "rate": 1.23
         },
         {
           "level": 4,
@@ -3206,7 +3212,7 @@
         },
         {
           "level": 6,
-          "rate": 1.98
+          "rate": 1.97
         }
       ],
       "artifacts": [
@@ -3226,85 +3232,15 @@
       "weapons": [
         {
           "id": 11519,
-          "rate": 30.32
+          "rate": 30.33
         },
         {
           "id": 11302,
-          "rate": 28.34
+          "rate": 28.48
         },
         {
           "id": 11431,
-          "rate": 19.55
-        }
-      ]
-    },
-    {
-      "avatarId": 10000127,
-      "name": "イルーガ",
-      "rarity": 4,
-      "constellations": [
-        {
-          "level": 0,
-          "rate": 10.63
-        },
-        {
-          "level": 1,
-          "rate": 9.78
-        },
-        {
-          "level": 2,
-          "rate": 10.81
-        },
-        {
-          "level": 3,
-          "rate": 10.29
-        },
-        {
-          "level": 4,
-          "rate": 9.61
-        },
-        {
-          "level": 5,
-          "rate": 5.15
-        },
-        {
-          "level": 6,
-          "rate": 43.74
-        }
-      ],
-      "artifacts": [
-        {
-          "sets": {
-            "15042": 4
-          },
-          "rate": 55.26
-        },
-        {
-          "sets": {
-            "10007": 4
-          },
-          "rate": 11.84
-        },
-        {
-          "sets": {
-            "15003": 2,
-            "15026": 2
-          },
-          "rate": 6.58
-        }
-      ],
-      "weapons": [
-        {
-          "id": 13401,
-          "rate": 54.89
-        },
-        {
-          "id": 13407,
-          "rate": 19.04
-        },
-        {
-          "id": 13101,
-          "rate": 15.44
+          "rate": 19.24
         }
       ]
     },
@@ -3319,27 +3255,27 @@
         },
         {
           "level": 1,
-          "rate": 0.74
+          "rate": 0.73
         },
         {
           "level": 2,
-          "rate": 1.18
+          "rate": 1.17
         },
         {
           "level": 3,
-          "rate": 1.18
+          "rate": 1.17
         },
         {
           "level": 4,
-          "rate": 1.78
+          "rate": 1.76
         },
         {
           "level": 5,
-          "rate": 1.48
+          "rate": 1.47
         },
         {
           "level": 6,
-          "rate": 93.05
+          "rate": 93.1
         }
       ],
       "artifacts": [
@@ -3347,33 +3283,103 @@
           "sets": {
             "15032": 4
           },
-          "rate": 76.03
-        },
-        {
-          "sets": {
-            "15017": 4
-          },
-          "rate": 4.96
+          "rate": 75.41
         },
         {
           "sets": {
             "15044": 4
           },
-          "rate": 4.13
+          "rate": 4.92
+        },
+        {
+          "sets": {
+            "15017": 4
+          },
+          "rate": 4.92
         }
       ],
       "weapons": [
         {
           "id": 15402,
-          "rate": 44.23
+          "rate": 44.64
         },
         {
           "id": 15501,
-          "rate": 12.57
+          "rate": 12.33
         },
         {
           "id": 15401,
-          "rate": 7.84
+          "rate": 7.93
+        }
+      ]
+    },
+    {
+      "avatarId": 10000127,
+      "name": "イルーガ",
+      "rarity": 4,
+      "constellations": [
+        {
+          "level": 0,
+          "rate": 10.62
+        },
+        {
+          "level": 1,
+          "rate": 9.76
+        },
+        {
+          "level": 2,
+          "rate": 10.79
+        },
+        {
+          "level": 3,
+          "rate": 10.27
+        },
+        {
+          "level": 4,
+          "rate": 9.59
+        },
+        {
+          "level": 5,
+          "rate": 5.14
+        },
+        {
+          "level": 6,
+          "rate": 43.84
+        }
+      ],
+      "artifacts": [
+        {
+          "sets": {
+            "15042": 4
+          },
+          "rate": 56.76
+        },
+        {
+          "sets": {
+            "10007": 4
+          },
+          "rate": 10.81
+        },
+        {
+          "sets": {
+            "15003": 2,
+            "15026": 2
+          },
+          "rate": 6.76
+        }
+      ],
+      "weapons": [
+        {
+          "id": 13401,
+          "rate": 55.14
+        },
+        {
+          "id": 13407,
+          "rate": 18.84
+        },
+        {
+          "id": 13101,
+          "rate": 15.41
         }
       ]
     },
@@ -3384,15 +3390,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 69.98
+          "rate": 69.82
         },
         {
           "level": 1,
-          "rate": 16.86
+          "rate": 16.94
         },
         {
           "level": 2,
-          "rate": 10.51
+          "rate": 10.6
         },
         {
           "level": 3,
@@ -3400,7 +3406,7 @@
         },
         {
           "level": 6,
-          "rate": 2.08
+          "rate": 2.07
         }
       ],
       "artifacts": [
@@ -3408,34 +3414,34 @@
           "sets": {
             "15042": 4
           },
-          "rate": 46.05
+          "rate": 46.04
         },
         {
           "sets": {
             "15025": 4
           },
-          "rate": 38.82
+          "rate": 38.99
         },
         {
           "sets": {
             "15003": 2,
             "15041": 2
           },
-          "rate": 1.75
+          "rate": 1.76
         }
       ],
       "weapons": [
         {
           "id": 14432,
-          "rate": 56.12
+          "rate": 56.11
         },
         {
           "id": 14520,
-          "rate": 26.79
+          "rate": 26.96
         },
         {
           "id": 14433,
-          "rate": 6.7
+          "rate": 6.68
         }
       ]
     },
@@ -3446,15 +3452,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 80.04
+          "rate": 79.78
         },
         {
           "level": 1,
-          "rate": 8.16
+          "rate": 8.46
         },
         {
           "level": 2,
-          "rate": 7.39
+          "rate": 7.36
         },
         {
           "level": 3,
@@ -3470,7 +3476,7 @@
         },
         {
           "level": 6,
-          "rate": 3.53
+          "rate": 3.52
         }
       ],
       "artifacts": [
@@ -3490,15 +3496,15 @@
       "weapons": [
         {
           "id": 14521,
-          "rate": 59.87
+          "rate": 59.78
         },
         {
           "id": 14433,
-          "rate": 15.21
+          "rate": 15.27
         },
         {
           "id": 14434,
-          "rate": 9.37
+          "rate": 9.45
         }
       ]
     },
@@ -3509,31 +3515,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 3.1
+          "rate": 3.07
         },
         {
           "level": 1,
-          "rate": 1.94
+          "rate": 1.92
         },
         {
           "level": 2,
-          "rate": 10.08
+          "rate": 9.96
         },
         {
           "level": 3,
-          "rate": 4.26
+          "rate": 4.21
         },
         {
           "level": 4,
-          "rate": 15.89
+          "rate": 15.71
         },
         {
           "level": 5,
-          "rate": 7.75
+          "rate": 8.05
         },
         {
           "level": 6,
-          "rate": 56.98
+          "rate": 57.09
         }
       ],
       "artifacts": [
@@ -3541,33 +3547,33 @@
           "sets": {
             "15046": 4
           },
-          "rate": 42.02
+          "rate": 41.67
         },
         {
           "sets": {
             "15048": 4
           },
-          "rate": 17.65
+          "rate": 18.33
         },
         {
           "sets": {
             "15007": 4
           },
-          "rate": 4.2
+          "rate": 4.17
         }
       ],
       "weapons": [
         {
           "id": 11521,
-          "rate": 84.5
+          "rate": 85.06
         },
         {
           "id": 11401,
-          "rate": 3.1
+          "rate": 3.07
         },
         {
           "id": 11101,
-          "rate": 1.55
+          "rate": 1.53
         }
       ]
     },
@@ -3578,19 +3584,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 50.25
+          "rate": 50
         },
         {
           "level": 1,
-          "rate": 26.5
+          "rate": 26.62
         },
         {
           "level": 2,
-          "rate": 10
+          "rate": 9.95
         },
         {
           "level": 3,
-          "rate": 4
+          "rate": 4.23
         },
         {
           "level": 4,
@@ -3602,7 +3608,7 @@
         },
         {
           "level": 6,
-          "rate": 8
+          "rate": 7.96
         }
       ],
       "artifacts": [
@@ -3610,33 +3616,33 @@
           "sets": {
             "15027": 4
           },
-          "rate": 75.21
+          "rate": 75.41
         },
         {
           "sets": {
             "15019": 4
           },
-          "rate": 6.61
+          "rate": 6.56
         },
         {
           "sets": {
             "15002": 4
           },
-          "rate": 2.48
+          "rate": 2.46
         }
       ],
       "weapons": [
         {
           "id": 14512,
-          "rate": 32
+          "rate": 32.09
         },
         {
           "id": 14502,
-          "rate": 21.25
+          "rate": 21.14
         },
         {
           "id": 14402,
-          "rate": 17.75
+          "rate": 17.66
         }
       ]
     },
@@ -3647,19 +3653,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 30.22
+          "rate": 30.11
         },
         {
           "level": 1,
-          "rate": 36.94
+          "rate": 37.55
         },
         {
           "level": 2,
-          "rate": 20.15
+          "rate": 20.45
         },
         {
           "level": 3,
-          "rate": 3.73
+          "rate": 3.35
         },
         {
           "level": 4,
@@ -3667,7 +3673,7 @@
         },
         {
           "level": 6,
-          "rate": 8.58
+          "rate": 8.18
         }
       ],
       "artifacts": [
@@ -3675,13 +3681,13 @@
           "sets": {
             "15031": 4
           },
-          "rate": 62.99
+          "rate": 63.64
         },
         {
           "sets": {
             "15046": 4
           },
-          "rate": 35.06
+          "rate": 34.42
         },
         {
           "sets": {
@@ -3693,15 +3699,15 @@
       "weapons": [
         {
           "id": 14513,
-          "rate": 42.54
+          "rate": 42.75
         },
         {
           "id": 14402,
-          "rate": 17.16
+          "rate": 17.1
         },
         {
           "id": 14502,
-          "rate": 8.96
+          "rate": 8.92
         }
       ]
     },
@@ -3716,27 +3722,27 @@
         },
         {
           "level": 1,
-          "rate": 0.34
+          "rate": 0.33
         },
         {
           "level": 2,
-          "rate": 1.01
+          "rate": 1
         },
         {
           "level": 3,
-          "rate": 1.18
+          "rate": 1.17
         },
         {
           "level": 4,
-          "rate": 1.68
+          "rate": 1.67
         },
         {
           "level": 5,
-          "rate": 1.35
+          "rate": 1.51
         },
         {
           "level": 6,
-          "rate": 94.28
+          "rate": 94.15
         }
       ],
       "artifacts": [
@@ -3762,15 +3768,15 @@
       "weapons": [
         {
           "id": 15403,
-          "rate": 48.99
+          "rate": 48.83
         },
         {
           "id": 15401,
-          "rate": 17.17
+          "rate": 17.73
         },
         {
           "id": 15101,
-          "rate": 11.95
+          "rate": 11.87
         }
       ]
     },
@@ -3781,31 +3787,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 8.97
+          "rate": 8.74
         },
         {
           "level": 1,
-          "rate": 13.37
+          "rate": 13.45
         },
         {
           "level": 2,
-          "rate": 13.54
+          "rate": 13.61
         },
         {
           "level": 3,
-          "rate": 12.52
+          "rate": 12.44
         },
         {
           "level": 4,
-          "rate": 8.8
+          "rate": 8.91
         },
         {
           "level": 5,
-          "rate": 6.26
+          "rate": 6.22
         },
         {
           "level": 6,
-          "rate": 36.55
+          "rate": 36.64
         }
       ],
       "artifacts": [
@@ -3832,15 +3838,15 @@
       "weapons": [
         {
           "id": 13407,
-          "rate": 33.33
+          "rate": 33.28
         },
         {
           "id": 13432,
-          "rate": 29.27
+          "rate": 29.24
         },
         {
           "id": 13101,
-          "rate": 13.2
+          "rate": 13.28
         }
       ]
     },
@@ -3851,27 +3857,27 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 26.02
+          "rate": 26.07
         },
         {
           "level": 1,
-          "rate": 35.7
+          "rate": 36.11
         },
         {
           "level": 2,
-          "rate": 34.19
+          "rate": 33.97
         },
         {
           "level": 3,
-          "rate": 1.29
+          "rate": 1.28
         },
         {
           "level": 4,
-          "rate": 0.22
+          "rate": 0.21
         },
         {
           "level": 6,
-          "rate": 2.58
+          "rate": 2.35
         }
       ],
       "artifacts": [
@@ -3880,7 +3886,7 @@
             "15017": 2,
             "15030": 2
           },
-          "rate": 60.5
+          "rate": 61.34
         },
         {
           "sets": {
@@ -3899,15 +3905,15 @@
       "weapons": [
         {
           "id": 11511,
-          "rate": 59.57
+          "rate": 59.19
         },
         {
           "id": 11427,
-          "rate": 12.69
+          "rate": 12.82
         },
         {
-          "id": 11433,
-          "rate": 6.02
+          "id": 11407,
+          "rate": 6.2
         }
       ]
     },
@@ -3918,11 +3924,11 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 49.26
+          "rate": 49.15
         },
         {
           "level": 1,
-          "rate": 37.98
+          "rate": 38.19
         },
         {
           "level": 2,
@@ -3938,7 +3944,7 @@
         },
         {
           "level": 6,
-          "rate": 3.51
+          "rate": 3.4
         }
       ],
       "artifacts": [
@@ -3964,15 +3970,15 @@
       "weapons": [
         {
           "id": 14514,
-          "rate": 51.28
+          "rate": 50.96
         },
         {
           "id": 14424,
-          "rate": 23.19
+          "rate": 23.51
         },
         {
           "id": 14406,
-          "rate": 11.17
+          "rate": 11.06
         }
       ]
     },
@@ -3983,23 +3989,23 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 48.87
+          "rate": 48.59
         },
         {
           "level": 1,
-          "rate": 4.54
+          "rate": 4.51
         },
         {
           "level": 2,
-          "rate": 24.04
+          "rate": 24.13
         },
         {
           "level": 3,
-          "rate": 15.99
+          "rate": 16.12
         },
         {
           "level": 4,
-          "rate": 2.15
+          "rate": 2.14
         },
         {
           "level": 5,
@@ -4007,7 +4013,7 @@
         },
         {
           "level": 6,
-          "rate": 4.2
+          "rate": 4.28
         }
       ],
       "artifacts": [
@@ -4015,7 +4021,7 @@
           "sets": {
             "15020": 4
           },
-          "rate": 92.62
+          "rate": 92.64
         },
         {
           "sets": {
@@ -4033,15 +4039,15 @@
       "weapons": [
         {
           "id": 13509,
-          "rate": 52.27
+          "rate": 52.31
         },
         {
           "id": 13415,
-          "rate": 18.37
+          "rate": 18.15
         },
         {
           "id": 13502,
-          "rate": 10.2
+          "rate": 10.26
         }
       ]
     },
@@ -4052,31 +4058,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 4.39
+          "rate": 4.36
         },
         {
           "level": 1,
-          "rate": 5.79
+          "rate": 5.75
         },
         {
           "level": 2,
-          "rate": 4.74
+          "rate": 4.88
         },
         {
           "level": 3,
-          "rate": 5.79
+          "rate": 5.75
         },
         {
           "level": 4,
-          "rate": 7.89
+          "rate": 7.67
         },
         {
           "level": 5,
-          "rate": 5.26
+          "rate": 5.4
         },
         {
           "level": 6,
-          "rate": 66.14
+          "rate": 66.2
         }
       ],
       "artifacts": [
@@ -4102,15 +4108,15 @@
       "weapons": [
         {
           "id": 11418,
-          "rate": 30
+          "rate": 29.97
         },
         {
           "id": 11407,
-          "rate": 29.47
+          "rate": 29.62
         },
         {
           "id": 11422,
-          "rate": 15.61
+          "rate": 15.51
         }
       ]
     },
@@ -4121,15 +4127,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 56.53
+          "rate": 56.86
         },
         {
           "level": 1,
-          "rate": 6.99
+          "rate": 6.86
         },
         {
           "level": 2,
-          "rate": 30.07
+          "rate": 29.88
         },
         {
           "level": 3,
@@ -4141,7 +4147,7 @@
         },
         {
           "level": 6,
-          "rate": 3.85
+          "rate": 3.84
         }
       ],
       "artifacts": [
@@ -4149,13 +4155,13 @@
           "sets": {
             "15025": 4
           },
-          "rate": 82.81
+          "rate": 82.76
         },
         {
           "sets": {
             "15026": 4
           },
-          "rate": 3.72
+          "rate": 3.45
         },
         {
           "sets": {
@@ -4167,15 +4173,15 @@
       "weapons": [
         {
           "id": 14511,
-          "rate": 37.53
+          "rate": 37.56
         },
         {
           "id": 14403,
-          "rate": 21.91
+          "rate": 21.98
         },
         {
           "id": 14416,
-          "rate": 8.62
+          "rate": 8.6
         }
       ]
     },
@@ -4186,31 +4192,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 46.06
+          "rate": 45.78
         },
         {
           "level": 1,
-          "rate": 31.52
+          "rate": 31.93
         },
         {
           "level": 2,
-          "rate": 9.7
+          "rate": 9.64
         },
         {
           "level": 3,
-          "rate": 0.61
+          "rate": 0.6
         },
         {
           "level": 4,
-          "rate": 1.21
+          "rate": 1.51
         },
         {
           "level": 5,
-          "rate": 0.91
+          "rate": 0.9
         },
         {
           "level": 6,
-          "rate": 10
+          "rate": 9.64
         }
       ],
       "artifacts": [
@@ -4218,33 +4224,33 @@
           "sets": {
             "15032": 4
           },
-          "rate": 58.18
+          "rate": 59.46
         },
         {
           "sets": {
             "15021": 4
           },
-          "rate": 34.55
+          "rate": 33.33
         },
         {
           "sets": {
             "15021": 2
           },
-          "rate": 2.73
+          "rate": 2.7
         }
       ],
       "weapons": [
         {
           "id": 11514,
-          "rate": 34.24
+          "rate": 34.04
         },
         {
           "id": 11302,
-          "rate": 14.55
+          "rate": 14.76
         },
         {
           "id": 11415,
-          "rate": 13.64
+          "rate": 13.55
         }
       ]
     },
@@ -4255,31 +4261,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 5.6
+          "rate": 5.56
         },
         {
           "level": 1,
-          "rate": 11.36
+          "rate": 11.43
         },
         {
           "level": 2,
-          "rate": 16.96
+          "rate": 16.98
         },
         {
           "level": 3,
-          "rate": 15.36
+          "rate": 15.56
         },
         {
           "level": 4,
-          "rate": 12.8
+          "rate": 12.7
         },
         {
           "level": 5,
-          "rate": 8.96
+          "rate": 8.89
         },
         {
           "level": 6,
-          "rate": 28.96
+          "rate": 28.89
         }
       ],
       "artifacts": [
@@ -4287,33 +4293,33 @@
           "sets": {
             "15002": 4
           },
-          "rate": 72.5
+          "rate": 71.6
         },
         {
           "sets": {
             "15002": 2
           },
-          "rate": 5
+          "rate": 4.94
         },
         {
           "sets": {
             "15001": 4
           },
-          "rate": 2.5
+          "rate": 2.47
         }
       ],
       "weapons": [
         {
           "id": 11401,
-          "rate": 31.2
+          "rate": 31.27
         },
         {
           "id": 11101,
-          "rate": 11.52
+          "rate": 11.59
         },
         {
           "id": 11502,
-          "rate": 11.04
+          "rate": 10.79
         }
       ]
     },
@@ -4324,15 +4330,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 81.42
+          "rate": 81.48
         },
         {
           "level": 1,
-          "rate": 5.73
+          "rate": 5.71
         },
         {
           "level": 2,
-          "rate": 8.36
+          "rate": 8.49
         },
         {
           "level": 3,
@@ -4348,7 +4354,7 @@
         },
         {
           "level": 6,
-          "rate": 3.41
+          "rate": 3.24
         }
       ],
       "artifacts": [
@@ -4356,34 +4362,34 @@
           "sets": {
             "15017": 4
           },
-          "rate": 58.1
+          "rate": 59.62
         },
         {
           "sets": {
             "15017": 2,
             "15030": 2
           },
-          "rate": 7.62
+          "rate": 7.21
         },
         {
           "sets": {
             "15014": 4
           },
-          "rate": 6.19
+          "rate": 6.25
         }
       ],
       "weapons": [
         {
           "id": 13303,
-          "rate": 48.61
+          "rate": 48.92
         },
         {
           "id": 13407,
-          "rate": 23.68
+          "rate": 23.15
         },
         {
           "id": 13501,
-          "rate": 10.37
+          "rate": 10.19
         }
       ]
     },
@@ -4394,23 +4400,23 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 49.7
+          "rate": 49.58
         },
         {
           "level": 1,
-          "rate": 30.55
+          "rate": 30.69
         },
         {
           "level": 2,
-          "rate": 8.85
+          "rate": 8.66
         },
         {
           "level": 3,
-          "rate": 2.3
+          "rate": 2.41
         },
         {
           "level": 4,
-          "rate": 1.33
+          "rate": 1.32
         },
         {
           "level": 5,
@@ -4418,7 +4424,7 @@
         },
         {
           "level": 6,
-          "rate": 7.15
+          "rate": 7.22
         }
       ],
       "artifacts": [
@@ -4426,34 +4432,34 @@
           "sets": {
             "15020": 4
           },
-          "rate": 87.67
+          "rate": 87.74
         },
         {
           "sets": {
             "15016": 2,
             "15017": 2
           },
-          "rate": 3.01
+          "rate": 3
         },
         {
           "sets": {
             "15020": 2
           },
-          "rate": 2.74
+          "rate": 2.72
         }
       ],
       "weapons": [
         {
           "id": 15508,
-          "rate": 48.48
+          "rate": 48.38
         },
         {
           "id": 15401,
-          "rate": 31.52
+          "rate": 31.53
         },
         {
           "id": 15503,
-          "rate": 6.18
+          "rate": 6.5
         }
       ]
     },
@@ -4464,31 +4470,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 6.14
+          "rate": 6.09
         },
         {
           "level": 1,
-          "rate": 7.17
+          "rate": 7.11
         },
         {
           "level": 2,
-          "rate": 7.85
+          "rate": 7.78
         },
         {
           "level": 3,
-          "rate": 7.51
+          "rate": 7.45
         },
         {
           "level": 4,
-          "rate": 4.95
+          "rate": 4.91
         },
         {
           "level": 5,
-          "rate": 6.31
+          "rate": 6.26
         },
         {
           "level": 6,
-          "rate": 60.07
+          "rate": 60.41
         }
       ],
       "artifacts": [
@@ -4496,33 +4502,33 @@
           "sets": {
             "15007": 4
           },
-          "rate": 55.56
+          "rate": 54.35
         },
         {
           "sets": {
             "15033": 4
           },
-          "rate": 24.44
+          "rate": 26.09
         },
         {
           "sets": {
             "15017": 4
           },
-          "rate": 6.67
+          "rate": 6.52
         }
       ],
       "weapons": [
         {
           "id": 13426,
-          "rate": 41.47
+          "rate": 41.62
         },
         {
           "id": 13407,
-          "rate": 20.99
+          "rate": 20.98
         },
         {
           "id": 13303,
-          "rate": 11.77
+          "rate": 11.68
         }
       ]
     },
@@ -4533,27 +4539,27 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 18.04
+          "rate": 17.87
         },
         {
           "level": 1,
-          "rate": 54.64
+          "rate": 54.4
         },
         {
           "level": 2,
-          "rate": 17.51
+          "rate": 17.87
         },
         {
           "level": 3,
-          "rate": 3.71
+          "rate": 3.73
         },
         {
           "level": 4,
-          "rate": 1.06
+          "rate": 1.07
         },
         {
           "level": 6,
-          "rate": 5.04
+          "rate": 5.07
         }
       ],
       "artifacts": [
@@ -4561,35 +4567,35 @@
           "sets": {
             "15007": 4
           },
-          "rate": 41.94
+          "rate": 41.8
         },
         {
           "sets": {
             "15001": 2,
             "15019": 2
           },
-          "rate": 33.87
+          "rate": 33.61
         },
         {
           "sets": {
             "15001": 2,
             "15036": 2
           },
-          "rate": 2.42
+          "rate": 2.46
         }
       ],
       "weapons": [
         {
           "id": 13507,
-          "rate": 43.77
+          "rate": 44
         },
         {
           "id": 13407,
-          "rate": 23.08
+          "rate": 23.2
         },
         {
           "id": 13502,
-          "rate": 14.59
+          "rate": 14.4
         }
       ]
     },
@@ -4600,15 +4606,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 53.63
+          "rate": 53.24
         },
         {
           "level": 1,
-          "rate": 20.04
+          "rate": 20.23
         },
         {
           "level": 2,
-          "rate": 16.6
+          "rate": 16.79
         },
         {
           "level": 3,
@@ -4632,19 +4638,19 @@
           "sets": {
             "15035": 4
           },
-          "rate": 86.43
+          "rate": 86.7
         },
         {
           "sets": {
             "15001": 4
           },
-          "rate": 4.52
+          "rate": 4.59
         },
         {
           "sets": {
             "15005": 4
           },
-          "rate": 3.62
+          "rate": 3.67
         }
       ],
       "weapons": [
@@ -4658,7 +4664,7 @@
         },
         {
           "id": 11409,
-          "rate": 9.16
+          "rate": 9.35
         }
       ]
     },
@@ -4669,31 +4675,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 10.79
+          "rate": 10.54
         },
         {
           "level": 1,
-          "rate": 15.47
+          "rate": 15.36
         },
         {
           "level": 2,
-          "rate": 16.91
+          "rate": 16.79
         },
         {
           "level": 3,
-          "rate": 16.73
+          "rate": 16.61
         },
         {
           "level": 4,
-          "rate": 14.93
+          "rate": 14.82
         },
         {
           "level": 5,
-          "rate": 8.63
+          "rate": 8.75
         },
         {
           "level": 6,
-          "rate": 16.55
+          "rate": 17.14
         }
       ],
       "artifacts": [
@@ -4720,15 +4726,15 @@
       "weapons": [
         {
           "id": 14101,
-          "rate": 41.55
+          "rate": 41.25
         },
         {
           "id": 14403,
-          "rate": 10.07
+          "rate": 9.82
         },
         {
           "id": 14302,
-          "rate": 9.35
+          "rate": 9.64
         }
       ]
     },
@@ -4739,23 +4745,23 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 66.41
+          "rate": 66.56
         },
         {
           "level": 1,
-          "rate": 15.92
+          "rate": 16.01
         },
         {
           "level": 2,
-          "rate": 11.31
+          "rate": 11.18
         },
         {
           "level": 3,
-          "rate": 2.09
+          "rate": 2.08
         },
         {
           "level": 4,
-          "rate": 1.1
+          "rate": 0.99
         },
         {
           "level": 6,
@@ -4767,33 +4773,33 @@
           "sets": {
             "15039": 4
           },
-          "rate": 79.96
+          "rate": 79.91
         },
         {
           "sets": {
             "15038": 4
           },
-          "rate": 16.74
+          "rate": 16.78
         },
         {
           "sets": {
             "15039": 2
           },
-          "rate": 2.2
+          "rate": 2.21
         }
       ],
       "weapons": [
         {
           "id": 14519,
-          "rate": 31.5
+          "rate": 31.69
         },
         {
           "id": 14402,
-          "rate": 28.87
+          "rate": 28.95
         },
         {
           "id": 14502,
-          "rate": 22.61
+          "rate": 22.59
         }
       ]
     },
@@ -4804,7 +4810,7 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 0.49
+          "rate": 0.48
         },
         {
           "level": 1,
@@ -4816,19 +4822,19 @@
         },
         {
           "level": 3,
-          "rate": 1.62
+          "rate": 1.61
         },
         {
           "level": 4,
-          "rate": 3.41
+          "rate": 3.39
         },
         {
           "level": 5,
-          "rate": 4.22
+          "rate": 4.35
         },
         {
           "level": 6,
-          "rate": 88.8
+          "rate": 88.71
         }
       ],
       "artifacts": [
@@ -4855,15 +4861,15 @@
       "weapons": [
         {
           "id": 13415,
-          "rate": 57.95
+          "rate": 57.9
         },
         {
           "id": 13407,
-          "rate": 11.85
+          "rate": 12.1
         },
         {
-          "id": 13502,
-          "rate": 5.03
+          "id": 13509,
+          "rate": 5.16
         }
       ]
     },
@@ -4874,31 +4880,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.05
+          "rate": 1.04
         },
         {
           "level": 1,
-          "rate": 3.15
+          "rate": 3.3
         },
         {
           "level": 2,
-          "rate": 1.57
+          "rate": 1.56
         },
         {
           "level": 3,
-          "rate": 3.85
+          "rate": 3.82
         },
         {
           "level": 4,
-          "rate": 1.75
+          "rate": 1.74
         },
         {
           "level": 5,
-          "rate": 2.97
+          "rate": 2.95
         },
         {
           "level": 6,
-          "rate": 85.66
+          "rate": 85.59
         }
       ],
       "artifacts": [
@@ -4925,15 +4931,15 @@
       "weapons": [
         {
           "id": 12401,
-          "rate": 24.48
+          "rate": 24.65
         },
         {
           "id": 12101,
-          "rate": 21.33
+          "rate": 21.18
         },
         {
           "id": 12416,
-          "rate": 6.29
+          "rate": 6.42
         }
       ]
     },
@@ -4944,31 +4950,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 6.35
+          "rate": 6.45
         },
         {
           "level": 1,
-          "rate": 12.54
+          "rate": 12.44
         },
         {
           "level": 2,
-          "rate": 14.86
+          "rate": 14.59
         },
         {
           "level": 3,
-          "rate": 15.17
+          "rate": 15.21
         },
         {
           "level": 4,
-          "rate": 12.85
+          "rate": 12.9
         },
         {
           "level": 5,
-          "rate": 8.67
+          "rate": 8.76
         },
         {
           "level": 6,
-          "rate": 29.57
+          "rate": 29.65
         }
       ],
       "artifacts": [
@@ -4976,34 +4982,34 @@
           "sets": {
             "15005": 4
           },
-          "rate": 54.21
+          "rate": 53.7
         },
         {
           "sets": {
             "15001": 2,
             "15005": 2
           },
-          "rate": 10.28
+          "rate": 11.11
         },
         {
           "sets": {
             "15001": 4
           },
-          "rate": 5.61
+          "rate": 5.56
         }
       ],
       "weapons": [
         {
           "id": 11405,
-          "rate": 27.24
+          "rate": 27.04
         },
         {
           "id": 11101,
-          "rate": 15.02
+          "rate": 15.21
         },
         {
           "id": 11509,
-          "rate": 7.59
+          "rate": 7.53
         }
       ]
     },
@@ -5018,7 +5024,7 @@
         },
         {
           "level": 1,
-          "rate": 34.65
+          "rate": 34.21
         },
         {
           "level": 2,
@@ -5026,7 +5032,7 @@
         },
         {
           "level": 3,
-          "rate": 4.39
+          "rate": 4.82
         },
         {
           "level": 4,
@@ -5042,25 +5048,25 @@
           "sets": {
             "15046": 4
           },
-          "rate": 52.56
+          "rate": 51.32
         },
         {
           "sets": {
             "15026": 4
           },
-          "rate": 24.36
+          "rate": 25
         },
         {
           "sets": {
             "15005": 4
           },
-          "rate": 12.82
+          "rate": 13.16
         }
       ],
       "weapons": [
         {
           "id": 13511,
-          "rate": 44.3
+          "rate": 45.18
         },
         {
           "id": 13505,
@@ -5079,11 +5085,11 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 92.06
+          "rate": 92.13
         },
         {
           "level": 2,
-          "rate": 4.76
+          "rate": 4.72
         },
         {
           "level": 3,
@@ -5091,7 +5097,7 @@
         },
         {
           "level": 6,
-          "rate": 2.38
+          "rate": 2.36
         }
       ],
       "artifacts": [
@@ -5118,15 +5124,81 @@
       "weapons": [
         {
           "id": 13517,
-          "rate": 39.68
+          "rate": 40.16
         },
         {
           "id": 13505,
-          "rate": 27.78
+          "rate": 26.77
         },
         {
           "id": 13405,
-          "rate": 16.67
+          "rate": 16.54
+        }
+      ]
+    },
+    {
+      "avatarId": 10000026,
+      "name": "魈",
+      "rarity": 5,
+      "constellations": [
+        {
+          "level": 0,
+          "rate": 51.97
+        },
+        {
+          "level": 1,
+          "rate": 34.77
+        },
+        {
+          "level": 2,
+          "rate": 4.3
+        },
+        {
+          "level": 3,
+          "rate": 0.72
+        },
+        {
+          "level": 4,
+          "rate": 1.43
+        },
+        {
+          "level": 6,
+          "rate": 6.81
+        }
+      ],
+      "artifacts": [
+        {
+          "sets": {
+            "15023": 4
+          },
+          "rate": 38.14
+        },
+        {
+          "sets": {
+            "15039": 4
+          },
+          "rate": 34.75
+        },
+        {
+          "sets": {
+            "15001": 2,
+            "15002": 2
+          },
+          "rate": 5.93
+        }
+      ],
+      "weapons": [
+        {
+          "id": 13505,
+          "rate": 59.5
+        },
+        {
+          "id": 13501,
+          "rate": 10.75
+        },
+        {
+          "id": 13405,
+          "rate": 6.81
         }
       ]
     },
@@ -5141,27 +5213,27 @@
         },
         {
           "level": 1,
-          "rate": 3.34
+          "rate": 3.32
         },
         {
           "level": 2,
-          "rate": 2.68
+          "rate": 2.66
         },
         {
           "level": 3,
-          "rate": 2.34
+          "rate": 2.33
         },
         {
           "level": 4,
-          "rate": 2.51
+          "rate": 2.49
         },
         {
           "level": 5,
-          "rate": 2.68
+          "rate": 2.66
         },
         {
           "level": 6,
-          "rate": 85.45
+          "rate": 85.55
         }
       ],
       "artifacts": [
@@ -5187,15 +5259,15 @@
       "weapons": [
         {
           "id": 12407,
-          "rate": 26.76
+          "rate": 26.58
         },
         {
           "id": 12101,
-          "rate": 12.04
+          "rate": 11.96
         },
         {
           "id": 12401,
-          "rate": 10.37
+          "rate": 10.63
         }
       ]
     },
@@ -5206,19 +5278,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 11.79
+          "rate": 11.93
         },
         {
           "level": 1,
-          "rate": 54.4
+          "rate": 54
         },
         {
           "level": 2,
-          "rate": 22.8
+          "rate": 23.23
         },
         {
           "level": 3,
-          "rate": 4.4
+          "rate": 4.24
         },
         {
           "level": 4,
@@ -5230,7 +5302,7 @@
         },
         {
           "level": 6,
-          "rate": 4.56
+          "rate": 4.55
         }
       ],
       "artifacts": [
@@ -5238,33 +5310,33 @@
           "sets": {
             "15006": 4
           },
-          "rate": 57.34
+          "rate": 57.53
         },
         {
           "sets": {
             "15031": 4
           },
-          "rate": 19.8
+          "rate": 19.86
         },
         {
           "sets": {
             "15019": 4
           },
-          "rate": 11.95
+          "rate": 12.33
         }
       ],
       "weapons": [
         {
           "id": 13501,
-          "rate": 66.35
+          "rate": 66.56
         },
         {
           "id": 13401,
-          "rate": 11.64
+          "rate": 11.62
         },
         {
           "id": 13424,
-          "rate": 6.6
+          "rate": 6.59
         }
       ]
     },
@@ -5275,31 +5347,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 5.25
+          "rate": 5.22
         },
         {
           "level": 1,
-          "rate": 3.62
+          "rate": 3.6
         },
         {
           "level": 2,
-          "rate": 4.35
+          "rate": 4.32
         },
         {
           "level": 3,
-          "rate": 4.35
+          "rate": 4.32
         },
         {
           "level": 4,
-          "rate": 6.52
+          "rate": 6.47
         },
         {
           "level": 5,
-          "rate": 6.16
+          "rate": 6.29
         },
         {
           "level": 6,
-          "rate": 69.75
+          "rate": 69.78
         }
       ],
       "artifacts": [
@@ -5325,15 +5397,15 @@
       "weapons": [
         {
           "id": 13101,
-          "rate": 28.08
+          "rate": 27.88
         },
         {
           "id": 13407,
-          "rate": 23.73
+          "rate": 24.1
         },
         {
           "id": 13303,
-          "rate": 9.96
+          "rate": 9.89
         }
       ]
     },
@@ -5344,19 +5416,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 75.34
+          "rate": 75.47
         },
         {
           "level": 1,
-          "rate": 10.03
+          "rate": 9.97
         },
         {
           "level": 2,
-          "rate": 7.86
+          "rate": 7.82
         },
         {
           "level": 3,
-          "rate": 3.25
+          "rate": 3.23
         },
         {
           "level": 4,
@@ -5364,7 +5436,7 @@
         },
         {
           "level": 6,
-          "rate": 3.25
+          "rate": 3.23
         }
       ],
       "artifacts": [
@@ -5390,15 +5462,15 @@
       "weapons": [
         {
           "id": 12513,
-          "rate": 39.84
+          "rate": 39.62
         },
         {
           "id": 12431,
-          "rate": 28.73
+          "rate": 29.11
         },
         {
           "id": 12409,
-          "rate": 7.05
+          "rate": 7.28
         }
       ]
     },
@@ -5409,27 +5481,27 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 72.17
+          "rate": 72.21
         },
         {
           "level": 1,
-          "rate": 15.87
+          "rate": 15.97
         },
         {
           "level": 2,
-          "rate": 9.13
+          "rate": 9.19
         },
         {
           "level": 3,
-          "rate": 0.87
+          "rate": 0.66
         },
         {
           "level": 4,
-          "rate": 0.43
+          "rate": 0.44
         },
         {
           "level": 6,
-          "rate": 1.52
+          "rate": 1.53
         }
       ],
       "artifacts": [
@@ -5437,100 +5509,34 @@
           "sets": {
             "15038": 4
           },
-          "rate": 96.04
+          "rate": 95.98
         },
         {
           "sets": {
             "15038": 2
           },
-          "rate": 0.99
+          "rate": 1.01
         },
         {
           "sets": {
             "15003": 2,
             "15038": 2
           },
-          "rate": 0.99
+          "rate": 1.01
         }
       ],
       "weapons": [
         {
           "id": 14516,
-          "rate": 45.65
+          "rate": 45.95
         },
         {
           "id": 14431,
-          "rate": 17.17
+          "rate": 17.07
         },
         {
           "id": 14402,
-          "rate": 14.13
-        }
-      ]
-    },
-    {
-      "avatarId": 10000026,
-      "name": "魈",
-      "rarity": 5,
-      "constellations": [
-        {
-          "level": 0,
-          "rate": 52.14
-        },
-        {
-          "level": 1,
-          "rate": 34.64
-        },
-        {
-          "level": 2,
-          "rate": 4.64
-        },
-        {
-          "level": 3,
-          "rate": 0.71
-        },
-        {
-          "level": 4,
-          "rate": 1.43
-        },
-        {
-          "level": 6,
-          "rate": 6.43
-        }
-      ],
-      "artifacts": [
-        {
-          "sets": {
-            "15023": 4
-          },
-          "rate": 38.33
-        },
-        {
-          "sets": {
-            "15039": 4
-          },
-          "rate": 34.17
-        },
-        {
-          "sets": {
-            "15001": 2,
-            "15002": 2
-          },
-          "rate": 5.83
-        }
-      ],
-      "weapons": [
-        {
-          "id": 13505,
-          "rate": 59.64
-        },
-        {
-          "id": 13501,
-          "rate": 10.71
-        },
-        {
-          "id": 13405,
-          "rate": 6.79
+          "rate": 13.79
         }
       ]
     },
@@ -5541,31 +5547,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 6.06
+          "rate": 6.03
         },
         {
           "level": 1,
-          "rate": 10.3
+          "rate": 10.56
         },
         {
           "level": 2,
-          "rate": 19.09
+          "rate": 19
         },
         {
           "level": 3,
-          "rate": 14.7
+          "rate": 14.78
         },
         {
           "level": 4,
-          "rate": 13.03
+          "rate": 12.67
         },
         {
           "level": 5,
-          "rate": 9.7
+          "rate": 9.8
         },
         {
           "level": 6,
-          "rate": 27.12
+          "rate": 27.15
         }
       ],
       "artifacts": [
@@ -5573,33 +5579,33 @@
           "sets": {
             "15007": 4
           },
-          "rate": 44.35
+          "rate": 44.74
         },
         {
           "sets": {
             "15045": 4
           },
-          "rate": 18.26
+          "rate": 17.54
         },
         {
           "sets": {
             "15020": 4
           },
-          "rate": 9.57
+          "rate": 9.65
         }
       ],
       "weapons": [
         {
           "id": 14302,
-          "rate": 37.58
+          "rate": 37.86
         },
         {
           "id": 14401,
-          "rate": 17.73
+          "rate": 17.65
         },
         {
           "id": 14101,
-          "rate": 10.61
+          "rate": 10.41
         }
       ]
     },
@@ -5610,19 +5616,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 76.99
+          "rate": 76.69
         },
         {
           "level": 1,
-          "rate": 18.18
+          "rate": 18.54
         },
         {
           "level": 2,
-          "rate": 1.99
+          "rate": 1.97
         },
         {
           "level": 3,
-          "rate": 0.85
+          "rate": 0.84
         },
         {
           "level": 4,
@@ -5630,7 +5636,7 @@
         },
         {
           "level": 6,
-          "rate": 1.7
+          "rate": 1.69
         }
       ],
       "artifacts": [
@@ -5656,15 +5662,15 @@
       "weapons": [
         {
           "id": 14406,
-          "rate": 27.84
+          "rate": 28.09
         },
         {
           "id": 14506,
-          "rate": 22.16
+          "rate": 21.91
         },
         {
           "id": 14403,
-          "rate": 15.06
+          "rate": 15.17
         }
       ]
     },
@@ -5675,19 +5681,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 51.76
+          "rate": 51.4
         },
         {
           "level": 1,
-          "rate": 38.03
+          "rate": 38.11
         },
         {
           "level": 2,
-          "rate": 6.69
+          "rate": 6.99
         },
         {
           "level": 3,
-          "rate": 1.06
+          "rate": 1.05
         },
         {
           "level": 4,
@@ -5695,7 +5701,7 @@
         },
         {
           "level": 6,
-          "rate": 1.76
+          "rate": 1.75
         }
       ],
       "artifacts": [
@@ -5721,15 +5727,15 @@
       "weapons": [
         {
           "id": 14406,
-          "rate": 42.96
+          "rate": 43.01
         },
         {
           "id": 14505,
-          "rate": 24.3
+          "rate": 24.13
         },
         {
           "id": 14302,
-          "rate": 5.63
+          "rate": 5.59
         }
       ]
     },
@@ -5740,31 +5746,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 3.78
+          "rate": 3.75
         },
         {
           "level": 1,
-          "rate": 4.43
+          "rate": 4.57
         },
         {
           "level": 2,
-          "rate": 6.4
+          "rate": 6.36
         },
         {
           "level": 3,
-          "rate": 6.4
+          "rate": 6.53
         },
         {
           "level": 4,
-          "rate": 6.9
+          "rate": 6.85
         },
         {
           "level": 5,
-          "rate": 6.9
+          "rate": 6.85
         },
         {
           "level": 6,
-          "rate": 65.19
+          "rate": 65.09
         }
       ],
       "artifacts": [
@@ -5791,15 +5797,15 @@
       "weapons": [
         {
           "id": 12432,
-          "rate": 45.32
+          "rate": 45.68
         },
         {
           "id": 12401,
-          "rate": 35.8
+          "rate": 35.56
         },
         {
           "id": 12101,
-          "rate": 8.7
+          "rate": 8.65
         }
       ]
     },
@@ -5810,31 +5816,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 9.98
+          "rate": 9.76
         },
         {
           "level": 1,
-          "rate": 15.79
+          "rate": 15.91
         },
         {
           "level": 2,
-          "rate": 18.69
+          "rate": 18.63
         },
         {
           "level": 3,
-          "rate": 13.97
+          "rate": 13.92
         },
         {
           "level": 4,
-          "rate": 11.8
+          "rate": 11.75
         },
         {
           "level": 5,
-          "rate": 6.17
+          "rate": 6.15
         },
         {
           "level": 6,
-          "rate": 23.59
+          "rate": 23.87
         }
       ],
       "artifacts": [
@@ -5842,33 +5848,33 @@
           "sets": {
             "15002": 4
           },
-          "rate": 55.56
+          "rate": 57.14
         },
         {
           "sets": {
             "10007": 4
           },
-          "rate": 11.11
+          "rate": 14.29
         },
         {
           "sets": {
             "15041": 2
           },
-          "rate": 11.11
+          "rate": 14.29
         }
       ],
       "weapons": [
         {
           "id": 15101,
-          "rate": 45.37
+          "rate": 45.39
         },
         {
           "id": 15401,
-          "rate": 17.42
+          "rate": 17.36
         },
         {
           "id": 15434,
-          "rate": 12.89
+          "rate": 12.66
         }
       ]
     },
@@ -5911,20 +5917,20 @@
           "sets": {
             "14001": 4
           },
-          "rate": 82.44
+          "rate": 82.17
         },
         {
           "sets": {
             "15031": 4
           },
-          "rate": 11.45
+          "rate": 11.63
         },
         {
           "sets": {
             "14001": 2,
             "15001": 2
           },
-          "rate": 1.53
+          "rate": 1.55
         }
       ],
       "weapons": [
@@ -5934,11 +5940,11 @@
         },
         {
           "id": 11414,
-          "rate": 19
+          "rate": 19.24
         },
         {
           "id": 11425,
-          "rate": 6.18
+          "rate": 5.94
         }
       ]
     },
@@ -5949,31 +5955,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.31
+          "rate": 1.29
         },
         {
           "level": 1,
-          "rate": 0.82
+          "rate": 0.81
         },
         {
           "level": 2,
-          "rate": 0.98
+          "rate": 0.97
         },
         {
           "level": 3,
-          "rate": 1.63
+          "rate": 1.94
         },
         {
           "level": 4,
-          "rate": 1.96
+          "rate": 2.1
         },
         {
           "level": 5,
-          "rate": 1.8
+          "rate": 1.78
         },
         {
           "level": 6,
-          "rate": 91.5
+          "rate": 91.1
         }
       ],
       "artifacts": [
@@ -5981,34 +5987,34 @@
           "sets": {
             "15020": 4
           },
-          "rate": 76.27
+          "rate": 77.05
         },
         {
           "sets": {
             "15007": 2,
             "15020": 2
           },
-          "rate": 3.39
+          "rate": 3.28
         },
         {
           "sets": {
             "15020": 2
           },
-          "rate": 3.39
+          "rate": 3.28
         }
       ],
       "weapons": [
         {
           "id": 11403,
-          "rate": 85.13
+          "rate": 85.11
         },
         {
           "id": 11401,
-          "rate": 4.41
+          "rate": 4.37
         },
         {
           "id": 11101,
-          "rate": 2.29
+          "rate": 2.27
         }
       ]
     },
@@ -6019,19 +6025,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 41.33
+          "rate": 41.15
         },
         {
           "level": 1,
-          "rate": 35.56
+          "rate": 35.84
         },
         {
           "level": 2,
-          "rate": 11.56
+          "rate": 11.5
         },
         {
           "level": 3,
-          "rate": 1.78
+          "rate": 1.77
         },
         {
           "level": 4,
@@ -6043,7 +6049,7 @@
         },
         {
           "level": 6,
-          "rate": 7.11
+          "rate": 7.08
         }
       ],
       "artifacts": [
@@ -6070,15 +6076,15 @@
       "weapons": [
         {
           "id": 14502,
-          "rate": 34.22
+          "rate": 34.07
         },
         {
           "id": 14402,
-          "rate": 17.78
+          "rate": 17.7
         },
         {
           "id": 14413,
-          "rate": 13.33
+          "rate": 13.72
         }
       ]
     },
@@ -6089,19 +6095,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 52.34
+          "rate": 52.56
         },
         {
           "level": 1,
-          "rate": 32.71
+          "rate": 32.56
         },
         {
           "level": 2,
-          "rate": 6.31
+          "rate": 6.28
         },
         {
           "level": 3,
-          "rate": 1.17
+          "rate": 1.16
         },
         {
           "level": 4,
@@ -6109,7 +6115,7 @@
         },
         {
           "level": 6,
-          "rate": 7.01
+          "rate": 6.98
         }
       ],
       "artifacts": [
@@ -6117,33 +6123,33 @@
           "sets": {
             "15003": 4
           },
-          "rate": 63.56
+          "rate": 63.87
         },
         {
           "sets": {
             "14001": 4
           },
-          "rate": 24.58
+          "rate": 24.37
         },
         {
           "sets": {
             "15019": 4
           },
-          "rate": 5.08
+          "rate": 5.04
         }
       ],
       "weapons": [
         {
           "id": 15502,
-          "rate": 59.35
-        },
-        {
-          "id": 15512,
-          "rate": 6.54
+          "rate": 59.3
         },
         {
           "id": 15414,
-          "rate": 6.31
+          "rate": 6.51
+        },
+        {
+          "id": 15512,
+          "rate": 6.51
         }
       ]
     },
@@ -6154,31 +6160,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.77
+          "rate": 1.76
         },
         {
           "level": 1,
-          "rate": 1.77
+          "rate": 1.76
         },
         {
           "level": 2,
-          "rate": 3.19
+          "rate": 2.99
         },
         {
           "level": 3,
-          "rate": 3.72
+          "rate": 3.7
         },
         {
           "level": 4,
-          "rate": 3.55
+          "rate": 3.52
         },
         {
           "level": 5,
-          "rate": 4.43
+          "rate": 4.4
         },
         {
           "level": 6,
-          "rate": 81.56
+          "rate": 81.87
         }
       ],
       "artifacts": [
@@ -6206,15 +6212,15 @@
       "weapons": [
         {
           "id": 13101,
-          "rate": 32.8
+          "rate": 33.1
         },
         {
           "id": 13407,
-          "rate": 17.73
+          "rate": 17.25
         },
         {
           "id": 13405,
-          "rate": 8.51
+          "rate": 8.45
         }
       ]
     },
@@ -6225,19 +6231,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 69.03
+          "rate": 69.38
         },
         {
           "level": 1,
-          "rate": 14.84
+          "rate": 14.66
         },
         {
           "level": 2,
-          "rate": 6.45
+          "rate": 6.51
         },
         {
           "level": 3,
-          "rate": 3.23
+          "rate": 3.26
         },
         {
           "level": 4,
@@ -6245,11 +6251,11 @@
         },
         {
           "level": 5,
-          "rate": 0.32
+          "rate": 0.33
         },
         {
           "level": 6,
-          "rate": 5.48
+          "rate": 5.21
         }
       ],
       "artifacts": [
@@ -6257,33 +6263,33 @@
           "sets": {
             "15019": 4
           },
-          "rate": 76.71
+          "rate": 77.14
         },
         {
           "sets": {
             "15006": 4
           },
-          "rate": 8.22
+          "rate": 7.14
         },
         {
           "sets": {
             "15024": 4
           },
-          "rate": 5.48
+          "rate": 5.71
         }
       ],
       "weapons": [
         {
           "id": 15405,
-          "rate": 47.42
+          "rate": 47.56
         },
         {
           "id": 15509,
-          "rate": 38.71
+          "rate": 38.44
         },
         {
           "id": 15501,
-          "rate": 3.23
+          "rate": 3.26
         }
       ]
     },
@@ -6294,27 +6300,27 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 61.6
+          "rate": 61.51
         },
         {
           "level": 1,
-          "rate": 17.87
+          "rate": 18.11
         },
         {
           "level": 2,
-          "rate": 5.32
+          "rate": 5.28
         },
         {
           "level": 3,
-          "rate": 4.94
+          "rate": 4.91
         },
         {
           "level": 4,
-          "rate": 1.14
+          "rate": 1.13
         },
         {
           "level": 6,
-          "rate": 9.13
+          "rate": 9.06
         }
       ],
       "artifacts": [
@@ -6322,34 +6328,34 @@
           "sets": {
             "15018": 4
           },
-          "rate": 85.92
+          "rate": 84.72
         },
         {
           "sets": {
             "15008": 2,
             "15018": 2
           },
-          "rate": 5.63
+          "rate": 6.94
         },
         {
           "sets": {
             "15018": 2
           },
-          "rate": 2.82
+          "rate": 2.78
         }
       ],
       "weapons": [
         {
           "id": 12503,
-          "rate": 30.04
+          "rate": 29.81
         },
         {
           "id": 12501,
-          "rate": 17.49
+          "rate": 17.74
         },
         {
           "id": 12411,
-          "rate": 12.55
+          "rate": 12.83
         }
       ]
     },
@@ -6360,31 +6366,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 6.03
+          "rate": 6
         },
         {
           "level": 1,
-          "rate": 6.76
+          "rate": 6.73
         },
         {
           "level": 2,
-          "rate": 7.13
+          "rate": 7.27
         },
         {
           "level": 3,
-          "rate": 7.31
+          "rate": 7.09
         },
         {
           "level": 4,
-          "rate": 8.23
+          "rate": 8.18
         },
         {
           "level": 5,
-          "rate": 6.22
+          "rate": 6.36
         },
         {
           "level": 6,
-          "rate": 58.32
+          "rate": 58.36
         }
       ],
       "artifacts": [
@@ -6405,15 +6411,15 @@
       "weapons": [
         {
           "id": 12101,
-          "rate": 31.63
+          "rate": 31.82
         },
         {
           "id": 12403,
-          "rate": 12.8
+          "rate": 12.55
         },
         {
           "id": 12401,
-          "rate": 11.7
+          "rate": 12
         }
       ]
     },
@@ -6424,31 +6430,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 3.35
+          "rate": 3.32
         },
         {
           "level": 1,
-          "rate": 5.63
+          "rate": 5.59
         },
         {
           "level": 2,
-          "rate": 5.99
+          "rate": 5.94
         },
         {
           "level": 3,
-          "rate": 6.69
+          "rate": 6.47
         },
         {
           "level": 4,
-          "rate": 5.11
+          "rate": 5.42
         },
         {
           "level": 5,
-          "rate": 8.8
+          "rate": 8.74
         },
         {
           "level": 6,
-          "rate": 64.44
+          "rate": 64.51
         }
       ],
       "artifacts": [
@@ -6474,15 +6480,15 @@
       "weapons": [
         {
           "id": 15401,
-          "rate": 42.61
+          "rate": 42.83
         },
         {
           "id": 15101,
-          "rate": 28.87
+          "rate": 28.85
         },
         {
           "id": 15403,
-          "rate": 6.51
+          "rate": 6.64
         }
       ]
     },
@@ -6493,27 +6499,27 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 56.25
+          "rate": 56.74
         },
         {
           "level": 1,
-          "rate": 14.2
+          "rate": 14.04
         },
         {
           "level": 2,
-          "rate": 14.77
+          "rate": 14.61
         },
         {
           "level": 3,
-          "rate": 3.98
+          "rate": 3.93
         },
         {
           "level": 4,
-          "rate": 0.57
+          "rate": 0.56
         },
         {
           "level": 6,
-          "rate": 10.23
+          "rate": 10.11
         }
       ],
       "artifacts": [
@@ -6521,27 +6527,27 @@
           "sets": {
             "15021": 4
           },
-          "rate": 98.53
+          "rate": 98.51
         },
         {
           "sets": {
             "15041": 4
           },
-          "rate": 1.47
+          "rate": 1.49
         }
       ],
       "weapons": [
         {
           "id": 12510,
-          "rate": 52.27
+          "rate": 51.69
         },
         {
           "id": 12409,
-          "rate": 16.48
+          "rate": 16.85
         },
         {
           "id": 12407,
-          "rate": 13.64
+          "rate": 14.04
         }
       ]
     },
@@ -6552,31 +6558,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.76
+          "rate": 1.75
         },
         {
           "level": 1,
-          "rate": 0.88
+          "rate": 1.05
         },
         {
           "level": 2,
-          "rate": 3.17
+          "rate": 3.15
         },
         {
           "level": 3,
-          "rate": 4.23
+          "rate": 4.2
         },
         {
           "level": 4,
-          "rate": 4.06
+          "rate": 4.03
         },
         {
           "level": 5,
-          "rate": 4.41
+          "rate": 4.2
         },
         {
           "level": 6,
-          "rate": 81.48
+          "rate": 81.61
         }
       ],
       "artifacts": [
@@ -6603,15 +6609,15 @@
       "weapons": [
         {
           "id": 11101,
-          "rate": 24.87
+          "rate": 24.69
         },
         {
           "id": 11427,
-          "rate": 20.46
+          "rate": 20.32
         },
         {
           "id": 11401,
-          "rate": 16.58
+          "rate": 16.64
         }
       ]
     },
@@ -6622,31 +6628,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 3.35
+          "rate": 3.32
         },
         {
           "level": 1,
-          "rate": 2.46
+          "rate": 2.45
         },
         {
           "level": 2,
-          "rate": 3.52
+          "rate": 3.67
         },
         {
           "level": 3,
-          "rate": 6.51
+          "rate": 6.29
         },
         {
           "level": 4,
-          "rate": 6.87
+          "rate": 6.82
         },
         {
           "level": 5,
-          "rate": 9.51
+          "rate": 9.44
         },
         {
           "level": 6,
-          "rate": 67.78
+          "rate": 68.01
         }
       ],
       "artifacts": [
@@ -6673,15 +6679,15 @@
       "weapons": [
         {
           "id": 11101,
-          "rate": 36.09
+          "rate": 36.19
         },
         {
           "id": 11403,
-          "rate": 8.8
+          "rate": 8.92
         },
         {
           "id": 11401,
-          "rate": 5.11
+          "rate": 5.07
         }
       ]
     },
@@ -6692,31 +6698,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 4.72
+          "rate": 4.68
         },
         {
           "level": 1,
-          "rate": 7.62
+          "rate": 7.57
         },
         {
           "level": 2,
-          "rate": 5.26
+          "rate": 5.23
         },
         {
           "level": 3,
-          "rate": 7.99
+          "rate": 7.93
         },
         {
           "level": 4,
-          "rate": 9.8
+          "rate": 10.09
         },
         {
           "level": 5,
-          "rate": 11.07
+          "rate": 10.99
         },
         {
           "level": 6,
-          "rate": 53.54
+          "rate": 53.51
         }
       ],
       "artifacts": [
@@ -6743,15 +6749,15 @@
       "weapons": [
         {
           "id": 12101,
-          "rate": 49.18
+          "rate": 49.19
         },
         {
           "id": 12402,
-          "rate": 10.16
+          "rate": 10.27
         },
         {
           "id": 12411,
-          "rate": 8.17
+          "rate": 8.29
         }
       ]
     },
@@ -6762,27 +6768,27 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 70.52
+          "rate": 70.38
         },
         {
           "level": 1,
-          "rate": 17.42
+          "rate": 17.47
         },
         {
           "level": 2,
-          "rate": 6.2
+          "rate": 6.32
         },
         {
           "level": 3,
-          "rate": 1.84
+          "rate": 1.83
         },
         {
           "level": 4,
-          "rate": 0.84
+          "rate": 0.83
         },
         {
           "level": 6,
-          "rate": 3.18
+          "rate": 3.16
         }
       ],
       "artifacts": [
@@ -6790,33 +6796,33 @@
           "sets": {
             "15034": 4
           },
-          "rate": 88.56
+          "rate": 88.64
         },
         {
           "sets": {
             "15031": 4
           },
-          "rate": 1.85
+          "rate": 1.83
         },
         {
           "sets": {
             "15032": 4
           },
-          "rate": 1.48
+          "rate": 1.47
         }
       ],
       "weapons": [
         {
           "id": 12512,
-          "rate": 49.25
+          "rate": 49.08
         },
         {
           "id": 12409,
-          "rate": 19.77
+          "rate": 19.8
         },
         {
           "id": 12426,
-          "rate": 6.53
+          "rate": 6.49
         }
       ]
     },
@@ -6827,27 +6833,27 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 49.06
+          "rate": 48.67
         },
         {
           "level": 1,
-          "rate": 27.35
+          "rate": 27.93
         },
         {
           "level": 2,
-          "rate": 19.57
+          "rate": 19.41
         },
         {
           "level": 3,
-          "rate": 1.34
+          "rate": 1.33
         },
         {
           "level": 4,
-          "rate": 0.54
+          "rate": 0.53
         },
         {
           "level": 6,
-          "rate": 2.14
+          "rate": 2.13
         }
       ],
       "artifacts": [
@@ -6873,15 +6879,15 @@
       "weapons": [
         {
           "id": 14515,
-          "rate": 29.22
+          "rate": 28.99
         },
         {
           "id": 14415,
-          "rate": 16.89
+          "rate": 17.02
         },
         {
           "id": 14401,
-          "rate": 16.35
+          "rate": 16.49
         }
       ]
     },
@@ -6892,19 +6898,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 75.74
+          "rate": 75.36
         },
         {
           "level": 1,
-          "rate": 16.18
+          "rate": 15.94
         },
         {
           "level": 2,
-          "rate": 6.62
+          "rate": 7.25
         },
         {
           "level": 6,
-          "rate": 1.47
+          "rate": 1.45
         }
       ],
       "artifacts": [
@@ -6931,15 +6937,15 @@
       "weapons": [
         {
           "id": 15513,
-          "rate": 41.18
+          "rate": 41.3
         },
         {
           "id": 15303,
-          "rate": 29.41
+          "rate": 29.71
         },
         {
           "id": 15432,
-          "rate": 15.44
+          "rate": 15.22
         }
       ]
     },
@@ -6950,31 +6956,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 5.66
+          "rate": 5.62
         },
         {
           "level": 1,
-          "rate": 7.79
+          "rate": 7.73
         },
         {
           "level": 2,
-          "rate": 11.5
+          "rate": 11.42
         },
         {
           "level": 3,
-          "rate": 9.73
+          "rate": 10.02
         },
         {
           "level": 4,
-          "rate": 10.27
+          "rate": 10.37
         },
         {
           "level": 5,
-          "rate": 8.67
+          "rate": 8.61
         },
         {
           "level": 6,
-          "rate": 46.37
+          "rate": 46.22
         }
       ],
       "artifacts": [
@@ -7000,15 +7006,15 @@
       "weapons": [
         {
           "id": 15401,
-          "rate": 24.07
+          "rate": 23.73
         },
         {
           "id": 15101,
-          "rate": 22.3
+          "rate": 22.14
         },
         {
           "id": 15434,
-          "rate": 16.46
+          "rate": 16.34
         }
       ]
     },
@@ -7019,31 +7025,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 4.86
+          "rate": 4.84
         },
         {
           "level": 1,
-          "rate": 6.13
+          "rate": 6.09
         },
         {
           "level": 2,
-          "rate": 6.13
+          "rate": 6.09
         },
         {
           "level": 3,
-          "rate": 10.27
+          "rate": 10.57
         },
         {
           "level": 4,
-          "rate": 8.11
+          "rate": 8.06
         },
         {
           "level": 5,
-          "rate": 7.21
+          "rate": 7.35
         },
         {
           "level": 6,
-          "rate": 57.3
+          "rate": 56.99
         }
       ],
       "artifacts": [
@@ -7070,15 +7076,15 @@
       "weapons": [
         {
           "id": 14101,
-          "rate": 52.97
+          "rate": 53.23
         },
         {
           "id": 14402,
-          "rate": 7.39
+          "rate": 7.17
         },
         {
-          "id": 14416,
-          "rate": 4.32
+          "id": 14403,
+          "rate": 4.3
         }
       ]
     },
@@ -7089,31 +7095,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 20.78
+          "rate": 20.81
         },
         {
           "level": 1,
-          "rate": 20.96
+          "rate": 20.81
         },
         {
           "level": 2,
-          "rate": 21.67
+          "rate": 21.52
         },
         {
           "level": 3,
-          "rate": 10.3
+          "rate": 10.41
         },
         {
           "level": 4,
-          "rate": 9.77
+          "rate": 9.7
         },
         {
           "level": 5,
-          "rate": 5.33
+          "rate": 5.29
         },
         {
           "level": 6,
-          "rate": 11.19
+          "rate": 11.46
         }
       ],
       "artifacts": [
@@ -7140,15 +7146,15 @@
       "weapons": [
         {
           "id": 14101,
-          "rate": 35.17
+          "rate": 35.1
         },
         {
           "id": 14302,
-          "rate": 7.99
+          "rate": 8.29
         },
         {
           "id": 14401,
-          "rate": 6.75
+          "rate": 6.88
         }
       ]
     },
@@ -7159,31 +7165,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.58
+          "rate": 1.57
         },
         {
           "level": 1,
-          "rate": 2.28
+          "rate": 2.27
         },
         {
           "level": 2,
-          "rate": 2.11
+          "rate": 2.09
         },
         {
           "level": 3,
-          "rate": 2.46
+          "rate": 2.44
         },
         {
           "level": 4,
-          "rate": 2.28
+          "rate": 2.09
         },
         {
           "level": 5,
-          "rate": 5.45
+          "rate": 5.76
         },
         {
           "level": 6,
-          "rate": 83.83
+          "rate": 83.77
         }
       ],
       "artifacts": [
@@ -7209,15 +7215,15 @@
       "weapons": [
         {
           "id": 14302,
-          "rate": 24.43
+          "rate": 24.96
         },
         {
           "id": 14101,
-          "rate": 22.67
+          "rate": 22.51
         },
         {
           "id": 14403,
-          "rate": 9.14
+          "rate": 8.9
         }
       ]
     },
@@ -7228,31 +7234,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 19.3
+          "rate": 19.31
         },
         {
           "level": 1,
-          "rate": 21.57
+          "rate": 21.55
         },
         {
           "level": 2,
-          "rate": 15.48
+          "rate": 15.17
         },
         {
           "level": 3,
-          "rate": 14.96
+          "rate": 15
         },
         {
           "level": 4,
-          "rate": 9.22
+          "rate": 9.14
         },
         {
           "level": 5,
-          "rate": 4.87
+          "rate": 4.83
         },
         {
           "level": 6,
-          "rate": 14.61
+          "rate": 15
         }
       ],
       "artifacts": [
@@ -7260,34 +7266,34 @@
           "sets": {
             "15020": 4
           },
-          "rate": 21.05
+          "rate": 20
+        },
+        {
+          "sets": {
+            "14001": 4
+          },
+          "rate": 20
         },
         {
           "sets": {
             "14001": 2,
             "15007": 2
           },
-          "rate": 15.79
-        },
-        {
-          "sets": {
-            "14001": 4
-          },
-          "rate": 15.79
+          "rate": 15
         }
       ],
       "weapons": [
         {
           "id": 11101,
-          "rate": 23.13
+          "rate": 22.93
         },
         {
           "id": 11301,
-          "rate": 8.52
+          "rate": 8.62
         },
         {
           "id": 11401,
-          "rate": 6.61
+          "rate": 6.55
         }
       ]
     },
@@ -7298,31 +7304,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 8.17
+          "rate": 8.28
         },
         {
           "level": 1,
-          "rate": 12.5
+          "rate": 12.42
         },
         {
           "level": 2,
-          "rate": 13
+          "rate": 13.08
         },
         {
           "level": 3,
-          "rate": 13.5
+          "rate": 13.58
         },
         {
           "level": 4,
-          "rate": 12.17
+          "rate": 11.92
         },
         {
           "level": 5,
-          "rate": 7.33
+          "rate": 7.28
         },
         {
           "level": 6,
-          "rate": 33.33
+          "rate": 33.44
         }
       ],
       "artifacts": [
@@ -7348,15 +7354,15 @@
       "weapons": [
         {
           "id": 12101,
-          "rate": 26.33
+          "rate": 26.49
         },
         {
           "id": 12502,
-          "rate": 18.17
+          "rate": 18.21
         },
         {
           "id": 12406,
-          "rate": 7.17
+          "rate": 7.28
         }
       ]
     },
@@ -7367,31 +7373,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 2.17
+          "rate": 2.15
         },
         {
           "level": 1,
-          "rate": 4.7
+          "rate": 4.67
         },
         {
           "level": 2,
-          "rate": 4.52
+          "rate": 4.49
         },
         {
           "level": 3,
-          "rate": 3.25
+          "rate": 3.23
         },
         {
           "level": 4,
-          "rate": 3.8
+          "rate": 3.77
         },
         {
           "level": 5,
-          "rate": 4.34
+          "rate": 4.31
         },
         {
           "level": 6,
-          "rate": 77.22
+          "rate": 77.38
         }
       ],
       "artifacts": [
@@ -7417,15 +7423,15 @@
       "weapons": [
         {
           "id": 12101,
-          "rate": 37.97
+          "rate": 37.88
         },
         {
           "id": 12405,
-          "rate": 8.32
+          "rate": 8.26
         },
         {
           "id": 12411,
-          "rate": 5.79
+          "rate": 6.1
         }
       ]
     },
@@ -7436,31 +7442,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 13.2
+          "rate": 13.46
         },
         {
           "level": 1,
-          "rate": 20.07
+          "rate": 19.76
         },
         {
           "level": 2,
-          "rate": 21.48
+          "rate": 21.33
         },
         {
           "level": 3,
-          "rate": 13.38
+          "rate": 13.46
         },
         {
           "level": 4,
-          "rate": 10.92
+          "rate": 10.84
         },
         {
           "level": 5,
-          "rate": 5.81
+          "rate": 5.77
         },
         {
           "level": 6,
-          "rate": 15.14
+          "rate": 15.38
         }
       ],
       "artifacts": [
@@ -7486,15 +7492,15 @@
       "weapons": [
         {
           "id": 15101,
-          "rate": 29.75
+          "rate": 29.72
         },
         {
           "id": 15401,
-          "rate": 9.15
+          "rate": 9.09
         },
         {
           "id": 15405,
-          "rate": 5.46
+          "rate": 5.77
         }
       ]
     },
@@ -7505,31 +7511,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 3.51
+          "rate": 3.49
         },
         {
           "level": 1,
-          "rate": 4.74
+          "rate": 4.54
         },
         {
           "level": 2,
-          "rate": 4.56
+          "rate": 4.89
         },
         {
           "level": 3,
-          "rate": 4.74
+          "rate": 4.71
         },
         {
           "level": 4,
-          "rate": 5.09
+          "rate": 5.06
         },
         {
           "level": 5,
-          "rate": 5.61
+          "rate": 5.76
         },
         {
           "level": 6,
-          "rate": 71.75
+          "rate": 71.55
         }
       ],
       "artifacts": [
@@ -7537,34 +7543,34 @@
           "sets": {
             "15034": 4
           },
-          "rate": 40.91
+          "rate": 38.1
         },
         {
           "sets": {
             "15041": 4
           },
-          "rate": 9.09
+          "rate": 9.52
         },
         {
           "sets": {
             "15001": 2,
             "15014": 2
           },
-          "rate": 9.09
+          "rate": 9.52
         }
       ],
       "weapons": [
         {
           "id": 14101,
-          "rate": 34.74
+          "rate": 34.55
         },
         {
           "id": 14405,
-          "rate": 12.63
+          "rate": 12.74
         },
         {
           "id": 14409,
-          "rate": 6.49
+          "rate": 6.63
         }
       ]
     },
@@ -7587,7 +7593,7 @@
         },
         {
           "level": 3,
-          "rate": 0.75
+          "rate": 1.12
         },
         {
           "level": 4,
@@ -7599,7 +7605,7 @@
         },
         {
           "level": 6,
-          "rate": 6.34
+          "rate": 5.97
         }
       ],
       "artifacts": [
@@ -7607,13 +7613,13 @@
           "sets": {
             "15029": 4
           },
-          "rate": 44.12
+          "rate": 43.14
         },
         {
           "sets": {
             "15016": 4
           },
-          "rate": 21.57
+          "rate": 22.55
         },
         {
           "sets": {
@@ -7644,31 +7650,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.25
+          "rate": 1.24
         },
         {
           "level": 1,
-          "rate": 2.5
+          "rate": 2.49
         },
         {
           "level": 2,
-          "rate": 1.79
+          "rate": 1.95
         },
         {
           "level": 3,
-          "rate": 4.11
+          "rate": 4.09
         },
         {
           "level": 4,
-          "rate": 3.58
+          "rate": 3.55
         },
         {
           "level": 5,
-          "rate": 4.47
+          "rate": 4.44
         },
         {
           "level": 6,
-          "rate": 82.29
+          "rate": 82.24
         }
       ],
       "artifacts": [
@@ -7695,15 +7701,15 @@
       "weapons": [
         {
           "id": 12101,
-          "rate": 23.61
-        },
-        {
-          "id": 12403,
-          "rate": 18.78
+          "rate": 23.45
         },
         {
           "id": 12401,
-          "rate": 18.6
+          "rate": 18.65
+        },
+        {
+          "id": 12403,
+          "rate": 18.65
         }
       ]
     },
@@ -7714,19 +7720,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 43.4
+          "rate": 44.19
         },
         {
           "level": 1,
-          "rate": 46.42
+          "rate": 45.69
         },
         {
           "level": 2,
-          "rate": 7.92
+          "rate": 7.87
         },
         {
           "level": 3,
-          "rate": 0.38
+          "rate": 0.37
         },
         {
           "level": 4,
@@ -7734,7 +7740,7 @@
         },
         {
           "level": 6,
-          "rate": 1.13
+          "rate": 1.12
         }
       ],
       "artifacts": [
@@ -7742,33 +7748,33 @@
           "sets": {
             "15021": 4
           },
-          "rate": 52.22
+          "rate": 52.75
         },
         {
           "sets": {
             "15032": 4
           },
-          "rate": 44.44
+          "rate": 43.96
         },
         {
           "sets": {
             "15017": 4
           },
-          "rate": 1.11
+          "rate": 1.1
         }
       ],
       "weapons": [
         {
           "id": 11415,
-          "rate": 70.57
+          "rate": 70.79
         },
         {
           "id": 11431,
-          "rate": 6.79
+          "rate": 6.74
         },
         {
           "id": 11302,
-          "rate": 4.91
+          "rate": 4.87
         }
       ]
     },
@@ -7779,31 +7785,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 4.4
+          "rate": 4.37
         },
         {
           "level": 1,
-          "rate": 5.32
+          "rate": 5.28
         },
         {
           "level": 2,
-          "rate": 6.24
+          "rate": 6.38
         },
         {
           "level": 3,
-          "rate": 5.32
+          "rate": 5.46
         },
         {
           "level": 4,
-          "rate": 7.52
+          "rate": 7.47
         },
         {
           "level": 5,
-          "rate": 4.95
+          "rate": 4.92
         },
         {
           "level": 6,
-          "rate": 66.24
+          "rate": 66.12
         }
       ],
       "artifacts": [
@@ -7824,15 +7830,15 @@
       "weapons": [
         {
           "id": 12101,
-          "rate": 45.87
+          "rate": 45.9
         },
         {
           "id": 12401,
-          "rate": 8.81
+          "rate": 8.74
         },
         {
           "id": 12402,
-          "rate": 4.4
+          "rate": 4.37
         }
       ]
     },
@@ -7843,31 +7849,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 3.37
+          "rate": 3.35
         },
         {
           "level": 1,
-          "rate": 3.73
+          "rate": 3.7
         },
         {
           "level": 2,
-          "rate": 3.73
+          "rate": 3.7
         },
         {
           "level": 3,
-          "rate": 3.73
+          "rate": 3.7
         },
         {
           "level": 4,
-          "rate": 6.39
+          "rate": 6.35
         },
         {
           "level": 5,
-          "rate": 4.62
+          "rate": 4.59
         },
         {
           "level": 6,
-          "rate": 74.42
+          "rate": 74.6
         }
       ],
       "artifacts": [
@@ -7893,15 +7899,15 @@
       "weapons": [
         {
           "id": 14101,
-          "rate": 31.97
+          "rate": 31.92
         },
         {
           "id": 14402,
-          "rate": 8.88
+          "rate": 8.99
         },
         {
           "id": 14426,
-          "rate": 8.7
+          "rate": 8.64
         }
       ]
     },
@@ -7912,31 +7918,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 5.05
+          "rate": 5.02
         },
         {
           "level": 1,
-          "rate": 4.15
+          "rate": 3.94
         },
         {
           "level": 2,
-          "rate": 5.6
+          "rate": 5.73
         },
         {
           "level": 3,
-          "rate": 5.42
+          "rate": 5.38
         },
         {
           "level": 4,
-          "rate": 5.78
+          "rate": 5.73
         },
         {
           "level": 5,
-          "rate": 5.23
+          "rate": 5.56
         },
         {
           "level": 6,
-          "rate": 68.77
+          "rate": 68.64
         }
       ],
       "artifacts": [
@@ -7967,11 +7973,11 @@
         },
         {
           "id": 15411,
-          "rate": 11.19
+          "rate": 11.11
         },
         {
           "id": 15416,
-          "rate": 11.01
+          "rate": 11.11
         }
       ]
     },
@@ -7982,31 +7988,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 6.42
+          "rate": 6.38
         },
         {
           "level": 1,
-          "rate": 8.26
+          "rate": 8.38
         },
         {
           "level": 2,
-          "rate": 11.19
+          "rate": 10.93
         },
         {
           "level": 3,
-          "rate": 11.56
+          "rate": 11.48
         },
         {
           "level": 4,
-          "rate": 9.36
+          "rate": 9.47
         },
         {
           "level": 5,
-          "rate": 7.16
+          "rate": 7.1
         },
         {
           "level": 6,
-          "rate": 46.06
+          "rate": 46.27
         }
       ],
       "artifacts": [
@@ -8034,15 +8040,15 @@
       "weapons": [
         {
           "id": 14101,
-          "rate": 48.81
+          "rate": 48.63
         },
         {
           "id": 14402,
-          "rate": 10.64
+          "rate": 10.56
         },
         {
           "id": 14405,
-          "rate": 9.17
+          "rate": 9.11
         }
       ]
     },
@@ -8053,31 +8059,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 7.43
+          "rate": 7.19
         },
         {
           "level": 1,
-          "rate": 7.07
+          "rate": 7.01
         },
         {
           "level": 2,
-          "rate": 12.5
+          "rate": 12.59
         },
         {
           "level": 3,
-          "rate": 12.14
+          "rate": 12.23
         },
         {
           "level": 4,
-          "rate": 13.77
+          "rate": 13.85
         },
         {
           "level": 5,
-          "rate": 10.51
+          "rate": 10.43
         },
         {
           "level": 6,
-          "rate": 36.59
+          "rate": 36.69
         }
       ],
       "artifacts": [
@@ -8103,15 +8109,15 @@
       "weapons": [
         {
           "id": 11101,
-          "rate": 31.88
+          "rate": 32.01
         },
         {
           "id": 11403,
-          "rate": 19.2
+          "rate": 19.06
         },
         {
           "id": 11427,
-          "rate": 7.79
+          "rate": 7.55
         }
       ]
     },
@@ -8149,15 +8155,15 @@
       "weapons": [
         {
           "id": 15101,
-          "rate": 43.45
+          "rate": 43.28
         },
         {
           "id": 15405,
-          "rate": 7.12
+          "rate": 7.09
         },
         {
           "id": 15415,
-          "rate": 5.99
+          "rate": 5.97
         }
       ]
     },
@@ -8168,31 +8174,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 7.35
+          "rate": 7.3
         },
         {
           "level": 1,
-          "rate": 7.35
+          "rate": 7.48
         },
         {
           "level": 2,
-          "rate": 7.54
+          "rate": 7.66
         },
         {
           "level": 3,
-          "rate": 4.96
+          "rate": 4.74
         },
         {
           "level": 4,
-          "rate": 5.51
+          "rate": 5.66
         },
         {
           "level": 5,
-          "rate": 6.62
+          "rate": 6.57
         },
         {
           "level": 6,
-          "rate": 60.66
+          "rate": 60.58
         }
       ],
       "artifacts": [
@@ -8219,15 +8225,15 @@
       "weapons": [
         {
           "id": 13101,
-          "rate": 29.23
+          "rate": 29.2
         },
         {
           "id": 13407,
-          "rate": 27.57
+          "rate": 27.55
         },
         {
           "id": 13402,
-          "rate": 12.87
+          "rate": 12.96
         }
       ]
     },
@@ -8238,27 +8244,27 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 76.42
+          "rate": 75.81
         },
         {
           "level": 1,
-          "rate": 12.26
+          "rate": 13.02
         },
         {
           "level": 2,
-          "rate": 3.3
+          "rate": 3.26
         },
         {
           "level": 3,
-          "rate": 0.94
+          "rate": 0.93
         },
         {
           "level": 4,
-          "rate": 0.94
+          "rate": 0.93
         },
         {
           "level": 6,
-          "rate": 6.13
+          "rate": 6.05
         }
       ],
       "artifacts": [
@@ -8266,33 +8272,33 @@
           "sets": {
             "15001": 4
           },
-          "rate": 38.64
+          "rate": 37.78
         },
         {
           "sets": {
             "15024": 4
           },
-          "rate": 31.82
+          "rate": 33.33
         },
         {
           "sets": {
             "15016": 4
           },
-          "rate": 9.09
+          "rate": 8.89
         }
       ],
       "weapons": [
         {
           "id": 11409,
-          "rate": 30.19
+          "rate": 30.23
         },
         {
           "id": 11510,
-          "rate": 26.89
+          "rate": 26.98
         },
         {
           "id": 11505,
-          "rate": 7.55
+          "rate": 7.44
         }
       ]
     },
@@ -8303,31 +8309,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.77
+          "rate": 1.76
         },
         {
           "level": 1,
-          "rate": 1.24
+          "rate": 1.23
         },
         {
           "level": 2,
-          "rate": 2.13
+          "rate": 2.11
         },
         {
           "level": 3,
-          "rate": 2.3
+          "rate": 2.46
         },
         {
           "level": 4,
-          "rate": 4.26
+          "rate": 4.23
         },
         {
           "level": 5,
-          "rate": 3.01
+          "rate": 3.17
         },
         {
           "level": 6,
-          "rate": 85.28
+          "rate": 85.04
         }
       ],
       "artifacts": [
@@ -8354,15 +8360,15 @@
       "weapons": [
         {
           "id": 15101,
-          "rate": 30.32
+          "rate": 30.28
         },
         {
           "id": 15403,
-          "rate": 18.44
+          "rate": 18.66
         },
         {
           "id": 15401,
-          "rate": 10.46
+          "rate": 10.39
         }
       ]
     },
@@ -8373,31 +8379,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 3.64
+          "rate": 3.62
         },
         {
           "level": 1,
-          "rate": 4.01
+          "rate": 3.98
         },
         {
           "level": 2,
-          "rate": 4.55
+          "rate": 4.52
         },
         {
           "level": 3,
-          "rate": 4.37
+          "rate": 4.52
         },
         {
           "level": 4,
-          "rate": 5.46
+          "rate": 5.42
         },
         {
           "level": 5,
-          "rate": 6.01
+          "rate": 5.97
         },
         {
           "level": 6,
-          "rate": 71.95
+          "rate": 71.97
         }
       ],
       "artifacts": [
@@ -8417,15 +8423,15 @@
       "weapons": [
         {
           "id": 12101,
-          "rate": 44.44
+          "rate": 44.3
         },
         {
           "id": 12403,
-          "rate": 19.31
+          "rate": 19.53
         },
         {
           "id": 12402,
-          "rate": 7.65
+          "rate": 7.59
         }
       ]
     },
@@ -8436,31 +8442,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 9.34
+          "rate": 9.29
         },
         {
           "level": 1,
-          "rate": 17.25
+          "rate": 17.01
         },
         {
           "level": 2,
-          "rate": 17.25
+          "rate": 17.17
         },
         {
           "level": 3,
-          "rate": 16.93
+          "rate": 16.85
         },
         {
           "level": 4,
-          "rate": 10.44
+          "rate": 10.55
         },
         {
           "level": 5,
-          "rate": 6.17
+          "rate": 6.14
         },
         {
           "level": 6,
-          "rate": 22.63
+          "rate": 22.99
         }
       ],
       "artifacts": [
@@ -8468,7 +8474,7 @@
           "sets": {
             "15003": 4
           },
-          "rate": 81.05
+          "rate": 80
         },
         {
           "sets": {
@@ -8486,15 +8492,15 @@
       "weapons": [
         {
           "id": 15511,
-          "rate": 13.77
+          "rate": 13.7
         },
         {
           "id": 15304,
-          "rate": 12.97
+          "rate": 13.23
         },
         {
           "id": 15101,
-          "rate": 12.5
+          "rate": 12.44
         }
       ]
     },
@@ -8505,31 +8511,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.97
+          "rate": 1.96
         },
         {
           "level": 1,
-          "rate": 2.69
+          "rate": 2.67
         },
         {
           "level": 2,
-          "rate": 3.94
+          "rate": 3.91
         },
         {
           "level": 3,
-          "rate": 4.3
+          "rate": 4.09
         },
         {
           "level": 4,
-          "rate": 4.3
+          "rate": 4.27
         },
         {
           "level": 5,
-          "rate": 3.76
+          "rate": 3.91
         },
         {
           "level": 6,
-          "rate": 79.03
+          "rate": 79.18
         }
       ],
       "artifacts": [
@@ -8555,15 +8561,15 @@
       "weapons": [
         {
           "id": 13101,
-          "rate": 45.7
+          "rate": 45.73
         },
         {
           "id": 13407,
-          "rate": 11.83
+          "rate": 11.74
         },
         {
           "id": 13303,
-          "rate": 8.78
+          "rate": 9.07
         }
       ]
     },
@@ -8574,31 +8580,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 4.06
+          "rate": 4.02
         },
         {
           "level": 1,
-          "rate": 4.06
+          "rate": 4.02
         },
         {
           "level": 2,
-          "rate": 5.82
+          "rate": 5.77
         },
         {
           "level": 3,
-          "rate": 5.64
+          "rate": 5.59
         },
         {
           "level": 4,
-          "rate": 7.58
+          "rate": 7.52
         },
         {
           "level": 5,
-          "rate": 9.17
+          "rate": 9.09
         },
         {
           "level": 6,
-          "rate": 63.67
+          "rate": 63.99
         }
       ],
       "artifacts": [
@@ -8606,33 +8612,33 @@
           "sets": {
             "15025": 4
           },
-          "rate": 50
+          "rate": 53.85
         },
         {
           "sets": {
             "15017": 4
           },
-          "rate": 16.67
+          "rate": 15.38
         },
         {
           "sets": {
             "15026": 4
           },
-          "rate": 8.33
+          "rate": 7.69
         }
       ],
       "weapons": [
         {
           "id": 13101,
-          "rate": 26.63
+          "rate": 26.75
         },
         {
           "id": 13407,
-          "rate": 12.7
+          "rate": 12.94
         },
         {
           "id": 13303,
-          "rate": 12.35
+          "rate": 12.41
         }
       ]
     },
@@ -8643,15 +8649,15 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 85.83
+          "rate": 86.19
         },
         {
           "level": 1,
-          "rate": 7.78
+          "rate": 7.73
         },
         {
           "level": 2,
-          "rate": 2.22
+          "rate": 2.21
         },
         {
           "level": 3,
@@ -8663,7 +8669,7 @@
         },
         {
           "level": 6,
-          "rate": 3.61
+          "rate": 3.31
         }
       ],
       "artifacts": [
@@ -8671,33 +8677,33 @@
           "sets": {
             "15026": 4
           },
-          "rate": 87.07
+          "rate": 86.96
         },
         {
           "sets": {
             "15031": 4
           },
-          "rate": 2.59
+          "rate": 2.61
         },
         {
           "sets": {
             "15026": 2
           },
-          "rate": 1.72
+          "rate": 1.74
         }
       ],
       "weapons": [
         {
           "id": 11512,
-          "rate": 36.11
+          "rate": 35.64
         },
         {
           "id": 11424,
-          "rate": 13.33
+          "rate": 13.54
         },
         {
           "id": 11409,
-          "rate": 10.28
+          "rate": 10.22
         }
       ]
     },
@@ -8708,31 +8714,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 11.73
+          "rate": 11.69
         },
         {
           "level": 1,
-          "rate": 14.89
+          "rate": 15.01
         },
         {
           "level": 2,
-          "rate": 16.46
+          "rate": 16.58
         },
         {
           "level": 3,
-          "rate": 20.49
+          "rate": 20.24
         },
         {
           "level": 4,
-          "rate": 12.96
+          "rate": 13.09
         },
         {
           "level": 5,
-          "rate": 8.58
+          "rate": 8.55
         },
         {
           "level": 6,
-          "rate": 14.89
+          "rate": 14.83
         }
       ],
       "artifacts": [
@@ -8740,34 +8746,34 @@
           "sets": {
             "15020": 4
           },
-          "rate": 46.88
+          "rate": 46.67
         },
         {
           "sets": {
             "15030": 4
           },
-          "rate": 37.5
+          "rate": 36.67
         },
         {
           "sets": {
             "15001": 2,
             "15026": 2
           },
-          "rate": 3.13
+          "rate": 3.33
         }
       ],
       "weapons": [
         {
           "id": 12101,
-          "rate": 17.34
+          "rate": 17.45
         },
         {
           "id": 12403,
-          "rate": 11.56
+          "rate": 11.52
         },
         {
           "id": 12402,
-          "rate": 10.86
+          "rate": 10.65
         }
       ]
     },
@@ -8778,31 +8784,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 9.06
+          "rate": 8.97
         },
         {
           "level": 1,
-          "rate": 11.51
+          "rate": 11.78
         },
         {
           "level": 2,
-          "rate": 11.7
+          "rate": 11.59
         },
         {
           "level": 3,
-          "rate": 11.13
+          "rate": 11.21
         },
         {
           "level": 4,
-          "rate": 10
+          "rate": 9.91
         },
         {
           "level": 5,
-          "rate": 7.92
+          "rate": 7.85
         },
         {
           "level": 6,
-          "rate": 38.68
+          "rate": 38.69
         }
       ],
       "artifacts": [
@@ -8822,15 +8828,15 @@
       "weapons": [
         {
           "id": 13101,
-          "rate": 49.25
+          "rate": 49.16
         },
         {
           "id": 13407,
-          "rate": 18.3
+          "rate": 18.32
         },
         {
           "id": 13303,
-          "rate": 5.47
+          "rate": 5.61
         }
       ]
     },
@@ -8841,31 +8847,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 8.87
+          "rate": 9.02
         },
         {
           "level": 1,
-          "rate": 11.83
+          "rate": 11.79
         },
         {
           "level": 2,
-          "rate": 12.75
+          "rate": 12.52
         },
         {
           "level": 3,
-          "rate": 11.09
+          "rate": 11.05
         },
         {
           "level": 4,
-          "rate": 9.98
+          "rate": 9.94
         },
         {
           "level": 5,
-          "rate": 8.87
+          "rate": 8.84
         },
         {
           "level": 6,
-          "rate": 36.6
+          "rate": 36.83
         }
       ],
       "artifacts": [
@@ -8873,33 +8879,34 @@
           "sets": {
             "15028": 4
           },
-          "rate": 30
+          "rate": 33.33
         },
         {
           "sets": {
             "15025": 4
           },
-          "rate": 20
+          "rate": 22.22
         },
         {
           "sets": {
-            "15026": 4
+            "15026": 2,
+            "15043": 2
           },
-          "rate": 20
+          "rate": 11.11
         }
       ],
       "weapons": [
         {
           "id": 12101,
-          "rate": 51.57
+          "rate": 51.75
         },
         {
           "id": 12418,
-          "rate": 11.28
+          "rate": 11.23
         },
         {
           "id": 12401,
-          "rate": 6.65
+          "rate": 6.63
         }
       ]
     },
@@ -8910,11 +8917,11 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 75.54
+          "rate": 74.82
         },
         {
           "level": 1,
-          "rate": 13.67
+          "rate": 14.39
         },
         {
           "level": 2,
@@ -8934,25 +8941,25 @@
           "sets": {
             "15031": 4
           },
-          "rate": 85.37
+          "rate": 85
         },
         {
           "sets": {
             "15006": 2
           },
-          "rate": 2.44
+          "rate": 2.5
         },
         {
           "sets": {
             "15003": 2
           },
-          "rate": 2.44
+          "rate": 2.5
         }
       ],
       "weapons": [
         {
           "id": 15512,
-          "rate": 46.04
+          "rate": 46.76
         },
         {
           "id": 15425,
@@ -8971,31 +8978,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 1.78
+          "rate": 1.76
         },
         {
           "level": 1,
-          "rate": 1.6
+          "rate": 1.76
         },
         {
           "level": 2,
-          "rate": 2.84
+          "rate": 2.82
         },
         {
           "level": 3,
-          "rate": 5.33
+          "rate": 5.29
         },
         {
           "level": 4,
-          "rate": 6.93
+          "rate": 6.7
         },
         {
           "level": 5,
-          "rate": 6.75
+          "rate": 7.05
         },
         {
           "level": 6,
-          "rate": 74.78
+          "rate": 74.6
         }
       ],
       "artifacts": [
@@ -9023,7 +9030,7 @@
       "weapons": [
         {
           "id": 14401,
-          "rate": 30.91
+          "rate": 30.86
         },
         {
           "id": 14101,
@@ -9031,7 +9038,7 @@
         },
         {
           "id": 14406,
-          "rate": 8.53
+          "rate": 8.64
         }
       ]
     },
@@ -9042,31 +9049,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 4.84
+          "rate": 4.8
         },
         {
           "level": 1,
-          "rate": 3.23
+          "rate": 3.2
         },
         {
           "level": 2,
-          "rate": 6.45
+          "rate": 6.41
         },
         {
           "level": 3,
-          "rate": 5.73
+          "rate": 5.69
         },
         {
           "level": 4,
-          "rate": 8.6
+          "rate": 8.54
         },
         {
           "level": 5,
-          "rate": 7.17
+          "rate": 7.12
         },
         {
           "level": 6,
-          "rate": 63.98
+          "rate": 64.23
         }
       ],
       "artifacts": [
@@ -9092,15 +9099,15 @@
       "weapons": [
         {
           "id": 12101,
-          "rate": 33.15
+          "rate": 33.27
         },
         {
           "id": 12405,
-          "rate": 20.07
+          "rate": 20.11
         },
         {
           "id": 12430,
-          "rate": 12.54
+          "rate": 12.63
         }
       ]
     },
@@ -9111,31 +9118,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 2.29
+          "rate": 2.27
         },
         {
           "level": 1,
-          "rate": 2.11
+          "rate": 2.1
         },
         {
           "level": 2,
-          "rate": 3.87
+          "rate": 3.85
         },
         {
           "level": 3,
-          "rate": 3.52
+          "rate": 3.5
         },
         {
           "level": 4,
-          "rate": 4.4
+          "rate": 4.37
         },
         {
           "level": 5,
-          "rate": 5.63
+          "rate": 5.42
         },
         {
           "level": 6,
-          "rate": 78.17
+          "rate": 78.5
         }
       ],
       "artifacts": [
@@ -9161,15 +9168,15 @@
       "weapons": [
         {
           "id": 15101,
-          "rate": 48.06
+          "rate": 48.08
         },
         {
           "id": 15304,
-          "rate": 17.25
+          "rate": 17.13
         },
         {
           "id": 15426,
-          "rate": 12.15
+          "rate": 12.41
         }
       ]
     },
@@ -9180,19 +9187,19 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 74.02
+          "rate": 73.83
         },
         {
           "level": 1,
-          "rate": 18.11
+          "rate": 18.75
         },
         {
           "level": 2,
-          "rate": 6.3
+          "rate": 5.86
         },
         {
           "level": 3,
-          "rate": 0.79
+          "rate": 0.78
         },
         {
           "level": 5,
@@ -9208,33 +9215,33 @@
           "sets": {
             "15036": 4
           },
-          "rate": 80
+          "rate": 79.66
         },
         {
           "sets": {
             "15025": 4
           },
-          "rate": 10
+          "rate": 10.17
         },
         {
           "sets": {
             "15036": 2
           },
-          "rate": 5
+          "rate": 5.08
         }
       ],
       "weapons": [
         {
           "id": 13513,
-          "rate": 30.71
+          "rate": 30.08
         },
         {
           "id": 13405,
-          "rate": 23.23
+          "rate": 23.83
         },
         {
           "id": 13505,
-          "rate": 11.02
+          "rate": 10.94
         }
       ]
     },
@@ -9245,31 +9252,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 3.53
+          "rate": 3.51
         },
         {
           "level": 1,
-          "rate": 4.24
+          "rate": 4.39
         },
         {
           "level": 2,
-          "rate": 8.66
+          "rate": 8.6
         },
         {
           "level": 3,
-          "rate": 7.77
+          "rate": 7.89
         },
         {
           "level": 4,
-          "rate": 5.83
+          "rate": 5.79
         },
         {
           "level": 5,
-          "rate": 7.07
+          "rate": 7.19
         },
         {
           "level": 6,
-          "rate": 62.9
+          "rate": 62.63
         }
       ],
       "artifacts": [
@@ -9296,15 +9303,15 @@
       "weapons": [
         {
           "id": 13431,
-          "rate": 33.92
+          "rate": 34.21
         },
         {
           "id": 13101,
-          "rate": 30.04
+          "rate": 30
         },
         {
           "id": 13407,
-          "rate": 11.66
+          "rate": 11.58
         }
       ]
     },
@@ -9315,31 +9322,31 @@
       "constellations": [
         {
           "level": 0,
-          "rate": 14.47
+          "rate": 14.55
         },
         {
           "level": 1,
-          "rate": 14.47
+          "rate": 14.18
         },
         {
           "level": 2,
-          "rate": 12.8
+          "rate": 12.89
         },
         {
           "level": 3,
-          "rate": 12.62
+          "rate": 12.89
         },
         {
           "level": 4,
-          "rate": 10.02
+          "rate": 9.94
         },
         {
           "level": 5,
-          "rate": 7.98
+          "rate": 7.92
         },
         {
           "level": 6,
-          "rate": 27.64
+          "rate": 27.62
         }
       ],
       "artifacts": [
@@ -9366,15 +9373,15 @@
       "weapons": [
         {
           "id": 11101,
-          "rate": 42.49
+          "rate": 42.54
         },
         {
           "id": 11401,
-          "rate": 21.34
+          "rate": 21.36
         },
         {
           "id": 11403,
-          "rate": 10.76
+          "rate": 11.05
         }
       ]
     },
@@ -9413,15 +9420,15 @@
       "weapons": [
         {
           "id": 11101,
-          "rate": 71.76
+          "rate": 71.79
         },
         {
           "id": 11304,
-          "rate": 2.31
+          "rate": 2.29
         },
         {
           "id": 11416,
-          "rate": 2.31
+          "rate": 2.29
         }
       ]
     },
@@ -9458,15 +9465,15 @@
       "weapons": [
         {
           "id": 11101,
-          "rate": 59.77
+          "rate": 59.51
         },
         {
           "id": 11416,
-          "rate": 3.23
+          "rate": 3.39
         },
         {
           "id": 11428,
-          "rate": 3.23
+          "rate": 3.2
         }
       ]
     }
@@ -9480,7 +9487,7 @@
         10000147,
         10000058
       ],
-      "rate": 8.09
+      "rate": 8.04
     },
     {
       "half": 1,
@@ -9490,7 +9497,7 @@
         10000133,
         10000058
       ],
-      "rate": 4.32
+      "rate": 4.29
     },
     {
       "half": 1,
@@ -9500,7 +9507,7 @@
         10000133,
         10000058
       ],
-      "rate": 4.14
+      "rate": 4.11
     },
     {
       "half": 1,
@@ -9510,7 +9517,7 @@
         10000147,
         10000136
       ],
-      "rate": 3.6
+      "rate": 3.75
     },
     {
       "half": 1,
@@ -9520,7 +9527,7 @@
         10000140,
         10000076
       ],
-      "rate": 3.24
+      "rate": 3.21
     },
     {
       "half": 1,
@@ -9530,7 +9537,7 @@
         10000058,
         10000035
       ],
-      "rate": 2.52
+      "rate": 2.68
     },
     {
       "half": 1,
@@ -9540,7 +9547,7 @@
         10000112,
         10000058
       ],
-      "rate": 2.52
+      "rate": 2.5
     },
     {
       "half": 1,
@@ -9550,7 +9557,7 @@
         10000147,
         10000133
       ],
-      "rate": 2.52
+      "rate": 2.5
     },
     {
       "half": 1,
@@ -9560,7 +9567,7 @@
         10000143,
         10000140
       ],
-      "rate": 2.52
+      "rate": 2.5
     },
     {
       "half": 1,
@@ -9570,7 +9577,7 @@
         10000136,
         10000133
       ],
-      "rate": 2.52
+      "rate": 2.5
     },
     {
       "half": 1,
@@ -9580,7 +9587,7 @@
         10000148,
         10000147
       ],
-      "rate": 2.16
+      "rate": 2.32
     },
     {
       "half": 1,
@@ -9590,7 +9597,7 @@
         10000112,
         10000089
       ],
-      "rate": 1.98
+      "rate": 1.96
     },
     {
       "half": 1,
@@ -9600,7 +9607,7 @@
         10000133,
         10000058
       ],
-      "rate": 1.98
+      "rate": 1.96
     },
     {
       "half": 1,
@@ -9610,27 +9617,7 @@
         10000133,
         10000058
       ],
-      "rate": 1.98
-    },
-    {
-      "half": 1,
-      "members": [
-        10000150,
-        10000148,
-        10000133,
-        10000058
-      ],
-      "rate": 1.44
-    },
-    {
-      "half": 1,
-      "members": [
-        10000150,
-        10000148,
-        10000136,
-        10000133
-      ],
-      "rate": 1.44
+      "rate": 1.96
     },
     {
       "half": 1,
@@ -9640,7 +9627,27 @@
         10000137,
         10000136
       ],
-      "rate": 1.26
+      "rate": 1.43
+    },
+    {
+      "half": 1,
+      "members": [
+        10000150,
+        10000148,
+        10000133,
+        10000058
+      ],
+      "rate": 1.43
+    },
+    {
+      "half": 1,
+      "members": [
+        10000150,
+        10000148,
+        10000136,
+        10000133
+      ],
+      "rate": 1.25
     },
     {
       "half": 1,
@@ -9650,7 +9657,7 @@
         10000140,
         10000007
       ],
-      "rate": 1.26
+      "rate": 1.25
     },
     {
       "half": 1,
@@ -9660,7 +9667,7 @@
         10000147,
         10000140
       ],
-      "rate": 1.08
+      "rate": 1.07
     },
     {
       "half": 1,
@@ -9670,7 +9677,7 @@
         10000136,
         10000058
       ],
-      "rate": 0.9
+      "rate": 0.89
     },
     {
       "half": 1,
@@ -9680,7 +9687,7 @@
         10000133,
         10000035
       ],
-      "rate": 0.9
+      "rate": 0.89
     },
     {
       "half": 1,
@@ -9690,7 +9697,7 @@
         10000147,
         10000133
       ],
-      "rate": 0.9
+      "rate": 0.89
     },
     {
       "half": 1,
@@ -9700,7 +9707,7 @@
         10000136,
         10000058
       ],
-      "rate": 0.9
+      "rate": 0.89
     },
     {
       "half": 1,
@@ -9710,7 +9717,7 @@
         10000131,
         10000058
       ],
-      "rate": 0.9
+      "rate": 0.89
     },
     {
       "half": 1,
@@ -9720,7 +9727,7 @@
         10000058,
         10000035
       ],
-      "rate": 0.9
+      "rate": 0.89
     },
     {
       "half": 1,
@@ -9730,7 +9737,7 @@
         10000136,
         10000133
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 1,
@@ -9740,7 +9747,7 @@
         10000133,
         10000035
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 1,
@@ -9750,7 +9757,7 @@
         10000136,
         10000133
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 1,
@@ -9925,6 +9932,16 @@
     {
       "half": 1,
       "members": [
+        10000150,
+        10000109,
+        10000076,
+        10000007
+      ],
+      "rate": 0.36
+    },
+    {
+      "half": 1,
+      "members": [
         10000149,
         10000147,
         10000058,
@@ -10045,6 +10062,16 @@
     {
       "half": 1,
       "members": [
+        10000127,
+        10000126,
+        10000125,
+        10000055
+      ],
+      "rate": 0.36
+    },
+    {
+      "half": 1,
+      "members": [
         10000149,
         10000148,
         10000136,
@@ -10058,16 +10085,6 @@
         10000149,
         10000148,
         10000133,
-        10000058
-      ],
-      "rate": 0.36
-    },
-    {
-      "half": 1,
-      "members": [
-        10000150,
-        10000149,
-        10000140,
         10000058
       ],
       "rate": 0.36
@@ -10329,16 +10346,6 @@
         10000137,
         10000133,
         10000058
-      ],
-      "rate": 0.18
-    },
-    {
-      "half": 1,
-      "members": [
-        10000150,
-        10000109,
-        10000076,
-        10000007
       ],
       "rate": 0.18
     },
@@ -10626,9 +10633,9 @@
       "half": 1,
       "members": [
         10000150,
+        10000149,
         10000136,
-        10000086,
-        10000030
+        10000086
       ],
       "rate": 0.18
     },
@@ -10839,16 +10846,6 @@
         10000149,
         10000133,
         10000116
-      ],
-      "rate": 0.18
-    },
-    {
-      "half": 1,
-      "members": [
-        10000127,
-        10000126,
-        10000125,
-        10000055
       ],
       "rate": 0.18
     },
@@ -11386,6 +11383,16 @@
       "half": 1,
       "members": [
         10000150,
+        10000149,
+        10000140,
+        10000058
+      ],
+      "rate": 0.18
+    },
+    {
+      "half": 1,
+      "members": [
+        10000150,
         10000147,
         10000136,
         10000133
@@ -11590,7 +11597,7 @@
         10000128,
         10000123
       ],
-      "rate": 8.63
+      "rate": 8.57
     },
     {
       "half": 2,
@@ -11600,7 +11607,7 @@
         10000116,
         10000043
       ],
-      "rate": 7.91
+      "rate": 7.86
     },
     {
       "half": 2,
@@ -11610,7 +11617,7 @@
         10000123,
         10000022
       ],
-      "rate": 5.22
+      "rate": 5.18
     },
     {
       "half": 2,
@@ -11620,7 +11627,7 @@
         10000140,
         10000076
       ],
-      "rate": 3.6
+      "rate": 3.57
     },
     {
       "half": 2,
@@ -11630,7 +11637,7 @@
         10000126,
         10000125
       ],
-      "rate": 3.6
+      "rate": 3.57
     },
     {
       "half": 2,
@@ -11640,7 +11647,7 @@
         10000076,
         10000075
       ],
-      "rate": 3.06
+      "rate": 3.04
     },
     {
       "half": 2,
@@ -11650,7 +11657,7 @@
         10000076,
         10000022
       ],
-      "rate": 2.88
+      "rate": 2.86
     },
     {
       "half": 2,
@@ -11660,7 +11667,7 @@
         10000112,
         10000089
       ],
-      "rate": 2.34
+      "rate": 2.32
     },
     {
       "half": 2,
@@ -11670,17 +11677,7 @@
         10000103,
         10000032
       ],
-      "rate": 1.62
-    },
-    {
-      "half": 2,
-      "members": [
-        10000107,
-        10000106,
-        10000043,
-        10000032
-      ],
-      "rate": 1.44
+      "rate": 1.61
     },
     {
       "half": 2,
@@ -11690,7 +11687,7 @@
         10000107,
         10000104
       ],
-      "rate": 1.44
+      "rate": 1.43
     },
     {
       "half": 2,
@@ -11700,7 +11697,17 @@
         10000106,
         10000103
       ],
-      "rate": 1.44
+      "rate": 1.43
+    },
+    {
+      "half": 2,
+      "members": [
+        10000107,
+        10000106,
+        10000043,
+        10000032
+      ],
+      "rate": 1.25
     },
     {
       "half": 2,
@@ -11710,7 +11717,7 @@
         10000103,
         10000047
       ],
-      "rate": 1.26
+      "rate": 1.25
     },
     {
       "half": 2,
@@ -11720,7 +11727,7 @@
         10000043,
         10000031
       ],
-      "rate": 1.08
+      "rate": 1.25
     },
     {
       "half": 2,
@@ -11730,7 +11737,7 @@
         10000119,
         10000070
       ],
-      "rate": 1.08
+      "rate": 1.07
     },
     {
       "half": 2,
@@ -11740,7 +11747,17 @@
         10000140,
         10000131
       ],
-      "rate": 0.9
+      "rate": 0.89
+    },
+    {
+      "half": 2,
+      "members": [
+        10000131,
+        10000107,
+        10000106,
+        10000043
+      ],
+      "rate": 0.71
     },
     {
       "half": 2,
@@ -11750,7 +11767,7 @@
         10000123,
         10000047
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 2,
@@ -11760,7 +11777,7 @@
         10000143,
         10000140
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 2,
@@ -11770,7 +11787,7 @@
         10000076,
         10000007
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 2,
@@ -11780,7 +11797,7 @@
         10000096,
         10000047
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 2,
@@ -11790,7 +11807,7 @@
         10000116,
         10000047
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 2,
@@ -11800,7 +11817,7 @@
         10000140,
         10000007
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 2,
@@ -11810,7 +11827,7 @@
         10000106,
         10000104
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 2,
@@ -11820,7 +11837,7 @@
         10000096,
         10000047
       ],
-      "rate": 0.72
+      "rate": 0.71
     },
     {
       "half": 2,
@@ -11829,16 +11846,6 @@
         10000076,
         10000032,
         10000022
-      ],
-      "rate": 0.54
-    },
-    {
-      "half": 2,
-      "members": [
-        10000131,
-        10000107,
-        10000106,
-        10000043
       ],
       "rate": 0.54
     },
@@ -11951,6 +11958,16 @@
         10000043
       ],
       "rate": 0.54
+    },
+    {
+      "half": 2,
+      "members": [
+        10000131,
+        10000123,
+        10000076,
+        10000026
+      ],
+      "rate": 0.36
     },
     {
       "half": 2,
@@ -12069,6 +12086,26 @@
         10000125,
         10000116,
         10000043
+      ],
+      "rate": 0.36
+    },
+    {
+      "half": 2,
+      "members": [
+        10000131,
+        10000128,
+        10000123,
+        10000043
+      ],
+      "rate": 0.36
+    },
+    {
+      "half": 2,
+      "members": [
+        10000150,
+        10000149,
+        10000140,
+        10000109
       ],
       "rate": 0.36
     },
@@ -12339,16 +12376,6 @@
         10000123,
         10000052,
         10000043
-      ],
-      "rate": 0.18
-    },
-    {
-      "half": 2,
-      "members": [
-        10000131,
-        10000123,
-        10000076,
-        10000026
       ],
       "rate": 0.18
     },
@@ -12877,8 +12904,8 @@
       "members": [
         10000131,
         10000123,
-        10000102,
-        10000101
+        10000047,
+        10000033
       ],
       "rate": 0.18
     },
@@ -13075,16 +13102,6 @@
     {
       "half": 2,
       "members": [
-        10000131,
-        10000128,
-        10000123,
-        10000043
-      ],
-      "rate": 0.18
-    },
-    {
-      "half": 2,
-      "members": [
         10000125,
         10000120,
         10000116,
@@ -13119,16 +13136,6 @@
         10000094,
         10000032,
         10000003
-      ],
-      "rate": 0.18
-    },
-    {
-      "half": 2,
-      "members": [
-        10000150,
-        10000149,
-        10000140,
-        10000109
       ],
       "rate": 0.18
     },

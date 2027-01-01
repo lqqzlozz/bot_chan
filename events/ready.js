@@ -50,7 +50,7 @@ module.exports = {
       if(!st.findCh(guild))continue;
       await require('../utils/managementPanel').ensure(guild).catch(e=>console.error('管理パネルの自動設置失敗:',guild.id,e.message));
       await require('../utils/managementAudit').publish(guild).catch(e=>console.error('管理ログの自動設置失敗:',guild.id,e.message));
-      require('../utils/invitePanel').schedule(guild);
+      require('../utils/invitePanel').initialize(guild);
     }
 
     await require('../utils/welcomePanel').ensure(client.guilds.cache.get('1496054346385723472')).catch(e=>console.error('Welcomeパネル設置失敗:',e));

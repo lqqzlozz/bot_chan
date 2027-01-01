@@ -27,7 +27,7 @@ test('inviteCreate notifies only the same guild private config channel, with no 
   assert.equal(sent.length, 1);
   const fields = Object.fromEntries(sent[0].embeds[0].fields.map(f=>[f.name,f.value]));
   assert.equal(fields['招待URL'], 'https://discord.gg/abc123');
-  assert.equal(fields['作成者'], '<@creator>');
+  assert.equal(fields['作成者'], '<@creator> (creator)');
   assert.equal(fields['対象チャンネル'], '<#channel>');
   assert.equal(fields['有効期限'], '1日間');
   assert.equal(fields['使用回数上限'], '無制限');

@@ -42,7 +42,7 @@ test('guild permission fallback requests only accessible channels and labels par
 test('a single list message is updated rather than duplicated',async()=>{
   const st=require('../utils/store');
   const gid='test-invite-list', me={id:'bot'}, everyone={id:gid};
-  let sent=0,edited=0,msg;
+  let sent=0,edited=0,fetched=0,msg;
   let rows=[item('one')];
   const ch={id:'config',name:'bot-config',type:ChannelType.GuildText,isTextBased:()=>true,
     permissionOverwrites:{cache:new Collection()},
@@ -50,11 +50,15 @@ test('a single list message is updated rather than duplicated',async()=>{
     messages:{fetch:async id=>typeof id==='string'?msg:new Collection()},
     send:async body=>{sent++;msg={id:'list',author:me,embeds:body.embeds,edit:async next=>{edited++;msg.embeds=next.embeds;return msg;}};return msg;}};
   const g={id:gid,available:true,client:{user:me},members:{me},roles:{everyone,cache:new Collection()},
-    channels:{cache:new Collection([['config',ch]])},invites:{fetch:async()=>new Collection(rows.map(i=>[i.code,i]))}};
+    channels:{cache:new Collection([['config',ch]])},invites:{fetch:async()=>{fetched++;return new Collection(rows.map(i=>[i.code,i]));}}};
   const original=st.saveLater;st.saveLater=()=>{};
   try{
+    assert.equal(await panel.refresh(g,true),true);
+    assert.equal(fetched,1);
+    assert.equal(await panel.refresh(g,true),true);
+    assert.equal(fetched,1, 'persisted list ID skips later initialization');
     assert.equal(await panel.refresh(g),true);
-    assert.equal(await panel.refresh(g),true);
+    assert.equal(fetched,2, 'new invite trigger fetches again');
     assert.equal(sent,1);assert.equal(edited,0);
     rows=[item('two')];
     assert.equal(await panel.refresh(g),true);

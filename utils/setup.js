@@ -25,6 +25,7 @@ async function ensureConfig(guild) {
   if (!await st.save(guild, {force:true})) throw new Error(st.warn(guild).trim() || '#bot-config に設定を保存できませんでした。チャンネルとBotの権限を確認して、再実行してください。');
   await require('./managementPanel').ensure(guild);
   if(!st.get(guild.id).managementLogMessageId)require('./managementAudit').schedule(guild.id);
+  require('./invitePanel').schedule(guild);
   return ch;
 }
 module.exports = { ensureConfig };

@@ -6,7 +6,6 @@ const TITLE = '招待リンク一覧';
 const timers = new Map();
 const running = new Map();
 const published = new Map();
-const validity = new Map();
 const validCode = code => typeof code === 'string' && /^[a-zA-Z0-9_-]{1,255}$/.test(code);
 const validId = id => typeof id === 'string' && /^\d{15,22}$/.test(id);
 const created = i => Number.isFinite(i.createdTimestamp) && i.createdTimestamp > 0 ? i.createdTimestamp : null;
@@ -45,7 +44,7 @@ function listBody(rows, fetchedAt, partial = false) {
     });
     files.push({attachment: Buffer.from('招待URL\t作成者\t作成日時（UTC）\n'+lines.join('\n'),'utf8'),name:'invite-list.txt'});
   }
-  return {embeds:[{title:TITLE,description,color:0x5865f2,footer:{text:'作成・削除時および起動時に更新（取得時点の一覧）'},timestamp:new Date(fetchedAt).toISOString()}],files,allowedMentions:{parse:[]}};
+  return {embeds:[{title:TITLE,description,color:0x5865f2,footer:{text:'初回設置・新規招待作成時に更新（取得時点の一覧）'},timestamp:new Date(fetchedAt).toISOString()}],files,allowedMentions:{parse:[]}};
 }
 function isPanel(m, guild) { return m?.author?.id === guild.client.user.id && m.embeds?.[0]?.title === TITLE; }
 function log(g, reason, error) { console.info('招待一覧:',g.id,reason,error?.code || ''); }
@@ -105,26 +104,33 @@ async function refreshInternal(g) {
   } else msg = await ch.send({...body,flags:MessageFlags.SuppressNotifications});
   published.set(g.id,{channel:ch.id,id:msg.id,fingerprint});
   if (d.inviteListMessageId !== msg.id) { d.inviteListMessageId = msg.id; st.saveLater(g,15000,'invite-list'); }
-  // No interval polling: refresh once at the next known expiry, even if Discord
-  // does not emit inviteDelete for an automatically expired invitation.
-  clearTimeout(validity.get(g.id)); validity.delete(g.id);
-  const next = rows.map(expires).filter(x=>x && x>now).sort((a,b)=>a-b)[0];
-  if (next) {
-    const timer = setTimeout(()=>{validity.delete(g.id);schedule(g);},Math.min(2147483647,Math.max(1000,next-now+2000)));
-    timer.unref?.(); validity.set(g.id,timer);
-  }
   log(g,(partial?'partial_':'updated_')+rows.length);
   return true;
 }
-async function refresh(g) {
+async function refresh(g, initialOnly = false) {
   const previous = running.get(g.id)||Promise.resolve();
-  const job = previous.catch(()=>{}).then(()=>refreshInternal(g)).catch(e=>{log(g,'publish_failed',e);return false;});
+  const job = previous.catch(()=>{}).then(()=>{
+    if (initialOnly && st.get(g.id).inviteListMessageId) return true;
+    return refreshInternal(g);
+  }).catch(e=>{log(g,'publish_failed',e);return false;});
   running.set(g.id,job);
   try{return await job;}finally{if(running.get(g.id)===job)running.delete(g.id);}
 }
-function schedule(g) {
-  if (!g?.available || !g.invites?.fetch || timers.has(g.id)) return;
-  const timer = setTimeout(()=>{timers.delete(g.id);refresh(g);},2000);
-  timer.unref?.();timers.set(g.id,timer);
+function schedule(g, initialOnly = false) {
+  if (!g?.available || !g.invites?.fetch) return;
+  const pending = timers.get(g.id);
+  if (pending) {
+    // A new invite event must not be lost behind an initialization request.
+    if (!initialOnly) pending.initialOnly = false;
+    return;
+  }
+  if (initialOnly && st.get(g.id).inviteListMessageId) return;
+  const request = {initialOnly};
+  const timer = setTimeout(()=>{
+    timers.delete(g.id);
+    refresh(g, request.initialOnly);
+  },2000);
+  timer.unref?.();timers.set(g.id,request);
 }
-module.exports={active,listBody,refresh,schedule,fetchInvites};
+function initialize(g) { schedule(g, true); }
+module.exports={active,listBody,refresh,schedule,initialize,fetchInvites};

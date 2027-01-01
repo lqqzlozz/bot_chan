@@ -27,7 +27,7 @@ test('inviteCreate notifies only the same guild private config channel, with no 
   assert.equal(sent.length, 1);
   const fields = Object.fromEntries(sent[0].embeds[0].fields.map(f=>[f.name,f.value]));
   assert.equal(fields['招待URL'], 'https://discord.gg/abc123');
-  assert.equal(fields['作成者'], '<@creator>');
+  assert.equal(fields['作成者'], '<@creator> (creator)');
   assert.equal(fields['対象チャンネル'], '<#channel>');
   assert.equal(fields['有効期限'], '1日間');
   assert.equal(fields['使用回数上限'], '無制限');
@@ -63,4 +63,22 @@ test('invalid invite code and missing send permission do not send notifications'
   const b = fixture(); b.ch.permissionsFor = () => new PermissionsBitField(0n);
   assert.equal(await event.execute(b.invite), false);
   assert.equal(a.sent.length,0); assert.equal(b.sent.length,0);
+});
+
+test('the bot own managed role can view config without Administrator', async () => {
+  const {guild,ch,invite,sent} = fixture();
+  guild.roles.cache.set('botrole',{managed:true,tags:{botId:'bot'},permissions:new PermissionsBitField(0n)});
+  ch.permissionOverwrites.cache.set('botrole',{id:'botrole',type:OverwriteType.Role,allow:new PermissionsBitField(P.ViewChannel)});
+  assert.equal(await event.execute(invite),true);
+  assert.equal(sent.length,1);
+  guild.roles.cache.get('botrole').tags.botId='otherbot';
+  assert.equal(await event.execute(invite),false);
+  assert.equal(sent.length,1);
+});
+test('creator id is retained when user is not cached', () => {
+  const {invite} = fixture();
+  invite.inviter=null; invite.inviterId='123456789012345678';invite.createdTimestamp=1700000000000;
+  const fields=Object.fromEntries(event.payload(invite).embeds[0].fields.map(f=>[f.name,f.value]));
+  assert.equal(fields['作成者'],'<@123456789012345678> (123456789012345678)');
+  assert.equal(fields['作成日時'],'<t:1700000000:F>');
 });

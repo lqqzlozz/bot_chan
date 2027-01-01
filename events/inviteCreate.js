@@ -11,7 +11,9 @@ function adminOnly(guild, ch) {
   for (const o of overwrites.values()) {
     if (!o.allow.has(P.ViewChannel)) continue;
     if (o.type === OverwriteType.Role) {
-      if (!guild.roles.cache.get(o.id)?.permissions.has(P.Administrator)) return false;
+      const role = guild.roles.cache.get(o.id);
+      if (role?.managed && role.tags?.botId === guild.client.user.id) continue;
+      if (!role?.permissions.has(P.Administrator)) return false;
     } else if (o.type === OverwriteType.Member) {
       if (o.id === guild.ownerId || o.id === guild.client.user.id) continue;
       if (!guild.members.cache.get(o.id)?.permissions.has(P.Administrator)) return false;
@@ -34,6 +36,7 @@ function expiry(invite) {
 }
 function payload(invite) {
   const channelId = invite.channelId ?? invite.channel?.id;
+  const inviterId = invite.inviterId ?? invite.inviter?.id;
   const maxUses = invite.maxUses === 0 ? '無制限'
     : Number.isInteger(invite.maxUses) && invite.maxUses > 0 ? String(invite.maxUses) : '取得不可';
   return {
@@ -41,7 +44,8 @@ function payload(invite) {
       title: '招待リンクが作成されました',
       color: 0x5865f2,
       fields: [
-        { name: '作成者', value: invite.inviter?.id ? '<@' + invite.inviter.id + '>' : '取得不可' },
+        { name: '作成者', value: inviterId ? '<@' + inviterId + '> (' + inviterId + ')' : '取得不可' },
+        { name: '作成日時', value: Number.isFinite(invite.createdTimestamp) && invite.createdTimestamp > 0 ? '<t:' + Math.floor(invite.createdTimestamp / 1000) + ':F>' : '取得不可' },
         { name: '対象チャンネル', value: channelId ? '<#' + channelId + '>' : '取得不可' },
         { name: '招待URL', value: 'https://discord.gg/' + invite.code },
         { name: '有効期限', value: expiry(invite), inline: true },
@@ -55,13 +59,23 @@ function payload(invite) {
 
 async function execute(invite) {
   const guild = invite.guild;
-  if (!guild?.available || !/^[a-zA-Z0-9_-]+$/.test(invite.code || '')) return false;
+  if (!guild?.available || !/^[a-zA-Z0-9_-]+$/.test(invite.code || '')) {
+    console.info('招待作成通知省略:', guild?.id || 'unknown', 'guild_unavailable_or_invalid_code');
+    return false;
+  }
   try {
     const ch = st.findCh(guild);
     const me = guild.members?.me;
-    if (!me || !adminOnly(guild, ch) || !ch.permissionsFor(me)?.has([P.ViewChannel, P.SendMessages, P.EmbedLinks])) return false;
-    await ch.send(payload(invite));
-    return true;
+    const reason = !ch ? 'config_missing' : !me ? 'bot_member_missing' : !adminOnly(guild, ch) ? 'config_not_admin_only' :
+      !ch.permissionsFor(me)?.has([P.ViewChannel, P.SendMessages, P.EmbedLinks]) ? 'config_send_permission_missing' : null;
+    if (reason) { console.info('招待作成通知省略:', guild.id, reason); return false; }
+    try {
+      await ch.send(payload(invite));
+      console.info('招待作成通知成功:', guild.id);
+      return true;
+    } finally {
+      require('../utils/invitePanel').schedule(guild);
+    }
   } catch (error) {
     // Avoid logging the invite URL, code, or message payload.
     console.warn('招待作成通知失敗:', guild.id, error.code || 'unknown');
